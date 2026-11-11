@@ -14,8 +14,8 @@
     },
     {
      "t": "p",
-     "html": "Trợ lý V4 của Buổi 4 trả lời được thí sinh, nhưng phòng tuyển sinh có thêm việc và thêm câu hỏi:",
-     "plain": "Trợ lý V4 của Buổi 4 trả lời được thí sinh, nhưng phòng tuyển sinh có thêm việc và thêm câu hỏi:"
+     "html": "Trợ lý V4 của Buổi 4 trả lời được thí sinh và nhận được hồ sơ, nhưng phòng tuyển sinh có thêm việc và thêm câu hỏi:",
+     "plain": "Trợ lý V4 của Buổi 4 trả lời được thí sinh và nhận được hồ sơ, nhưng phòng tuyển sinh có thêm việc và thêm câu hỏi:"
     },
     {
      "t": "table",
@@ -1793,9 +1793,9 @@
        "plain": "Tạo 4 lớp: Tư vấn, Hồ sơ, Writer, Người, mô tả như prompt trên. Instructions: “Đính chính, xin lỗi, báo chí, khiếu nại luôn là Người, kể cả khi có chữ viết bài. Yêu cầu không nói rõ cần làm gì, cần viết về nội dung gì cũng là Người, ví dụ “Viết cái gì đó cho hay”. Còn lại, yêu cầu viết bài, viết thông báo là Writer, kể cả khi có điều kiện và con số.”"
       },
       {
-       "html": "Nối <strong>Tư vấn</strong> vào luồng Buổi 3. Nối <strong>Hồ sơ</strong> vào HTTP Request Buổi 4 hoặc một Agent chỉ có <code>tra_ho_so</code>. Nối <strong>Người</strong> vào Answer chuyển cán bộ. <strong>Writer</strong> làm ở chặng 3.",
+       "html": "Nối <strong>Tư vấn</strong> vào luồng Buổi 3. Nối <strong>Hồ sơ</strong> vào nhánh nhận hồ sơ của Buổi 4 (hoặc HTTP Request tra hồ sơ ở phần Tự luyện Buổi 4). Nối <strong>Người</strong> vào Answer chuyển cán bộ. <strong>Writer</strong> làm ở chặng 3.",
        "level": 0,
-       "plain": "Nối Tư vấn vào luồng Buổi 3. Nối Hồ sơ vào HTTP Request Buổi 4 hoặc một Agent chỉ có tra_ho_so. Nối Người vào Answer chuyển cán bộ. Writer làm ở chặng 3."
+       "plain": "Nối Tư vấn vào luồng Buổi 3. Nối Hồ sơ vào nhánh nhận hồ sơ của Buổi 4 (hoặc HTTP Request tra hồ sơ ở phần Tự luyện Buổi 4). Nối Người vào Answer chuyển cán bộ. Writer làm ở chặng 3."
       },
       {
        "html": "Thử bốn câu trong bảng trên.",

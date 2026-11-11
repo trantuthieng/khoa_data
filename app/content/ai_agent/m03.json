@@ -6141,8 +6141,8 @@
     },
     {
      "t": "p",
-     "html": "Trợ lý V3 vẫn chưa biết hôm nay là ngày nào, chưa tra được hồ sơ của thí sinh. <strong>Buổi 4</strong> gắn công cụ cho nó, và đặt rào chắn ngay từ đầu.",
-     "plain": "Trợ lý V3 vẫn chưa biết hôm nay là ngày nào, chưa tra được hồ sơ của thí sinh. Buổi 4 gắn công cụ cho nó, và đặt rào chắn ngay từ đầu.",
+     "html": "Trợ lý V3 trả lời được, nhưng thí sinh gửi file học bạ thì nó chưa làm được gì. <strong>Buổi 4</strong> gắn công cụ cho nó (Google Drive, Google Sheets) để nhận hồ sơ, và đặt rào chắn ngay từ đầu.",
+     "plain": "Trợ lý V3 trả lời được, nhưng thí sinh gửi file học bạ thì nó chưa làm được gì. Buổi 4 gắn công cụ cho nó (Google Drive, Google Sheets) để nhận hồ sơ, và đặt rào chắn ngay từ đầu.",
      "callout": "apply"
     },
     {

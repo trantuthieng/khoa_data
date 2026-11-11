@@ -17,6 +17,16 @@ DSL_FILES = {
         "steps": [_NHAP, _MO_HINH.format("gpt-4.1-mini"),
                   "Chọn kho SPD 2026 ở 3 khối: Tìm tài liệu SPD 2026, KR Đối chiếu, KR quy định. Chưa chọn thì trợ lý chỉ báo chưa đủ thông tin."],
     },
+    "b4-nhan-ho-so": {
+        "course": "ai-agent", "module": 4, "file": "b4_nhan_ho_so.yml",
+        "title": "Trợ lý tuyển sinh V4 – Nhận hồ sơ, bản hoàn chỉnh Buổi 4",
+        "desc": "Chatflow V3 thêm nhánh nhận file (31 khối, 6 LLM có Structured Output, không khối Code): /nhanbai, Document Extractor, LLM trích JSON, Google Drive Upload và Get File, đọc và Upsert 7 tab CRM trên Google Sheets, LLM viết phản hồi theo kết quả thật.",
+        "steps": [_NHAP, "Cài và ủy quyền hai plugin langgenius/google_drive_tool và langgenius/google_sheets theo chặng 2 của Buổi 4 trước khi nhập.",
+                  _MO_HINH.format("gpt-4.1"),
+                  "Vào ENV, điền GOOGLE_SHEET_ID (URL Sheet tạo từ b4_mau_CRM_tuyen_sinh.xlsx) và GOOGLE_DRIVE_FOLDER_ID (ID thư mục Drive).",
+                  "Chọn kho SPD 2026 ở các khối Knowledge Retrieval của luồng tư vấn.",
+                  "Thử: gõ /nhanbai, rồi gửi hoc_ba_LeHoangAn.pdf trong bộ hồ sơ mẫu. Mỗi file mất khoảng 50 giây; mở Workflow Process xem structured_output của khối hợp nhất CRM."],
+    },
     "b4-agent": {
         "course": "ai-agent", "module": 4, "file": "b4_agent_tuyen_sinh.yml",
         "title": "Agent tuyển sinh, bản hoàn chỉnh Buổi 4",

@@ -224,7 +224,8 @@ class Courses(unittest.TestCase):
         from pathlib import Path
         root = Path(__file__).resolve().parent.parent
         must = {3: ['Question Classifier', 'Parameter Extractor', 'Self-Correction', 'Conversation Variables', 'Slot filling', 'Generator', '24,87'],
-                4: ['Function Calling', 'Least Privilege', 'Human-in-the-loop', 'Prompt Injection', 'MCP', 'Maximum Iterations', '/api/mock-ts/openapi.json'],
+                4: ['Function Calling', 'Least Privilege', 'Human-in-the-loop', 'Prompt Injection', 'MCP', 'Maximum Iterations', '/api/mock-ts/openapi.json',
+                    'sys.files', 'Document Extractor', 'Iteration', 'Upsert Rows', 'Read Rows', 'chua_xet', 'b4_ho_so_mau.zip', 'b4_mau_CRM_tuyen_sinh.xlsx', 'Structured Output', 'Variable Aggregator', 'Chốt trạng thái theo Sheet'],
                 5: ['Router', 'Writer', 'Editor', 'LLM-as-a-judge', 'golden dataset', 'Vòng đời bảo trì', 'bo_de_chatbot_tuyen_sinh.csv']}
         for no, words in must.items():
             raw = (root / f'app/content/ai_agent/m0{no}.json').read_text(encoding='utf-8')
@@ -247,7 +248,7 @@ class Courses(unittest.TestCase):
             # phiếu thực hành có mặt ở mọi chặng và mọi trường nộp giữ nguyên khóa
             act = next(a for a in m['activities'] if a['type'] == 'practice')
             keys = {f['key'] for f in act['fields']}
-            self.assertTrue({3: {'system_prompt', 'checklist', 're_nhanh', 'bo_nho', 'thu_nghiem'}, 4: {'cong_cu', 'ham', 'prompt', 'guardrails', 'ket_qua'},
+            self.assertTrue({3: {'system_prompt', 'checklist', 're_nhanh', 'bo_nho', 'thu_nghiem'}, 4: {'cong_cu', 'ham', 'luong', 'prompt', 'khoi_llm', 'guardrails', 'ket_qua'},
                              5: {'writer', 'editor', 'luong', 'kpi', 'log'}}[no] <= keys, no)
         # số trong bài khớp file phát cho học viên
         import sys

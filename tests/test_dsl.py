@@ -59,7 +59,7 @@ class DslShare(unittest.TestCase):
         self.assertIn('kind: app', got.text)
         self.assertIn('b3_tro_ly_tuyen_sinh.yml', got.headers['content-disposition'])
         files = self.client.get(f'/api/t/classes/{cid}/state?module=4').json()['files']
-        self.assertEqual([(f['key'], f['shared']) for f in files], [('b4-agent', False), ('b4-http', False)])
+        self.assertEqual([(f['key'], f['shared']) for f in files], [('b4-nhan-ho-so', False), ('b4-agent', False), ('b4-http', False)])
 
         # chia sẻ có hiệu lực cho đúng lớp, đúng file; học viên được báo qua nhịp đồng bộ
         tick = self.client.get('/api/s/tick', headers=auth).json()['v']
@@ -96,8 +96,12 @@ class DslContent(unittest.TestCase):
     def test_no_workspace_data(self):
         for p in DIR.glob('*.yml'):
             t = p.read_text(encoding='utf-8')
-            for bad in ('TEST-', 'localhost', 'credential_id', 'sk-', 'gmail.com', 'b4dc4551', '0c2e5e35'):
+            for bad in ('TEST-', 'localhost', 'sk-', 'gmail.com', 'b4dc4551', '0c2e5e35'):
                 self.assertNotIn(bad, t, p.name)
+            # khóa YAML của thông tin xác thực plugin (mã Python được phép có biến tên credential_id)
+            self.assertNotRegex(t, r'(?m)^\s*credential_id:', p.name)
+            # ID Sheet, ID thư mục Drive của máy xuất đã thay bằng chỗ trống
+            self.assertNotRegex(t, r'docs\.google\.com/spreadsheets/d/[A-Za-z0-9_-]{20,}', p.name)
 
     def test_prompts_match_lessons(self):
         try:
@@ -107,7 +111,11 @@ class DslContent(unittest.TestCase):
 
         def codes(no):
             m = json.loads((ROOT / f'app/content/ai_agent/m0{no}.json').read_text(encoding='utf-8'))
-            return [b['text'] for s in m['sections'] for b in s['blocks'] if b['t'] == 'code']
+            def walk(blocks):
+                for b in blocks:
+                    yield b
+                    yield from walk(b.get('blocks', []))
+            return [b['text'] for s in m['sections'] for b in walk(s['blocks']) if b['t'] == 'code']
 
         def load(fn):
             return yaml.safe_load((DIR / fn).read_text(encoding='utf-8'))
@@ -117,6 +125,23 @@ class DslContent(unittest.TestCase):
             return n['data']['prompt_template'][0]['text']
 
         self.assertIn(load('b4_agent_tuyen_sinh.yml')['model_config']['pre_prompt'], codes(4))
+        b4 = load('b4_nhan_ho_so.yml')
+        llm = next(n for n in b4['workflow']['graph']['nodes'] if n['data'].get('type') == 'llm' and n['data'].get('title') == 'Đọc và tóm tắt hồ sơ đăng ký')
+        self.assertIn(llm['data']['prompt_template'][0]['text'].rstrip(), codes(4))
+        # nhánh nhận hồ sơ không còn khối Code; SYSTEM của 6 khối LLM trong bài là đúng prompt trong DSL
+        nodes = {n['id']: n['data'] for n in b4['workflow']['graph']['nodes']}
+        self.assertFalse([i for i, d in nodes.items() if d.get('type') == 'code' and d.get('iteration_id') == 'tg_iteration'])
+        for nid in ('tg_info', 'tg_ai', 'crm_identity', 'tg_record', 'tg_saved', 'crm_reply'):
+            self.assertEqual(nodes[nid].get('type'), 'llm', nid)
+            self.assertFalse(nodes[nid].get('memory'), nid)  # có mục memory là Dify nạp cả lịch sử chat
+            sys_ = next(m for m in nodes[nid]['prompt_template'] if m['role'] == 'system')
+            self.assertIn(sys_['text'].rstrip(), codes(4), nid)
+        # schema đúng/sai là string enum, không phải boolean (lỗi thật khi dựng)
+        props = nodes['tg_record']['structured_output']['schema']['properties']
+        self.assertEqual(props['has_credential'], {**props['has_credential'], 'type': 'string', 'enum': ['true', 'false']})
+        # bản 09:28: 5 chuỗi bắt buộc không được là "[]" (Upsert không nhận mảng rỗng)
+        for k in ('student_rows', 'registration_rows', 'document_rows', 'event_rows', 'rows_json'):
+            self.assertEqual(props[k].get('pattern'), r'^\s*\[\s*\{', k)
         self.assertIn(system(load('b3_tro_ly_tuyen_sinh.yml'), 'LLM Evaluator'), codes(3))
         b5 = load('b5_phong_tuyen_sinh_ao.yml')
         self.assertIn(system(b5, 'Writer'), codes(5))
