@@ -1,129 +1,426 @@
 {
  "no": 1,
- "title": "Buổi 1 – AI Assistant trong Excel, Word",
- "short": "AI Assistant (Excel, Word)",
+ "title": "Buổi 1 – Nền tảng AI, Cách điều khiển & Công cụ văn phòng",
+ "short": "Nền tảng AI & Điều khiển",
  "sections": [
   {
-   "title": "Ôn lại nền tảng Buổi 1 (Đã hoàn thành)",
+   "title": "A. Bên trong AI – AI hoạt động ra sao?",
    "kind": "content",
    "blocks": [
     {
      "t": "p",
-     "html": "Buổi 1 giúp học viên làm quen trực tiếp với ChatGPT và Claude trong môi trường <strong>Word và Excel</strong>, nắm vững nguyên lý hoạt động của AI tạo sinh và kỹ thuật đặt câu lệnh chuẩn.",
-     "plain": "Buổi 1 giúp học viên làm quen trực tiếp với ChatGPT và Claude trong môi trường Word và Excel, nắm vững nguyên lý hoạt động của AI tạo sinh và kỹ thuật đặt câu lệnh chuẩn."
+     "html": "Trước khi điều khiển và kết nối AI vào vận hành doanh nghiệp, lãnh đạo cần nhìn xuyên qua 'hộp đen' để hiểu đúng <strong>bản chất AI tạo sinh (LLM)</strong>. Mọi hiện tượng hay lẫn dở của ChatGPT, Claude hay Gemini đều bắt nguồn từ 5 cơ chế sau:",
+     "plain": "Trước khi điều khiển và kết nối AI vào vận hành doanh nghiệp, lãnh đạo cần nhìn xuyên qua 'hộp đen' để hiểu đúng bản chất AI tạo sinh (LLM). Mọi hiện tượng hay lẫn dở của ChatGPT, Claude hay Gemini đều bắt nguồn từ 5 cơ chế sau:"
+    },
+    {
+     "t": "figure",
+     "html": "<svg class=\"dg\" viewBox=\"0 0 720 224\" role=\"img\" aria-label=\"Cơ chế hoạt động cốt lõi của AI tạo sinh (LLM)\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-llm-core-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-llm-core-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-llm-core-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-llm-core-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-llm-core-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"10\" y=\"14\" width=\"196\" height=\"62\" rx=\"8\" class=\"box\"/><text x=\"108.0\" y=\"33.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">1. Kiến thức huấn luyện</text><text x=\"108.0\" y=\"49.2\" font-size=\"10.5\" text-anchor=\"middle\">(Pre-training)</text><text x=\"108.0\" y=\"65.0\" font-size=\"10.5\" text-anchor=\"middle\">Đóng băng đến mốc cắt</text><rect x=\"10\" y=\"96\" width=\"196\" height=\"68\" rx=\"8\" class=\"r-brand\"/><text x=\"108.0\" y=\"118.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">2. Cửa sổ ngữ cảnh</text><text x=\"108.0\" y=\"134.2\" font-size=\"10.5\" text-anchor=\"middle\">(Context Window)</text><text x=\"108.0\" y=\"150.0\" font-size=\"10.5\" text-anchor=\"middle\">Tài liệu + Prompt hiện tại</text><line x1=\"206\" y1=\"45\" x2=\"260\" y2=\"82\" class=\"l-mut\" marker-end=\"url(#ex-llm-core-mut)\"/><line x1=\"206\" y1=\"130\" x2=\"260\" y2=\"102\" class=\"l-brand\" marker-end=\"url(#ex-llm-core-brand)\"/><rect x=\"264\" y=\"48\" width=\"198\" height=\"92\" rx=\"8\" class=\"r-acc\"/><text x=\"363.0\" y=\"74.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">3. Bộ dự đoán Token</text><text x=\"363.0\" y=\"90.3\" font-size=\"10.5\" text-anchor=\"middle\">Tính xác suất chữ kế tiếp</text><text x=\"363.0\" y=\"106.1\" font-size=\"10.5\" text-anchor=\"middle\">Temperature 0,1 = ổn định</text><text x=\"363.0\" y=\"122.0\" font-size=\"10.5\" text-anchor=\"middle\">Temperature 0,8 = sáng tạo</text><line x1=\"462\" y1=\"94\" x2=\"514\" y2=\"94\" class=\"l-brand\" marker-end=\"url(#ex-llm-core-brand)\"/><text x=\"488.0\" y=\"86.0\" font-size=\"12\" text-anchor=\"middle\" class=\"f-mut\">Từng token</text><rect x=\"518\" y=\"36\" width=\"192\" height=\"52\" rx=\"8\" class=\"r-ok\"/><text x=\"614.0\" y=\"58.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Có đủ ngữ cảnh</text><text x=\"614.0\" y=\"74.1\" font-size=\"10.5\" text-anchor=\"middle\">Trả lời sát &amp; có nguồn</text><rect x=\"518\" y=\"104\" width=\"192\" height=\"52\" rx=\"8\" class=\"r-bad\"/><text x=\"614.0\" y=\"126.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Thiếu ngữ cảnh nội bộ</text><text x=\"614.0\" y=\"142.1\" font-size=\"10.5\" text-anchor=\"middle\">Dễ đoán bừa (Ảo giác)</text><rect x=\"10\" y=\"180\" width=\"700\" height=\"32\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"200.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Lưu ý 'Lost in the Middle': dán 80 trang vào 1 ô chat, AI nhớ tốt đầu &amp; cuối nhưng dễ sót điều khoản nằm giữa</text></svg>",
+     "caption": "Kiến trúc vận hành cơ bản của AI tạo sinh: Pre-training + Context Window + Temperature → Next-Token Prediction",
+     "plain": "Kiến trúc vận hành cơ bản của AI tạo sinh: Pre-training + Context Window + Temperature → Next-Token Prediction"
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "html": "<strong>1. Token &amp; Dự đoán từ tiếp theo (Next-Token Prediction):</strong> AI đọc chữ dưới dạng các mảnh <em>token</em> (1 trang A4 tiếng Việt ≈ 600–900 token). Khi bạn đặt câu hỏi, AI tính xác suất từng token kế tiếp và ghép dần thành câu trả lời — đó là lý do nó viết rất trôi chảy nhưng <strong>không có 'bộ tính toán chính xác' như Excel</strong>.",
+       "level": 0,
+       "plain": "1. Token &amp; Dự đoán từ tiếp theo (Next-Token Prediction): AI đọc chữ dưới dạng các mảnh token (1 trang A4 tiếng Việt ≈ 600–900 token). Khi bạn đặt câu hỏi, AI tính xác suất từng token kế tiếp và ghép dần thành câu trả lời — đó là lý do nó viết rất trôi chảy nhưng không có 'bộ tính toán chính xác' như Excel."
+      },
+      {
+       "html": "<strong>2. Pre-training (Học kiến thức nền) vs Post-training / RLHF (Học cách tuân lệnh):</strong> Giai đoạn đầu AI đọc lượng lớn sách, luật, website để hiểu ngôn ngữ và nghiệp vụ chung (đóng băng đến mốc cắt kiến thức). Giai đoạn sau AI học cách làm trợ lý lịch sự, trả lời theo chỉ dẫn. Nó <strong>không hề biết</strong> hợp đồng, công nợ hay giá thuê hôm nay của An Phát Office nếu bạn không cung cấp.",
+       "level": 0,
+       "plain": "2. Pre-training (Học kiến thức nền) vs Post-training / RLHF (Học cách tuân lệnh): Giai đoạn đầu AI đọc lượng lớn sách, luật, website để hiểu ngôn ngữ và nghiệp vụ chung (đóng băng đến mốc cắt kiến thức). Giai đoạn sau AI học cách làm trợ lý lịch sự, trả lời theo chỉ dẫn. Nó không hề biết hợp đồng, công nợ hay giá thuê hôm nay của An Phát Office nếu bạn không cung cấp."
+      },
+      {
+       "html": "<strong>3. Context Window (Cửa sổ ngữ cảnh) &amp; hiệu ứng <em>Lost in the Middle</em>:</strong> Context Window giống mặt bàn làm việc ngắn hạn của AI (chứa cả câu lệnh, tài liệu đính kèm và lịch sử chat). Khi hết phiên chat, AI 'quên sạch'. Nếu chất quá nhiều tài liệu (VD 80 trang HSMT + 3 báo giá) vào cùng một ô chat, AI nhớ rất tốt phần đầu và phần cuối nhưng <strong>dễ sót chi tiết nằm giữa trang 30–50</strong>.",
+       "level": 0,
+       "plain": "3. Context Window (Cửa sổ ngữ cảnh) &amp; hiệu ứng Lost in the Middle: Context Window giống mặt bàn làm việc ngắn hạn của AI (chứa cả câu lệnh, tài liệu đính kèm và lịch sử chat). Khi hết phiên chat, AI 'quên sạch'. Nếu chất quá nhiều tài liệu (VD 80 trang HSMT + 3 báo giá) vào cùng một ô chat, AI nhớ rất tốt phần đầu và phần cuối nhưng dễ sót chi tiết nằm giữa trang 30–50."
+      },
+      {
+       "html": "<strong>4. Temperature (Độ ngẫu nhiên):</strong> Thấp (<code>0,0–0,1</code>) → luôn chọn phương án xác suất cao nhất, phù hợp <em>bóc tách báo giá, soát hợp đồng, phân loại dữ liệu</em>. Cao (<code>0,7–0,9</code>) → câu chữ linh hoạt hơn, phù hợp <em>viết thư chào thuê, nghĩ ý tưởng giữ khách</em>.",
+       "level": 0,
+       "plain": "4. Temperature (Độ ngẫu nhiên): Thấp (0,0–0,1) → luôn chọn phương án xác suất cao nhất, phù hợp bóc tách báo giá, soát hợp đồng, phân loại dữ liệu. Cao (0,7–0,9) → câu chữ linh hoạt hơn, phù hợp viết thư chào thuê, nghĩ ý tưởng giữ khách."
+      },
+      {
+       "html": "<strong>5. Đa phương thức (Multimodal) &amp; Mô hình suy luận (Reasoning):</strong> AI ngày nay đọc được cả PDF, ảnh chụp bảng giá, biểu đồ (Multimodal). Đặc biệt, nhóm <em>Reasoning Model</em> (o3, Claude Thinking) dành vài giây tự lập luận nháp trước khi trả lời — cực kỳ hữu ích cho so sánh mâu thuẫn hợp đồng và thẩm định hồ sơ thầu.",
+       "level": 0,
+       "plain": "5. Đa phương thức (Multimodal) &amp; Mô hình suy luận (Reasoning): AI ngày nay đọc được cả PDF, ảnh chụp bảng giá, biểu đồ (Multimodal). Đặc biệt, nhóm Reasoning Model (o3, Claude Thinking) dành vài giây tự lập luận nháp trước khi trả lời — cực kỳ hữu ích cho so sánh mâu thuẫn hợp đồng và thẩm định hồ sơ thầu."
+      }
+     ]
+    },
+    {
+     "t": "widget",
+     "name": "flow",
+     "spec": {
+      "label": "Cơ chế hoạt động của LLM: dự đoán token tiếp theo và vì sao sinh ảo giác",
+      "w": 696,
+      "h": 156,
+      "nodes": [
+       {
+        "id": "in",
+        "x": 10,
+        "y": 26,
+        "w": 220,
+        "h": 72,
+        "t": [
+         "Câu đầu vào",
+         "(Prompt + Ngữ cảnh)"
+        ],
+        "k": "note"
+       },
+       {
+        "id": "llm",
+        "x": 268,
+        "y": 26,
+        "w": 140,
+        "h": 72,
+        "t": [
+         "LLM",
+         "Tính xác suất",
+         "token kế tiếp"
+        ],
+        "k": "brand"
+       },
+       {
+        "id": "pick",
+        "x": 444,
+        "y": 26,
+        "w": 130,
+        "h": 72,
+        "t": [
+         "Chọn token",
+         "theo mức",
+         "Temperature"
+        ],
+        "k": "note"
+       },
+       {
+        "id": "end",
+        "x": 608,
+        "y": 26,
+        "w": 76,
+        "h": 72,
+        "t": [
+         "Kết thúc",
+         "hoàn thành",
+         "câu trả lời"
+        ],
+        "k": "ok"
+       }
+      ],
+      "edges": [
+       {
+        "id": "e1",
+        "a": "in",
+        "b": "llm"
+       },
+       {
+        "id": "e2",
+        "a": "llm",
+        "b": "pick"
+       },
+       {
+        "id": "e4",
+        "a": "pick",
+        "b": "end"
+       },
+       {
+        "id": "e3",
+        "a": "pick",
+        "b": "in",
+        "d": "M509,98 V136 H120 V100",
+        "lb": "nối chữ vừa chọn vào câu và dự đoán tiếp"
+       }
+      ],
+      "scenarios": [
+       {
+        "name": "Kiến thức phổ thông (AI đã học)",
+        "intro": "Hỏi kiến thức luật/nghiệp vụ phổ biến mà mô hình đã đọc hàng triệu lần khi huấn luyện.",
+        "steps": [
+         {
+          "s": "Đọc câu",
+          "t": "Đưa câu hỏi vào Context Window",
+          "on": [
+           "in"
+          ],
+          "go": [],
+          "x": "Câu hỏi: 'Trong hợp đồng thuê văn phòng, chi phí hoàn trả mặt bằng tiếng Anh gọi là...'"
+         },
+         {
+          "s": "Tính xác suất",
+          "t": "Chấm điểm xác suất từng từ tiếp theo",
+          "on": [
+           "llm"
+          ],
+          "go": [
+           "e1"
+          ],
+          "x": "Thuật ngữ chuẩn trong ngành bất động sản thương mại có xác suất áp đảo.",
+          "msg": "tính xác suất",
+          "code": "reinstatement   88%\nrestoration      8%\nreturn fee       3%\n..."
+         },
+         {
+          "s": "Chọn từ",
+          "t": "Temperature thấp (0,1) → chọn từ xác suất cao nhất",
+          "on": [
+           "pick"
+          ],
+          "go": [
+           "e2"
+          ],
+          "x": "Chọn ngay 'reinstatement' một cách ổn định, lặp lại nhiều lần vẫn ra kết quả giống nhau.",
+          "msg": "reinstatement · 88%",
+          "tag": {
+           "pick": "88%"
+          },
+          "tone": {
+           "pick": "ok"
+          }
+         },
+         {
+          "s": "Hoàn thành",
+          "t": "Nối tiếp câu giải thích chính xác",
+          "on": [
+           "end"
+          ],
+          "go": [
+           "e4"
+          ],
+          "x": "AI giải thích trôi chảy vì đây là kiến thức phổ thông có sẵn trong tập huấn luyện.",
+          "msg": "Trả lời đúng",
+          "tone": {
+           "end": "ok"
+          }
+         }
+        ]
+       },
+       {
+        "name": "Dữ liệu nội bộ bị thiếu → Ảo giác",
+        "intro": "Hỏi một con số riêng của An Phát Office mà KHÔNG đính kèm tài liệu: 'Giá thuê sàn phòng C-501 tháng 11 là bao nhiêu?'",
+        "steps": [
+         {
+          "s": "Đọc câu",
+          "t": "Prompt không hề đính kèm bảng giá hay hợp đồng",
+          "on": [
+           "in"
+          ],
+          "go": [],
+          "x": "AI chỉ thấy tên phòng C-501 — không có bất kỳ dữ liệu nội bộ nào trong Context Window."
+         },
+         {
+          "s": "Xác suất phân tán",
+          "t": "AI chưa từng thấy bảng giá của An Phát Office",
+          "on": [
+           "llm"
+          ],
+          "go": [
+           "e1"
+          ],
+          "x": "Mô hình không có con số thật nên chia xác suất đều cho vài mức giá phổ biến trên thị trường.",
+          "msg": "không có dữ liệu!",
+          "code": "320.000 đ/m²   19%\n380.000 đ/m²   17%\n450.000 đ/m²   15%\n290.000 đ/m²   12%"
+         },
+         {
+          "s": "Vẫn phải đoán 1 số",
+          "t": "Nếu không có luật cấm, LLM chọn bừa 1 con số",
+          "on": [
+           "pick"
+          ],
+          "go": [
+           "e2"
+          ],
+          "x": "Mô hình chọn '320.000 đ/m²' dù thực tế An Phát niêm yết 350.000 đ/m² và giá sàn nội bộ khác hoàn toàn!",
+          "msg": "320.000 đ · 19%",
+          "tag": {
+           "pick": "BỊA SỐ!"
+          },
+          "tone": {
+           "pick": "bad"
+          }
+         },
+         {
+          "s": "Viết trôi chảy nhưng sai",
+          "t": "Giọng văn tự tin che giấu sự bịa đặt (Hallucination)",
+          "on": [
+           "end"
+          ],
+          "go": [
+           "e4"
+          ],
+          "x": "Bài học nền tảng: Muốn AI đúng dữ liệu công ty, BẮT BUỘC cấp tài liệu (Context/RAG) + đặt luật 'Thiếu dữ kiện thì ghi Chưa thể xác minh'.",
+          "msg": "Ảo giác!",
+          "tone": {
+           "end": "bad"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "caption": "Chạy mô phỏng 2 kịch bản để thấy trực quan cách AI dự đoán token và nguồn gốc gây ảo giác số liệu",
+     "plain": "Chạy mô phỏng 2 kịch bản để thấy trực quan cách AI dự đoán token và nguồn gốc gây ảo giác số liệu"
+    }
+   ],
+   "id": "s0"
+  },
+  {
+   "title": "B. Điều khiển AI như thế nào? (Hệ phân cấp & 4 kỹ thuật cốt lõi)",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Người dùng phổ thông thường hỏi AI như hỏi Google rồi thất vọng khi câu trả lời chung chung. <strong>Điều khiển AI chuyên nghiệp</strong> dựa trên 2 trụ cột: <em>Phân tầng chỉ dẫn</em> và <em>Kỹ thuật cấu trúc câu lệnh</em>.",
+     "plain": "Người dùng phổ thông thường hỏi AI như hỏi Google rồi thất vọng khi câu trả lời chung chung. Điều khiển AI chuyên nghiệp dựa trên 2 trụ cột: Phân tầng chỉ dẫn và Kỹ thuật cấu trúc câu lệnh."
+    },
+    {
+     "t": "figure",
+     "html": "<svg class=\"dg\" viewBox=\"0 0 720 212\" role=\"img\" aria-label=\"Ba tầng điều khiển AI và nguyên tắc ưu tiên chống thao túng\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-ctrl-3-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-ctrl-3-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-ctrl-3-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-ctrl-3-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-ctrl-3-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"14\" y=\"12\" width=\"220\" height=\"52\" rx=\"8\" class=\"r-brand\"/><text x=\"124.0\" y=\"34.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Tầng 1 – System Prompt</text><text x=\"124.0\" y=\"50.1\" font-size=\"10.5\" text-anchor=\"middle\">Luật nền, vai trò, giới hạn cấm</text><rect x=\"14\" y=\"76\" width=\"220\" height=\"52\" rx=\"8\" class=\"r-ok\"/><text x=\"124.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Tầng 2 – User Prompt</text><text x=\"124.0\" y=\"114.1\" font-size=\"10.5\" text-anchor=\"middle\">Nhiệm vụ, bảng đầu ra, ví dụ mẫu</text><rect x=\"14\" y=\"140\" width=\"220\" height=\"52\" rx=\"8\" class=\"r-acc\"/><text x=\"124.0\" y=\"162.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Tầng 3 – Dữ liệu đính kèm</text><text x=\"124.0\" y=\"178.1\" font-size=\"10.5\" text-anchor=\"middle\">PDF báo giá, email (không tin tuyệt đối)</text><line x1=\"234\" y1=\"38\" x2=\"286\" y2=\"38\" class=\"l-brand\" marker-end=\"url(#ex-ctrl-3-brand)\"/><line x1=\"234\" y1=\"102\" x2=\"286\" y2=\"102\" class=\"l-ok\" marker-end=\"url(#ex-ctrl-3-ok)\"/><line x1=\"234\" y1=\"166\" x2=\"286\" y2=\"166\" class=\"l-acc\" marker-end=\"url(#ex-ctrl-3-acc)\"/><rect x=\"290\" y=\"12\" width=\"416\" height=\"180\" rx=\"8\" class=\"box\"/><text x=\"498.0\" y=\"60.5\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Khung điều khiển 6 thành phần cho Giám đốc</text><text x=\"498.0\" y=\"75.7\" font-size=\"11.1\" text-anchor=\"middle\">1. Vai trò (Role) — Kỹ sư dự toán / Kiểm soát nội bộ</text><text x=\"498.0\" y=\"90.8\" font-size=\"11.1\" text-anchor=\"middle\">2. Ngữ cảnh (Context) — Chính sách An Phát, HSMT, mục tiêu</text><text x=\"498.0\" y=\"106.0\" font-size=\"11.1\" text-anchor=\"middle\">3. Nhiệm vụ từng bước (Chain-of-Thought) — Không gộp tắt</text><text x=\"498.0\" y=\"121.2\" font-size=\"11.1\" text-anchor=\"middle\">4. Định dạng đầu ra (Structured Output) — Bảng cột / JSON</text><text x=\"498.0\" y=\"136.4\" font-size=\"11.1\" text-anchor=\"middle\">5. Ví dụ mẫu (Few-shot) — 2–3 mẫu phân loại chuẩn</text><text x=\"498.0\" y=\"151.6\" font-size=\"11.1\" text-anchor=\"middle\">6. Ràng buộc &amp; Lối thoát — Cấm suy diễn; ghi 'Chưa xác minh'</text></svg>",
+     "caption": "Hệ phân cấp 3 tầng điều khiển AI (System > User > Dữ liệu) và Khung câu lệnh 6 thành phần",
+     "plain": "Hệ phân cấp 3 tầng điều khiển AI (System > User > Dữ liệu) và Khung câu lệnh 6 thành phần"
+    },
+    {
+     "t": "h3",
+     "text": "1. So sánh trực diện: Câu lệnh kém vs Câu lệnh chuẩn lãnh đạo"
     },
     {
      "t": "table",
      "rows": [
       [
        {
-        "html": "Lý thuyết nền tảng",
-        "plain": "Lý thuyết nền tảng"
+        "html": "Tình huống",
+        "plain": "Tình huống"
        },
        {
-        "html": "Thực hành đã triển khai",
-        "plain": "Thực hành đã triển khai"
+        "html": "Cách hỏi kém (dễ ra kết quả chung chung/sai)",
+        "plain": "Cách hỏi kém (dễ ra kết quả chung chung/sai)"
+       },
+       {
+        "html": "Cách điều khiển chuẩn 6 thành phần",
+        "plain": "Cách điều khiển chuẩn 6 thành phần"
        }
       ],
       [
        {
-        "html": "Nguyên lý hoạt động của AI tạo sinh (LLM)",
-        "plain": "Nguyên lý hoạt động của AI tạo sinh (LLM)"
+        "html": "<strong>Soát hợp đồng thuê</strong>",
+        "plain": "Soát hợp đồng thuê"
        },
        {
-        "html": "Sử dụng Add-in AI trực tiếp trong Word và Excel",
-        "plain": "Sử dụng Add-in AI trực tiếp trong Word và Excel"
+        "html": "<em>'Đọc hợp đồng này xem có ổn không?'</em>",
+        "plain": "'Đọc hợp đồng này xem có ổn không?'"
+       },
+       {
+        "html": "<em>'Đóng vai kiểm soát nội bộ bên cho thuê (An Phát). Đối chiếu V2 với chuẩn cọc 3 tháng, tăng giá 5%/năm, hoàn trả nguyên trạng. Lập bảng 5 cột: Điều khoản | Rủi ro | Căn cứ | Mức độ | Đề xuất sửa. Không suy diễn nếu thiếu.'</em>",
+        "plain": "'Đóng vai kiểm soát nội bộ bên cho thuê (An Phát). Đối chiếu V2 với chuẩn cọc 3 tháng, tăng giá 5%/năm, hoàn trả nguyên trạng. Lập bảng 5 cột: Điều khoản | Rủi ro | Căn cứ | Mức độ | Đề xuất sửa. Không suy diễn nếu thiếu.'"
        }
       ],
       [
        {
-        "html": "Khả năng và giới hạn của AI (chống phụ thuộc mù quáng)",
-        "plain": "Khả năng và giới hạn của AI (chống phụ thuộc mù quáng)"
+        "html": "<strong>Bóc tách báo giá</strong>",
+        "plain": "Bóc tách báo giá"
        },
        {
-        "html": "Soạn thảo, chuẩn hóa và rút gọn văn bản hành chính",
-        "plain": "Soạn thảo, chuẩn hóa và rút gọn văn bản hành chính"
+        "html": "<em>'Xem hộ tôi nhà thầu nào rẻ hơn?'</em>",
+        "plain": "'Xem hộ tôi nhà thầu nào rẻ hơn?'"
+       },
+       {
+        "html": "<em>'Đóng vai kỹ sư dự toán. Tách đủ 8 hạng mục theo HSMT, kiểm tra từng dòng KL × Đơn giá, quy đổi cùng VAT 10%, đánh dấu mục bỏ sót &amp; trích trang nguồn. Sau đó mới kết luận.'</em>",
+        "plain": "'Đóng vai kỹ sư dự toán. Tách đủ 8 hạng mục theo HSMT, kiểm tra từng dòng KL × Đơn giá, quy đổi cùng VAT 10%, đánh dấu mục bỏ sót &amp; trích trang nguồn. Sau đó mới kết luận.'"
        }
       ],
       [
        {
-        "html": "Kỹ thuật đặt câu lệnh – Prompt Engineering",
-        "plain": "Kỹ thuật đặt câu lệnh – Prompt Engineering"
+        "html": "<strong>Phân tích công nợ</strong>",
+        "plain": "Phân tích công nợ"
        },
        {
-        "html": "Làm sạch, tách cột và chuẩn hóa bảng dữ liệu",
-        "plain": "Làm sạch, tách cột và chuẩn hóa bảng dữ liệu"
-       }
-      ],
-      [
-       {
-        "html": "Cung cấp ngữ cảnh (Context) cho AI",
-        "plain": "Cung cấp ngữ cảnh (Context) cho AI"
+        "html": "<em>'Tóm tắt tình hình tháng 11 giúp tôi.'</em>",
+        "plain": "'Tóm tắt tình hình tháng 11 giúp tôi.'"
        },
        {
-        "html": "Tạo và giải thích công thức Excel tự động",
-        "plain": "Tạo và giải thích công thức Excel tự động"
-       }
-      ],
-      [
-       {
-        "html": "Kiểm soát và xác minh kết quả đầu ra",
-        "plain": "Kiểm soát và xác minh kết quả đầu ra"
-       },
-       {
-        "html": "Tổng hợp và trích xuất thông tin cơ bản",
-        "plain": "Tổng hợp và trích xuất thông tin cơ bản"
+        "html": "<em>'Dựa trên file CSV 4 tòa nhà, tính biên lợi nhuận gộp và tỷ trọng công nợ từng tòa bằng Python. Chỉ ra 1 tòa ưu tiên cao nhất và đề xuất 3 việc làm trong 15 ngày tới.'</em>",
+        "plain": "'Dựa trên file CSV 4 tòa nhà, tính biên lợi nhuận gộp và tỷ trọng công nợ từng tòa bằng Python. Chỉ ra 1 tòa ưu tiên cao nhất và đề xuất 3 việc làm trong 15 ngày tới.'"
        }
       ]
      ]
     },
     {
-     "t": "figure",
-     "html": "<svg class=\"dg\" viewBox=\"0 0 720 240\" role=\"img\" aria-label=\"Sáu cấp độ ứng dụng AI dành cho Giám đốc công ty cho thuê văn phòng\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-6cap-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-6cap-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-6cap-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-6cap-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-6cap-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"8\" y=\"126\" width=\"110\" height=\"68\" rx=\"8\" class=\"box\"/><text x=\"63.0\" y=\"144\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 1</text><text x=\"63.0\" y=\"164\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Assistant</text><text x=\"63.0\" y=\"181\" font-size=\"10.5\" text-anchor=\"middle\">Word, Excel</text><rect x=\"126\" y=\"104\" width=\"110\" height=\"90\" rx=\"8\" class=\"r-brand\"/><text x=\"181.0\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 2</text><text x=\"181.0\" y=\"142\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Extractor</text><text x=\"181.0\" y=\"159\" font-size=\"10.5\" text-anchor=\"middle\">Bóc tách, soát lỗi</text><rect x=\"244\" y=\"82\" width=\"110\" height=\"112\" rx=\"8\" class=\"r-brand\"/><text x=\"299.0\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 3</text><text x=\"299.0\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Analyst</text><text x=\"299.0\" y=\"137\" font-size=\"10.5\" text-anchor=\"middle\">KPI, kịch bản</text><rect x=\"362\" y=\"60\" width=\"110\" height=\"134\" rx=\"8\" class=\"r-acc\"/><text x=\"417.0\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 4</text><text x=\"417.0\" y=\"98\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Knowledge</text><text x=\"417.0\" y=\"115\" font-size=\"10.5\" text-anchor=\"middle\">Tri thức, bảo mật</text><rect x=\"480\" y=\"38\" width=\"110\" height=\"156\" rx=\"8\" class=\"r-brand\"/><text x=\"535.0\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 5</text><text x=\"535.0\" y=\"76\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Automation</text><text x=\"535.0\" y=\"93\" font-size=\"10.5\" text-anchor=\"middle\">Tự động quy trình</text><rect x=\"598\" y=\"16\" width=\"110\" height=\"178\" rx=\"8\" class=\"r-ok\"/><text x=\"653.0\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 6</text><text x=\"653.0\" y=\"54\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Application</text><text x=\"653.0\" y=\"71\" font-size=\"10.5\" text-anchor=\"middle\">Web App nội bộ</text><line x1=\"10\" y1=\"212\" x2=\"708\" y2=\"212\" class=\"l-brand\" marker-end=\"url(#ex-6cap-brand)\"/><text x=\"360\" y=\"230\" font-size=\"11.5\" text-anchor=\"middle\" class=\"f-mut\">Dự án xuyên suốt: Dữ liệu An Phát Office đi qua cả 6 buổi từ bảng Excel đến Web App quản trị</text></svg>",
-     "caption": "Buổi 1 là bước đệm AI Assistant để chuyển lên 5 cấp độ quản trị cao hơn từ Buổi 2–6",
-     "plain": "Buổi 1 là bước đệm AI Assistant để chuyển lên 5 cấp độ quản trị cao hơn từ Buổi 2–6"
-    }
-   ],
-   "id": "s0"
-  },
-  {
-   "title": "Chuẩn hóa Prompt 5 thành phần cho lãnh đạo",
-   "kind": "content",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "Để AI trả kết quả sắc nét ngay từ lần đầu mà không cần nhắc lại nhiều lần, mỗi câu lệnh quản trị nên đủ 5 phần:",
-     "plain": "Để AI trả kết quả sắc nét ngay từ lần đầu mà không cần nhắc lại nhiều lần, mỗi câu lệnh quản trị nên đủ 5 phần:"
+     "t": "h3",
+     "text": "2. Bốn kỹ thuật điều khiển AI bắt buộc phải biết (kèm ví dụ)"
     },
     {
-     "t": "list",
-     "ordered": true,
-     "items": [
-      {
-       "html": "<strong>Vai trò (Role):</strong> Giao đúng góc nhìn chuyên môn (VD: <em>chuyên viên kiểm soát nội bộ</em>, <em>kỹ sư kinh tế xây dựng</em>).",
-       "level": 0,
-       "plain": "Vai trò (Role): Giao đúng góc nhìn chuyên môn (VD: chuyên viên kiểm soát nội bộ, kỹ sư kinh tế xây dựng)."
-      },
-      {
-       "html": "<strong>Ngữ cảnh (Context):</strong> Đặc thù công ty cho thuê văn phòng, diện tích, quy định nội bộ hoặc mục tiêu đàm phán.",
-       "level": 0,
-       "plain": "Ngữ cảnh (Context): Đặc thù công ty cho thuê văn phòng, diện tích, quy định nội bộ hoặc mục tiêu đàm phán."
-      },
-      {
-       "html": "<strong>Nhiệm vụ từng bước (Task):</strong> Tách thành 3–5 gạch đầu dòng rõ ràng thay vì một câu mơ hồ.",
-       "level": 0,
-       "plain": "Nhiệm vụ từng bước (Task): Tách thành 3–5 gạch đầu dòng rõ ràng thay vì một câu mơ hồ."
-      },
-      {
-       "html": "<strong>Định dạng đầu ra (Output Format):</strong> Ép xuất thành bảng gồm đúng các cột cần đọc nhanh.",
-       "level": 0,
-       "plain": "Định dạng đầu ra (Output Format): Ép xuất thành bảng gồm đúng các cột cần đọc nhanh."
-      },
-      {
-       "html": "<strong>Ràng buộc chống bịa (Guardrail):</strong> Bắt buộc trích dẫn trang/dòng gốc; thiếu thông tin thì ghi rõ <em>Chưa thể xác minh</em>.",
-       "level": 0,
-       "plain": "Ràng buộc chống bịa (Guardrail): Bắt buộc trích dẫn trang/dòng gốc; thiếu thông tin thì ghi rõ Chưa thể xác minh."
-      }
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Kỹ thuật",
+        "plain": "Kỹ thuật"
+       },
+       {
+        "html": "Cách hoạt động",
+        "plain": "Cách hoạt động"
+       },
+       {
+        "html": "Ví dụ áp dụng cụ thể",
+        "plain": "Ví dụ áp dụng cụ thể"
+       }
+      ],
+      [
+       {
+        "html": "<strong>1. Few-shot (Cho ví dụ mẫu)</strong>",
+        "plain": "1. Few-shot (Cho ví dụ mẫu)"
+       },
+       {
+        "html": "Đưa 2–3 ví dụ đầu vào → đầu ra chuẩn ngay trong prompt thay vì chỉ giải thích bằng lời.",
+        "plain": "Đưa 2–3 ví dụ đầu vào → đầu ra chuẩn ngay trong prompt thay vì chỉ giải thích bằng lời."
+       },
+       {
+        "html": "Khi phân loại email khách thuê: đưa sẵn 3 mẫu (Chảy nước điều hòa → Kỹ thuật/Khẩn cấp; Xin gia hạn nộp tiền → Kế toán; Hỏi mở rộng 40 m² → Kinh doanh).",
+        "plain": "Khi phân loại email khách thuê: đưa sẵn 3 mẫu (Chảy nước điều hòa → Kỹ thuật/Khẩn cấp; Xin gia hạn nộp tiền → Kế toán; Hỏi mở rộng 40 m² → Kinh doanh)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>2. Chain-of-Thought (Suy luận từng bước)</strong>",
+        "plain": "2. Chain-of-Thought (Suy luận từng bước)"
+       },
+       {
+        "html": "Yêu cầu AI làm rõ từng bước trung gian trước khi đưa ra kết luận cuối cùng.",
+        "plain": "Yêu cầu AI làm rõ từng bước trung gian trước khi đưa ra kết luận cuối cùng."
+       },
+       {
+        "html": "Bắt AI: Bước 1 tách 8 hạng mục → Bước 2 kiểm tra phép nhân từng dòng → Bước 3 cộng bù mục thiếu → Bước 4 mới so sánh Minh Quân vs Hưng Thịnh.",
+        "plain": "Bắt AI: Bước 1 tách 8 hạng mục → Bước 2 kiểm tra phép nhân từng dòng → Bước 3 cộng bù mục thiếu → Bước 4 mới so sánh Minh Quân vs Hưng Thịnh."
+       }
+      ],
+      [
+       {
+        "html": "<strong>3. Structured Output (Ép định dạng chuẩn)</strong>",
+        "plain": "3. Structured Output (Ép định dạng chuẩn)"
+       },
+       {
+        "html": "Khóa chặt đầu ra thành bảng đúng tên cột hoặc JSON để đưa thẳng vào Excel/Automation.",
+        "plain": "Khóa chặt đầu ra thành bảng đúng tên cột hoặc JSON để đưa thẳng vào Excel/Automation."
+       },
+       {
+        "html": "Ép xuất đúng 8 cột BOQ hoặc JSON <code>{\"nha_thau\": ..., \"tong_tien\": ..., \"vat\": ...}</code>, cấm thêm lời mở đầu/kết bài thừa.",
+        "plain": "Ép xuất đúng 8 cột BOQ hoặc JSON {\"nha_thau\": ..., \"tong_tien\": ..., \"vat\": ...}, cấm thêm lời mở đầu/kết bài thừa."
+       }
+      ],
+      [
+       {
+        "html": "<strong>4. Negative Constraints &amp; Fallback</strong>",
+        "plain": "4. Negative Constraints &amp; Fallback"
+       },
+       {
+        "html": "Ghi rõ những điều AI <strong>cấm làm</strong> và câu trả lời thay thế khi thiếu dữ liệu.",
+        "plain": "Ghi rõ những điều AI cấm làm và câu trả lời thay thế khi thiếu dữ liệu."
+       },
+       {
+        "html": "<em>'Cấm tự ước lượng đơn giá thị trường. Nếu mục nào mờ hoặc thiếu, bắt buộc ghi: Chưa thể xác minh từ tài liệu gốc.'</em>",
+        "plain": "'Cấm tự ước lượng đơn giá thị trường. Nếu mục nào mờ hoặc thiếu, bắt buộc ghi: Chưa thể xác minh từ tài liệu gốc.'"
+       }
+      ]
      ]
     },
     {
@@ -135,14 +432,14 @@
      "ordered": true,
      "items": [
       {
-       "html": "Vì sao phải tách rõ yêu cầu 'Định dạng đầu ra' trong prompt cho Giám đốc?",
+       "html": "Vì sao đặt 3 ví dụ mẫu (Few-shot) lại hiệu quả hơn viết 1 đoạn giải thích dài dòng?",
        "level": 0,
-       "plain": "Vì sao phải tách rõ yêu cầu 'Định dạng đầu ra' trong prompt cho Giám đốc?"
+       "plain": "Vì sao đặt 3 ví dụ mẫu (Few-shot) lại hiệu quả hơn viết 1 đoạn giải thích dài dòng?"
       },
       {
-       "html": "Câu ràng buộc nào giúp hạn chế AI tự đoán số liệu còn thiếu?",
+       "html": "Sự khác nhau giữa Tầng 1 (System Prompt) và Tầng 3 (Dữ liệu đính kèm như email/báo giá)?",
        "level": 0,
-       "plain": "Câu ràng buộc nào giúp hạn chế AI tự đoán số liệu còn thiếu?"
+       "plain": "Sự khác nhau giữa Tầng 1 (System Prompt) và Tầng 3 (Dữ liệu đính kèm như email/báo giá)?"
       }
      ]
     },
@@ -155,17 +452,109 @@
        "ordered": true,
        "items": [
         {
-         "html": "Giúp lãnh đạo đọc quét được ngay rủi ro và con số trong 30 giây dạng bảng thay vì phải đọc 2 trang chữ dài dòng.",
+         "html": "Vì AI bắt chước mẫu rất mạnh: 3 ví dụ mẫu khóa luôn cả định dạng, cách gọi tên phòng ban và mức độ ngắn gọn mà không gây hiểu nhầm.",
          "level": 0,
-         "plain": "Giúp lãnh đạo đọc quét được ngay rủi ro và con số trong 30 giây dạng bảng thay vì phải đọc 2 trang chữ dài dòng."
+         "plain": "Vì AI bắt chước mẫu rất mạnh: 3 ví dụ mẫu khóa luôn cả định dạng, cách gọi tên phòng ban và mức độ ngắn gọn mà không gây hiểu nhầm."
         },
         {
-         "html": "\"Không tự suy diễn dữ liệu còn thiếu. Mọi phát hiện phải ghi rõ vị trí nguồn; nếu không đủ căn cứ, ghi rõ 'Chưa thể xác minh'.\"",
+         "html": "System Prompt là luật nền tối cao của doanh nghiệp; dữ liệu đính kèm chỉ là nội dung để xử lý, không bao giờ được phép thay đổi hay ghi đè luật nền (chống Prompt Injection).",
          "level": 0,
-         "plain": "\"Không tự suy diễn dữ liệu còn thiếu. Mọi phát hiện phải ghi rõ vị trí nguồn; nếu không đủ căn cứ, ghi rõ 'Chưa thể xác minh'.\""
+         "plain": "System Prompt là luật nền tối cao của doanh nghiệp; dữ liệu đính kèm chỉ là nội dung để xử lý, không bao giờ được phép thay đổi hay ghi đè luật nền (chống Prompt Injection)."
         }
        ]
       }
+     ]
+    }
+   ],
+   "id": "s1"
+  },
+  {
+   "title": "C. Khả năng, Giới hạn & Bản đồ 7 cách kết nối AI vào công việc",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Để AI không chỉ là công cụ 'hỏi cho vui' mà làm được việc thật trong công ty, Giám đốc cần nắm rõ <strong>7 cách kết nối AI với công cụ và dữ liệu doanh nghiệp</strong> (xem bảng chi tiết đầy đủ tại mục <em>Tổng quan → Nền tảng 3</em>):",
+     "plain": "Để AI không chỉ là công cụ 'hỏi cho vui' mà làm được việc thật trong công ty, Giám đốc cần nắm rõ 7 cách kết nối AI với công cụ và dữ liệu doanh nghiệp (xem bảng chi tiết đầy đủ tại mục Tổng quan → Nền tảng 3):"
+    },
+    {
+     "t": "figure",
+     "html": "<svg class=\"dg\" viewBox=\"0 0 720 246\" role=\"img\" aria-label=\"Bảy cách kết nối AI với công cụ và dữ liệu doanh nghiệp từ dễ đến tự động\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-7conn-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-7conn-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-7conn-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-7conn-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-7conn-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"10\" y=\"8\" width=\"188\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"104.0\" y=\"25.5\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">1. Chat UI (Tải tệp)</text><rect x=\"206\" y=\"8\" width=\"404\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"408.0\" y=\"25.4\" font-size=\"11\" text-anchor=\"middle\">Tải PDF/Excel thủ công lên ChatGPT, Claude</text><rect x=\"618\" y=\"8\" width=\"92\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"664.0\" y=\"25.4\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">Buổi 1–2</text><rect x=\"10\" y=\"41\" width=\"188\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"104.0\" y=\"58.5\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">2. Add-in Văn phòng</text><rect x=\"206\" y=\"41\" width=\"404\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"408.0\" y=\"58.4\" font-size=\"11\" text-anchor=\"middle\">AI chạy ngay trong Word, Excel, Copilot</text><rect x=\"618\" y=\"41\" width=\"92\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"664.0\" y=\"58.4\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">Buổi 1</text><rect x=\"10\" y=\"74\" width=\"188\" height=\"27\" rx=\"8\" class=\"r-brand\"/><text x=\"104.0\" y=\"91.5\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">3. Kho tri thức (RAG)</text><rect x=\"206\" y=\"74\" width=\"404\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"408.0\" y=\"91.3\" font-size=\"11\" text-anchor=\"middle\">NotebookLM / Project nối Sổ tay &amp; quy trình</text><rect x=\"618\" y=\"74\" width=\"92\" height=\"27\" rx=\"8\" class=\"r-brand\"/><text x=\"664.0\" y=\"91.3\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">Buổi 4</text><rect x=\"10\" y=\"107\" width=\"188\" height=\"27\" rx=\"8\" class=\"r-brand\"/><text x=\"104.0\" y=\"124.5\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">4. Code Interpreter</text><rect x=\"206\" y=\"107\" width=\"404\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"408.0\" y=\"124.3\" font-size=\"11\" text-anchor=\"middle\">AI tự viết &amp; chạy Python trên CSV/BOQ lớn</text><rect x=\"618\" y=\"107\" width=\"92\" height=\"27\" rx=\"8\" class=\"r-brand\"/><text x=\"664.0\" y=\"124.3\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">Buổi 2–3</text><rect x=\"10\" y=\"140\" width=\"188\" height=\"27\" rx=\"8\" class=\"r-acc\"/><text x=\"104.0\" y=\"157.5\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">5. API &amp; Automation</text><rect x=\"206\" y=\"140\" width=\"404\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"408.0\" y=\"157.3\" font-size=\"11\" text-anchor=\"middle\">n8n / Make / Power Automate + OpenAI API</text><rect x=\"618\" y=\"140\" width=\"92\" height=\"27\" rx=\"8\" class=\"r-acc\"/><text x=\"664.0\" y=\"157.3\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">Buổi 5</text><rect x=\"10\" y=\"173\" width=\"188\" height=\"27\" rx=\"8\" class=\"r-acc\"/><text x=\"104.0\" y=\"190.5\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">6. Tool Use &amp; MCP</text><rect x=\"206\" y=\"173\" width=\"404\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"408.0\" y=\"190.3\" font-size=\"11\" text-anchor=\"middle\">AI chủ động đọc Sheets, Drive, Email qua MCP</text><rect x=\"618\" y=\"173\" width=\"92\" height=\"27\" rx=\"8\" class=\"r-acc\"/><text x=\"664.0\" y=\"190.3\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">Buổi 5</text><rect x=\"10\" y=\"206\" width=\"188\" height=\"27\" rx=\"8\" class=\"r-ok\"/><text x=\"104.0\" y=\"223.5\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">7. Web App nội bộ</text><rect x=\"206\" y=\"206\" width=\"404\" height=\"27\" rx=\"8\" class=\"box\"/><text x=\"408.0\" y=\"223.3\" font-size=\"11\" text-anchor=\"middle\">Vibe Coding dựng Apps Script + Sheets/Drive</text><rect x=\"618\" y=\"206\" width=\"92\" height=\"27\" rx=\"8\" class=\"r-ok\"/><text x=\"664.0\" y=\"223.3\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">Buổi 6</text></svg>",
+     "caption": "7 tầng kết nối AI với công cụ làm việc — toàn bộ 6 buổi học sẽ đi lần lượt qua đủ 7 tầng này",
+     "plain": "7 tầng kết nối AI với công cụ làm việc — toàn bộ 6 buổi học sẽ đi lần lượt qua đủ 7 tầng này"
+    },
+    {
+     "t": "h3",
+     "text": "Nền tảng thực hành văn phòng đã triển khai (Buổi 1 – Đã học)"
+    },
+    {
+     "t": "p",
+     "html": "Buổi 1 khởi đầu ở <strong>Tầng 1 (Chat UI)</strong> và <strong>Tầng 2 (Add-in Word, Excel)</strong> để học viên thành thạo thao tác nền tảng trước khi lên các tầng kết nối cao hơn ở Buổi 2–6:",
+     "plain": "Buổi 1 khởi đầu ở Tầng 1 (Chat UI) và Tầng 2 (Add-in Word, Excel) để học viên thành thạo thao tác nền tảng trước khi lên các tầng kết nối cao hơn ở Buổi 2–6:"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Lý thuyết nền tảng",
+        "plain": "Lý thuyết nền tảng"
+       },
+       {
+        "html": "Thực hành trực tiếp trên Word &amp; Excel",
+        "plain": "Thực hành trực tiếp trên Word &amp; Excel"
+       }
+      ],
+      [
+       {
+        "html": "Cơ chế Token, Context Window, Temperature &amp; Ảo giác",
+        "plain": "Cơ chế Token, Context Window, Temperature &amp; Ảo giác"
+       },
+       {
+        "html": "Sử dụng Add-in ChatGPT / Claude ngay trong Word và Excel",
+        "plain": "Sử dụng Add-in ChatGPT / Claude ngay trong Word và Excel"
+       }
+      ],
+      [
+       {
+        "html": "Khả năng vượt trội &amp; 5 giới hạn của AI",
+        "plain": "Khả năng vượt trội &amp; 5 giới hạn của AI"
+       },
+       {
+        "html": "Soạn thảo, chuẩn hóa và rút gọn công văn/thông báo khách thuê",
+        "plain": "Soạn thảo, chuẩn hóa và rút gọn công văn/thông báo khách thuê"
+       }
+      ],
+      [
+       {
+        "html": "Hệ phân cấp 3 tầng &amp; Khung Prompt 6 thành phần",
+        "plain": "Hệ phân cấp 3 tầng &amp; Khung Prompt 6 thành phần"
+       },
+       {
+        "html": "Làm sạch, tách cột và chuẩn hóa bảng danh sách hợp đồng",
+        "plain": "Làm sạch, tách cột và chuẩn hóa bảng danh sách hợp đồng"
+       }
+      ],
+      [
+       {
+        "html": "4 kỹ thuật điều khiển (Few-shot, CoT, Structured Output, Fallback)",
+        "plain": "4 kỹ thuật điều khiển (Few-shot, CoT, Structured Output, Fallback)"
+       },
+       {
+        "html": "Tạo công thức Excel lọc công nợ quá hạn &amp; kiểm tra trên dòng mẫu",
+        "plain": "Tạo công thức Excel lọc công nợ quá hạn &amp; kiểm tra trên dòng mẫu"
+       }
+      ],
+      [
+       {
+        "html": "Bản đồ 7 cách kết nối AI với công cụ doanh nghiệp",
+        "plain": "Bản đồ 7 cách kết nối AI với công cụ doanh nghiệp"
+       },
+       {
+        "html": "Trích xuất thông tin cơ bản &amp; kiểm chứng kết quả đầu ra",
+        "plain": "Trích xuất thông tin cơ bản &amp; kiểm chứng kết quả đầu ra"
+       }
+      ]
      ]
     },
     {
@@ -175,16 +564,16 @@
      "inline": false
     }
    ],
-   "id": "s1"
+   "id": "s2"
   },
   {
-   "title": "Thực hành 1 – Chốt danh mục đầu việc xuyên suốt",
+   "title": "D. Thực hành 1 – Chốt nền tảng điều khiển & 3 đầu việc xuyên suốt",
    "kind": "practice",
    "blocks": [
     {
      "t": "p",
-     "html": "Hoàn thành phiếu dưới đây để hệ thống hóa nền tảng Buổi 1 và xác định 3 bài toán thực tế nhất của doanh nghiệp sẽ theo sát xuyên suốt Buổi 2–6.",
-     "plain": "Hoàn thành phiếu dưới đây để hệ thống hóa nền tảng Buổi 1 và xác định 3 bài toán thực tế nhất của doanh nghiệp sẽ theo sát xuyên suốt Buổi 2–6."
+     "html": "Hoàn thành phiếu dưới đây để áp dụng ngay khung Prompt 6 thành phần và chốt 3 đầu việc thực tế nhất của công ty sẽ theo sát xuyên suốt Buổi 2–6.",
+     "plain": "Hoàn thành phiếu dưới đây để áp dụng ngay khung Prompt 6 thành phần và chốt 3 đầu việc thực tế nhất của công ty sẽ theo sát xuyên suốt Buổi 2–6."
     },
     {
      "t": "activity",
@@ -199,19 +588,19 @@
     },
     {
      "t": "p",
-     "html": "3 nhóm đầu việc thường mang lại hiệu quả rõ rệt nhất ngay từ Buổi 2 ở công ty cho thuê văn phòng: (1) Bóc tách & so sánh báo giá cải tạo/bảo trì tòa nhà; (2) Rà soát hợp đồng thuê bản khách sửa; (3) Tổng hợp & đối chiếu công nợ định kỳ.",
-     "plain": "3 nhóm đầu việc thường mang lại hiệu quả rõ rệt nhất ngay từ Buổi 2 ở công ty cho thuê văn phòng: (1) Bóc tách & so sánh báo giá cải tạo/bảo trì tòa nhà; (2) Rà soát hợp đồng thuê bản khách sửa; (3) Tổng hợp & đối chiếu công nợ định kỳ.",
+     "html": "3 nhóm đầu việc mang lại hiệu quả rõ rệt nhất ở công ty cho thuê văn phòng: (1) Bóc tách &amp; so sánh báo giá cải tạo/bảo trì tòa nhà (Tầng 1 + Tầng 4 Code Interpreter); (2) Rà soát hợp đồng thuê bản khách sửa (Tầng 1 + kiểm tra chéo 2 AI); (3) Tổng hợp &amp; cảnh báo công nợ định kỳ (Tầng 5 API/Automation).",
+     "plain": "3 nhóm đầu việc mang lại hiệu quả rõ rệt nhất ở công ty cho thuê văn phòng: (1) Bóc tách &amp; so sánh báo giá cải tạo/bảo trì tòa nhà (Tầng 1 + Tầng 4 Code Interpreter); (2) Rà soát hợp đồng thuê bản khách sửa (Tầng 1 + kiểm tra chéo 2 AI); (3) Tổng hợp &amp; cảnh báo công nợ định kỳ (Tầng 5 API/Automation).",
      "reveal": "ex01-th1"
     },
     {
      "t": "p",
-     "html": "<strong>Lưu ý:</strong> Prompt mẫu tốt phải có đủ 5 thành phần và có cột đầu ra cụ thể; tránh viết chung chung như 'kiểm tra giúp tôi file này'.",
-     "plain": "Lưu ý: Prompt mẫu tốt phải có đủ 5 thành phần và có cột đầu ra cụ thể; tránh viết chung chung như 'kiểm tra giúp tôi file này'.",
+     "html": "<strong>Lưu ý:</strong> Prompt mẫu tốt phải có đủ 6 thành phần (gồm định dạng cột bảng rõ ràng và ràng buộc chống bịa <em>'Chưa thể xác minh'</em>).",
+     "plain": "Lưu ý: Prompt mẫu tốt phải có đủ 6 thành phần (gồm định dạng cột bảng rõ ràng và ràng buộc chống bịa 'Chưa thể xác minh').",
      "reveal": "ex01-th1"
     }
    ],
    "activity": "ex01-th1",
-   "id": "s2"
+   "id": "s3"
   },
   {
    "title": "Tổng kết Buổi 1",
@@ -219,8 +608,8 @@
    "blocks": [
     {
      "t": "p",
-     "html": "Từ Buổi 2 trở đi, lớp sẽ không dừng ở soạn thảo văn bản mà bước ngay vào bài toán giá trị nhất với Giám đốc: <strong>bóc tách tài liệu phức tạp (báo giá công trình, hồ sơ thầu) và kiểm soát chất lượng công việc.</strong>",
-     "plain": "Từ Buổi 2 trở đi, lớp sẽ không dừng ở soạn thảo văn bản mà bước ngay vào bài toán giá trị nhất với Giám đốc: bóc tách tài liệu phức tạp (báo giá công trình, hồ sơ thầu) và kiểm soát chất lượng công việc.",
+     "html": "Sau khi nắm vững <strong>AI hoạt động ra sao, cách điều khiển chính xác, khả năng/giới hạn và 7 cách kết nối công cụ</strong>, từ Buổi 2 trở đi lớp sẽ đi thẳng vào ứng dụng thực chiến: <strong>bóc tách báo giá công trình, hồ sơ đấu thầu và kiểm soát 2 lớp.</strong>",
+     "plain": "Sau khi nắm vững AI hoạt động ra sao, cách điều khiển chính xác, khả năng/giới hạn và 7 cách kết nối công cụ, từ Buổi 2 trở đi lớp sẽ đi thẳng vào ứng dụng thực chiến: bóc tách báo giá công trình, hồ sơ đấu thầu và kiểm soát 2 lớp.",
      "callout": "apply"
     },
     {
@@ -230,19 +619,79 @@
      "inline": false
     }
    ],
-   "id": "s3"
+   "id": "s4"
   },
   {
    "title": "Ghi chú cho giảng viên",
    "kind": "teacher",
    "blocks": [
     {
-     "t": "p",
-     "html": "Buổi 1 đã hoàn thành với học viên. Đầu Buổi 2 chỉ cần dành 5–7 phút điểm nhanh lại bảng nền tảng này và cho học viên chốt 3 đầu việc ưu tiên.",
-     "plain": "Buổi 1 đã hoàn thành với học viên. Đầu Buổi 2 chỉ cần dành 5–7 phút điểm nhanh lại bảng nền tảng này và cho học viên chốt 3 đầu việc ưu tiên."
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Thời lượng",
+        "plain": "Thời lượng"
+       },
+       {
+        "html": "Nhịp triển khai nền tảng (180 phút)",
+        "plain": "Nhịp triển khai nền tảng (180 phút)"
+       }
+      ],
+      [
+       {
+        "html": "35 phút",
+        "plain": "35 phút"
+       },
+       {
+        "html": "Phần A: AI hoạt động ra sao — chạy FlowDemo dự đoán token & giải thích trực quan nguồn gốc ảo giác, Context Window, Temperature.",
+        "plain": "Phần A: AI hoạt động ra sao — chạy FlowDemo dự đoán token & giải thích trực quan nguồn gốc ảo giác, Context Window, Temperature."
+       }
+      ],
+      [
+       {
+        "html": "40 phút",
+        "plain": "40 phút"
+       },
+       {
+        "html": "Phần B: Điều khiển AI — phân tầng 3 lớp, so sánh Prompt kém vs chuẩn, thực hành nhanh Few-shot & Structured Output.",
+        "plain": "Phần B: Điều khiển AI — phân tầng 3 lớp, so sánh Prompt kém vs chuẩn, thực hành nhanh Few-shot & Structured Output."
+       }
+      ],
+      [
+       {
+        "html": "25 phút",
+        "plain": "25 phút"
+       },
+       {
+        "html": "Phần C: Khả năng/giới hạn & Bản đồ 7 cách kết nối công cụ (giúp Giám đốc thấy rõ toàn cảnh 6 buổi).",
+        "plain": "Phần C: Khả năng/giới hạn & Bản đồ 7 cách kết nối công cụ (giúp Giám đốc thấy rõ toàn cảnh 6 buổi)."
+       }
+      ],
+      [
+       {
+        "html": "10 phút",
+        "plain": "10 phút"
+       },
+       {
+        "html": "Kiểm tra nhanh 4 câu & chữa ngay tại lớp.",
+        "plain": "Kiểm tra nhanh 4 câu & chữa ngay tại lớp."
+       }
+      ],
+      [
+       {
+        "html": "70 phút",
+        "plain": "70 phút"
+       },
+       {
+        "html": "Thực hành trực tiếp trên Word/Excel Add-in, hoàn thiện Phiếu Thực hành 1 và chốt 3 đầu việc thật của công ty.",
+        "plain": "Thực hành trực tiếp trên Word/Excel Add-in, hoàn thiện Phiếu Thực hành 1 và chốt 3 đầu việc thật của công ty."
+       }
+      ]
+     ]
     }
    ],
-   "id": "s4"
+   "id": "s5"
   }
  ],
  "activities": [
@@ -251,103 +700,103 @@
    "type": "mcq",
    "scope": "student",
    "title": "Kiểm tra nhanh Buổi 1",
-   "intro": "4 câu ngắn ôn lại nguyên tắc dùng AI nền tảng trên Word và Excel.",
+   "intro": "4 câu kiểm tra nền tảng: AI hoạt động ra sao, cách điều khiển, khả năng và cách kết nối AI vào công việc.",
    "questions": [
     {
      "id": "q1",
-     "text": "Khi yêu cầu AI tạo công thức Excel tính công nợ quá hạn, bước nào quan trọng nhất để tránh sai sót?",
+     "text": "Vì sao khi bạn hỏi ChatGPT 'Giá thuê sàn phòng C-501 của An Phát Office là bao nhiêu?' mà KHÔNG đính kèm bảng giá, AI vẫn hay trả lời một con số nghe rất tự tin?",
      "options": [
       {
        "key": "A",
-       "text": "Chỉ mô tả chung chung 'tính công nợ giúp tôi'"
+       "text": "Vì AI tự động truy cập vào máy tính kế toán của công ty bạn"
       },
       {
        "key": "B",
-       "text": "Nêu rõ tên cột, kiểu dữ liệu ngày/số, điều kiện quá hạn và kiểm tra thử trên 2–3 dòng mẫu"
+       "text": "Vì LLM hoạt động bằng cách dự đoán từ/token tiếp theo theo xác suất; khi thiếu dữ liệu nội bộ trong Context Window và không có luật cấm, nó chọn một con số phổ biến dẫn đến ảo giác (Hallucination)"
       },
       {
        "key": "C",
-       "text": "Chấp nhận ngay công thức đầu tiên AI đưa ra mà không cần thử lại"
+       "text": "Vì bảng giá đã bị lỗi phông chữ"
       },
       {
        "key": "D",
-       "text": "Gửi toàn bộ file lương nhân viên lên bản chat miễn phí để AI tự xem"
+       "text": "Vì AI luôn lấy giá trung bình của sàn chứng khoán"
       }
      ],
      "correct": "B",
-     "explain": "Cung cấp đúng cấu trúc cột, quy tắc nghiệp vụ và kiểm chứng trên vài dòng mẫu giúp công thức chạy đúng ngay và không bị sai logic."
+     "explain": "Hiểu cơ chế Next-Token Prediction giúp Giám đốc nhớ nguyên tắc vàng: muốn AI đúng dữ liệu công ty, phải cấp ngữ cảnh/tài liệu và đặt luật 'Thiếu thì ghi Chưa thể xác minh'."
     },
     {
      "id": "q2",
-     "text": "Yếu tố nào giúp câu lệnh (Prompt) cho Giám đốc tạo ra kết quả sát thực tế nhất?",
+     "text": "Khi giao cho AI bóc tách báo giá công trình hoặc soát điều khoản hợp đồng, nên chọn chế độ vận hành (Temperature / kiểu mô hình) như thế nào?",
      "options": [
       {
        "key": "A",
-       "text": "Đặt câu hỏi càng ngắn càng tốt, tối đa 5 chữ"
+       "text": "Temperature cao (0,8–1,0) để AI sáng tạo thêm các điều khoản mới"
       },
       {
        "key": "B",
-       "text": "Chỉ rõ Vai trò + Ngữ cảnh doanh nghiệp + Nhiệm vụ cụ thể + Định dạng đầu ra + Ràng buộc chống bịa"
+       "text": "Temperature thấp (0,0–0,1) để kết quả ổn định, bám sát tài liệu; ưu tiên mô hình suy luận (Reasoning) khi cần đối chiếu mâu thuẫn phức tạp"
       },
       {
        "key": "C",
-       "text": "Yêu cầu AI viết càng dài càng tốt"
+       "text": "Không cần quan tâm vì mọi câu trả lời của AI đều giống nhau 100%"
       },
       {
        "key": "D",
-       "text": "Dùng nhiều thuật ngữ tiếng Anh khó hiểu"
+       "text": "Luôn yêu cầu AI viết càng bay bổng càng tốt"
       }
      ],
      "correct": "B",
-     "explain": "Cấu trúc Prompt đủ 5 thành phần giúp AI đi thẳng vào bài toán quản trị và trình bày đúng bảng biểu lãnh đạo cần."
+     "explain": "Bóc tách và kiểm soát cần độ chính xác, lặp lại ổn định (Temperature thấp); mức sáng tạo cao chỉ nên dùng cho marketing hoặc gợi ý ý tưởng."
     },
     {
      "id": "q3",
-     "text": "Vì sao khóa học không dừng lại ở việc dùng AI để soạn email và văn bản?",
+     "text": "Trong hệ phân cấp điều khiển AI và kỹ thuật Prompt, cách nào giúp AI phân loại email khách thuê chính xác nhất theo đúng 3 phòng ban (Kỹ thuật / Kế toán / Kinh doanh)?",
      "options": [
       {
        "key": "A",
-       "text": "Vì AI không viết được tiếng Việt"
+       "text": "Chỉ gõ 1 câu ngắn: 'Phân loại giúp tôi'"
       },
       {
        "key": "B",
-       "text": "Vì soạn văn bản chỉ là cấp độ khởi đầu (AI Assistant); giá trị lớn hơn cho Giám đốc nằm ở bóc tách, kiểm soát, phân tích và tự động hóa"
+       "text": "Dùng khung Prompt đủ thành phần + kỹ thuật Few-shot (đưa 3 ví dụ mẫu kèm nhãn đúng) + Structured Output (ép xuất đúng bảng/JSON cố định)"
       },
       {
        "key": "C",
-       "text": "Vì Giám đốc không bao giờ cần gửi email"
+       "text": "Để AI tự đặt tên phòng ban theo ý thích"
       },
       {
        "key": "D",
-       "text": "Vì Word không cài được Add-in AI"
+       "text": "Gửi ảnh chụp màn hình mờ không có chú thích"
       }
      ],
      "correct": "B",
-     "explain": "Soạn thảo văn bản chỉ giải phóng một phần nhỏ thời gian; quản trị rủi ro, kiểm soát báo giá/hợp đồng và tự động hóa mới tạo đòn bẩy lãnh đạo."
+     "explain": "Few-shot (ví dụ mẫu) kết hợp Structured Output (định dạng bảng/JSON cố định) giúp khóa chặt hành vi của AI theo đúng quy trình doanh nghiệp."
     },
     {
      "id": "q4",
-     "text": "Khi AI tổng hợp một biên bản họp hoặc bảng số liệu trên Word/Excel, ai chịu trách nhiệm cuối cùng về tính chính xác?",
+     "text": "Khi doanh nghiệp có một quy trình lặp lại mỗi sáng (lọc hợp đồng sắp hết hạn, cộng công nợ quá hạn và gửi tóm tắt cho Giám đốc), cách kết nối AI nào phù hợp nhất?",
      "options": [
       {
        "key": "A",
-       "text": "Nhà cung cấp công cụ AI"
+       "text": "Cách 1 – Mỗi sáng nhân viên tự copy bảng Excel dán vào web ChatGPT"
       },
       {
        "key": "B",
-       "text": "Trợ lý AI"
+       "text": "Cách 5 – Kết nối qua API & Workflow Automation (n8n / Make / Power Automate / Apps Script): dùng công thức lọc số liệu rồi gọi AI tóm tắt gửi lúc 08:00"
       },
       {
        "key": "C",
-       "text": "Người sử dụng / người phê duyệt tài liệu"
+       "text": "In toàn bộ ra giấy rồi chụp ảnh gửi vào chat"
       },
       {
        "key": "D",
-       "text": "Không ai chịu trách nhiệm vì là bản nháp"
+       "text": "Không thể kết nối AI với bảng tính Excel hay Google Sheets"
       }
      ],
-     "correct": "C",
-     "explain": "Nguyên tắc Human-in-the-loop: AI hỗ trợ xử lý nhanh, con người luôn kiểm chứng và chịu trách nhiệm phê duyệt cuối cùng."
+     "correct": "B",
+     "explain": "Việc lặp lại định kỳ nên chuyển từ thao tác thủ công sang kết nối API/Automation, tách rõ bước tính toán bằng quy tắc và bước tóm tắt bằng AI."
     }
    ]
   },
@@ -356,7 +805,7 @@
    "type": "practice",
    "scope": "student",
    "title": "Thực hành 1 – Chuẩn hóa nền tảng công việc & dữ liệu",
-   "section": "s2",
+   "section": "s3",
    "intro": "Tổng hợp lại nền tảng đã học ở Buổi 1 và chốt 3 đầu việc văn phòng sẽ đưa vào chuỗi dự án xuyên suốt từ Buổi 2.",
    "fields": [
     {
@@ -585,13 +1034,18 @@
    "questions": [
     {
      "id": "q1",
-     "text": "Sự khác nhau giữa dùng AI ở cấp độ 'AI Assistant' và cấp độ quản trị (Extractor/Reviewer/Analyst) là gì?",
-     "answer": "AI Assistant tập trung tạo nháp nội dung và công thức rời rạc; các cấp độ quản trị dùng AI để bóc tách hồ sơ phức tạp, kiểm tra chéo sai sót của nhân viên/nhà thầu, phân tích kịch bản và tự động hóa quy trình."
+     "text": "Giải thích ngắn gọn AI tạo sinh (LLM) hoạt động theo cơ chế nào, và vì sao cơ chế đó khiến AI dễ bịa số liệu nội bộ nhưng lại rất mạnh về ngôn ngữ?",
+     "answer": "LLM tách văn bản thành token và dự đoán token tiếp theo có xác suất cao nhất dựa trên dữ liệu đã huấn luyện (Pre-training) + ngữ cảnh bạn đưa vào (Context Window). Vì không tự tra sổ sách công ty bạn, khi thiếu dữ kiện nội bộ nó vẫn chọn một con số nghe hợp lý → sinh ảo giác."
     },
     {
      "id": "q2",
-     "text": "Khi cung cấp ngữ cảnh (Context) cho AI xử lý bảng Excel hoặc văn bản Word, cần tránh điều gì về dữ liệu?",
-     "answer": "Không đưa nguyên văn dữ liệu mật/nhạy cảm (CCCD, số tài khoản, mật khẩu, giá sàn mật) lên tài khoản AI cá nhân chưa được phê duyệt; cần dùng cấu trúc cột mẫu hoặc dữ liệu đã ẩn danh."
+     "text": "Nêu 4 kỹ thuật điều khiển AI quan trọng nhất (Few-shot, Chain-of-Thought, Structured Output, Negative Constraints) kèm 1 ví dụ áp dụng trong công ty cho thuê văn phòng.",
+     "answer": "Few-shot: cho 3 mẫu phân loại email Bảo trì/Thanh toán/Hợp đồng; Chain-of-Thought: bắt kiểm tra từng dòng KL × Đơn giá trước khi kết luận nhà thầu rẻ nhất; Structured Output: ép xuất bảng 8 cột BOQ hoặc JSON; Negative Constraints: cấm suy diễn và buộc ghi 'Chưa thể xác minh' khi thiếu căn cứ."
+    },
+    {
+     "id": "q3",
+     "text": "Trong 7 cách kết nối AI với công cụ làm việc (Chat UI, Add-in, RAG, Code Interpreter, API/Automation, MCP, Web App), vì sao Giám đốc không nên dừng mãi ở cách 1 (copy–paste)?",
+     "answer": "Copy–paste thủ công tốn thời gian lặp lại mỗi ngày, dễ quên ẩn danh dữ liệu mật, không tận dụng được công cụ tính toán chính xác (Python/Excel) và không tự chạy định kỳ. Chuyển sang RAG, Code Interpreter, API/MCP và Mini App giúp AI gắn chặt vào dữ liệu sống và quy trình thật của công ty."
     }
    ]
   }

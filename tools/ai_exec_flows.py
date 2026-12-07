@@ -147,3 +147,93 @@ def fl_tu_dong_bao_gia():
         ],
     )
     return spec("Quy trình tự động hóa kết hợp Quy tắc thuần + AI + Human-in-the-loop", 668, 142, nodes, edges, [s1, s2])
+
+
+def fl_llm_doan_chu():
+    """Tổng quan & Buổi 1: Mô phỏng cơ chế LLM dự đoán token tiếp theo & nguồn gốc ảo giác."""
+    nodes = [
+        N("in", 10, 26, 220, 72, ["Câu đầu vào", "(Prompt + Ngữ cảnh)"]),
+        N("llm", 268, 26, 140, 72, ["LLM", "Tính xác suất", "token kế tiếp"], "brand"),
+        N("pick", 444, 26, 130, 72, ["Chọn token", "theo mức", "Temperature"]),
+        N("end", 608, 26, 76, 72, ["Kết thúc", "hoàn thành", "câu trả lời"], "ok"),
+    ]
+    edges = [
+        E("e1", "in", "llm"),
+        E("e2", "llm", "pick"),
+        E("e4", "pick", "end"),
+        E("e3", "pick", "in", d="M509,98 V136 H120 V100", lb="nối chữ vừa chọn vào câu và dự đoán tiếp"),
+    ]
+    c1 = C(
+        "Kiến thức phổ thông (AI đã học)",
+        "Hỏi kiến thức luật/nghiệp vụ phổ biến mà mô hình đã đọc hàng triệu lần khi huấn luyện.",
+        [
+            S("Đọc câu", "Đưa câu hỏi vào Context Window", "Câu hỏi: 'Trong hợp đồng thuê văn phòng, chi phí hoàn trả mặt bằng tiếng Anh gọi là...'", on=["in"]),
+            S("Tính xác suất", "Chấm điểm xác suất từng từ tiếp theo", "Thuật ngữ chuẩn trong ngành bất động sản thương mại có xác suất áp đảo.",
+              on=["llm"], go=["e1"], msg="tính xác suất", code="reinstatement   88%\nrestoration      8%\nreturn fee       3%\n..."),
+            S("Chọn từ", "Temperature thấp (0,1) → chọn từ xác suất cao nhất", "Chọn ngay 'reinstatement' một cách ổn định, lặp lại nhiều lần vẫn ra kết quả giống nhau.",
+              on=["pick"], go=["e2"], msg="reinstatement · 88%", tag={"pick": "88%"}, tone={"pick": "ok"}),
+            S("Hoàn thành", "Nối tiếp câu giải thích chính xác", "AI giải thích trôi chảy vì đây là kiến thức phổ thông có sẵn trong tập huấn luyện.",
+              on=["end"], go=["e4"], msg="Trả lời đúng", tone={"end": "ok"}),
+        ],
+    )
+    c2 = C(
+        "Dữ liệu nội bộ bị thiếu → Ảo giác",
+        "Hỏi một con số riêng của An Phát Office mà KHÔNG đính kèm tài liệu: 'Giá thuê sàn phòng C-501 tháng 11 là bao nhiêu?'",
+        [
+            S("Đọc câu", "Prompt không hề đính kèm bảng giá hay hợp đồng", "AI chỉ thấy tên phòng C-501 — không có bất kỳ dữ liệu nội bộ nào trong Context Window.", on=["in"]),
+            S("Xác suất phân tán", "AI chưa từng thấy bảng giá của An Phát Office", "Mô hình không có con số thật nên chia xác suất đều cho vài mức giá phổ biến trên thị trường.",
+              on=["llm"], go=["e1"], msg="không có dữ liệu!", code="320.000 đ/m²   19%\n380.000 đ/m²   17%\n450.000 đ/m²   15%\n290.000 đ/m²   12%"),
+            S("Vẫn phải đoán 1 số", "Nếu không có luật cấm, LLM chọn bừa 1 con số", "Mô hình chọn '320.000 đ/m²' dù thực tế An Phát niêm yết 350.000 đ/m² và giá sàn nội bộ khác hoàn toàn!",
+              on=["pick"], go=["e2"], msg="320.000 đ · 19%", tag={"pick": "BỊA SỐ!"}, tone={"pick": "bad"}),
+            S("Viết trôi chảy nhưng sai", "Giọng văn tự tin che giấu sự bịa đặt (Hallucination)",
+              "Bài học nền tảng: Muốn AI đúng dữ liệu công ty, BẮT BUỘC cấp tài liệu (Context/RAG) + đặt luật 'Thiếu dữ kiện thì ghi Chưa thể xác minh'.",
+              on=["end"], go=["e4"], msg="Ảo giác!", tone={"end": "bad"}),
+        ],
+    )
+    return spec("Cơ chế hoạt động của LLM: dự đoán token tiếp theo và vì sao sinh ảo giác", 696, 156, nodes, edges, [c1, c2])
+
+
+def fl_api_mcp():
+    """Buổi 5: Cách kết nối AI với phần mềm doanh nghiệp qua API và MCP (Function Calling)."""
+    nodes = [
+        N("ceo", 10, 42, 130, 68, ["Giám đốc /", "Sự kiện Drive", "(Yêu cầu mới)"]),
+        N("ai", 178, 42, 142, 68, ["AI Model", "Hiểu yêu cầu &", "chọn công cụ"], "brand"),
+        N("conn", 358, 42, 138, 68, ["Cổng API / MCP", "Kiểm quyền", "(Least Privilege)"], "acc"),
+        N("tools", 534, 12, 146, 54, ["Google Sheets", "Bảng HĐ & Công nợ"]),
+        N("drive", 534, 82, 146, 54, ["Google Drive", "PDF Báo giá T5"]),
+    ]
+    edges = [
+        E("e1", "ceo", "ai"),
+        E("e2", "ai", "conn", lb="gọi hàm JSON"),
+        E("e3", "conn", "tools"),
+        E("e4", "conn", "drive"),
+    ]
+    c1 = C(
+        "Kết nối qua API (Automation bóc tách)",
+        "Hệ thống tự gửi file báo giá PDF tới OpenAI/Claude API để nhận JSON chuẩn rồi đẩy thẳng vào Google Sheets.",
+        [
+            S("Nhận sự kiện", "Nhà thầu tải báo giá Minh Quân vào thư mục Drive", "Workflow (n8n/Make/Apps Script) đọc nội dung file và đóng gói thành Request API.", on=["ceo"]),
+            S("Gọi AI API", "Gửi System Prompt + nội dung báo giá kèm API Key", "API yêu cầu mô hình trả đúng JSON 8 trường (không viết văn dài dòng).",
+              on=["ai"], go=["e1"], msg="Request JSON", code='{"model":"gpt-4.1","temperature":0.1,\n "response_format":"json_schema"}'),
+            S("Kiểm soát cổng", "Hệ thống nhận JSON 8 dòng & kiểm tra hợp lệ", "API Key cấp quyền gọi mô hình; Google Sheets chỉ cấp quyền ghi vào đúng 1 sheet BaoGia.",
+              on=["conn"], go=["e2"], msg="8 dòng JSON", tone={"conn": "ok"}),
+            S("Ghi vào Sheets", "Tự động điền 8 dòng vào Google Sheets & chạy công thức", "Công thức Sheets lập tức bắt lỗi dòng #4 lệch +10 triệu mà không cần AI cộng nhẩm.",
+              on=["tools"], go=["e3"], msg="Phát hiện +10 tr!", tone={"tools": "ok"}),
+        ],
+    )
+    c2 = C(
+        "Kết nối qua MCP (AI chủ động dùng nhiều công cụ)",
+        "Giám đốc hỏi: 'Tòa C đang có mấy hợp đồng sắp hết hạn và báo giá cải tạo T5 hiện bao nhiêu?'",
+        [
+            S("Câu hỏi điều hành", "Giám đốc gõ 1 câu hỏi bằng tiếng Việt tự nhiên", "Câu hỏi cần dữ liệu nằm ở 2 nơi khác nhau: Sheets hợp đồng và Drive báo giá.", on=["ceo"]),
+            S("Function Calling", "AI tự nhận ra cần gọi 2 công cụ qua giao thức MCP", "AI không đoán mò; nó phát ra 2 lời gọi hàm đọc dữ liệu có cấu trúc.",
+              on=["ai"], go=["e1"], msg="Chọn 2 tool MCP", code="1. sheets.query(toa='C', trangThai='Sắp hết hạn')\n2. drive.read('bao_gia_nha_thau_A_minh_quan.txt')"),
+            S("Phân quyền MCP", "Cổng MCP kiểm tra: AI chỉ có quyền CHỈ ĐỌC (Read-only)", "AI được phép đọc Sheets và Drive, nhưng BỊ CHẶN nếu cố sửa hợp đồng hay gửi email tự động.",
+              on=["conn"], go=["e2"], msg="Read-only OK", tone={"conn": "ok"}),
+            S("Tổng hợp đa nguồn", "Đọc song song cả Sheets & Drive rồi trả lời trong 15 giây",
+              "Kết quả: Tòa C có 5 HĐ sắp hết hạn (HD004 chưa có phương án); báo giá Minh Quân 545,8 tr trước VAT (sau sửa lỗi 10 tr). Mọi con số đều có nguồn thật!",
+              on=["tools", "drive"], go=["e3", "e4"], msg="Khớp 2 nguồn thật", tone={"tools": "ok", "drive": "ok"}),
+        ],
+    )
+    return spec("Cách kết nối AI với công cụ doanh nghiệp: API Automation và giao thức MCP", 694, 152, nodes, edges, [c1, c2])
+

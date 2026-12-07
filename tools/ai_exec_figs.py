@@ -107,3 +107,73 @@ def fig_kien_truc_webapp():
     f.box(508, 124, 196, 48, ["AI API (Mở rộng)", "Tóm tắt & phân tích tự động"], "r-acc", 12, dash=True)
     f.text(360, 194, "Phiên bản đầu tiên (MVP) chỉ cần Web App + Apps Script + Sheets; doanh nghiệp M365 thay bằng Power Apps + SharePoint", "f-mut", 11)
     return f
+
+
+def fig_ai_hoat_dong():
+    """Cơ chế hoạt động của LLM: Kiến thức huấn luyện + Context Window + Temperature → Dự đoán token."""
+    f = Fig("ex-llm-core", 720, 224, "Cơ chế hoạt động cốt lõi của AI tạo sinh (LLM)")
+    f.box(10, 14, 196, 62, ["1. Kiến thức huấn luyện", "(Pre-training)", "Đóng băng đến mốc cắt"], "box", 12)
+    f.box(10, 96, 196, 68, ["2. Cửa sổ ngữ cảnh", "(Context Window)", "Tài liệu + Prompt hiện tại"], "r-brand", 12)
+    f.arrow(206, 45, 260, 82, "mut")
+    f.arrow(206, 130, 260, 102, "brand")
+    f.box(264, 48, 198, 92, ["3. Bộ dự đoán Token", "Tính xác suất chữ kế tiếp", "Temperature 0,1 = ổn định", "Temperature 0,8 = sáng tạo"], "r-acc", 12)
+    f.arrow(462, 94, 514, 94, "brand", "Từng token")
+    f.box(518, 36, 192, 52, ["Có đủ ngữ cảnh", "Trả lời sát & có nguồn"], "r-ok", 12)
+    f.box(518, 104, 192, 52, ["Thiếu ngữ cảnh nội bộ", "Dễ đoán bừa (Ảo giác)"], "r-bad", 12)
+    f.box(10, 180, 700, 32, ["Lưu ý 'Lost in the Middle': dán 80 trang vào 1 ô chat, AI nhớ tốt đầu & cuối nhưng dễ sót điều khoản nằm giữa"], "box", 11.5, bold=True)
+    return f
+
+
+def fig_dieu_khien_ai():
+    """Hệ phân cấp điều khiển AI 3 tầng và khung 6 thành phần câu lệnh."""
+    f = Fig("ex-ctrl-3", 720, 212, "Ba tầng điều khiển AI và nguyên tắc ưu tiên chống thao túng")
+    f.box(14, 12, 220, 52, ["Tầng 1 – System Prompt", "Luật nền, vai trò, giới hạn cấm"], "r-brand", 12)
+    f.box(14, 76, 220, 52, ["Tầng 2 – User Prompt", "Nhiệm vụ, bảng đầu ra, ví dụ mẫu"], "r-ok", 12)
+    f.box(14, 140, 220, 52, ["Tầng 3 – Dữ liệu đính kèm", "PDF báo giá, email (không tin tuyệt đối)"], "r-acc", 12)
+    f.arrow(234, 38, 286, 38, "brand")
+    f.arrow(234, 102, 286, 102, "ok")
+    f.arrow(234, 166, 286, 166, "acc")
+    f.box(290, 12, 416, 180, [
+        "Khung điều khiển 6 thành phần cho Giám đốc",
+        "1. Vai trò (Role) — Kỹ sư dự toán / Kiểm soát nội bộ",
+        "2. Ngữ cảnh (Context) — Chính sách An Phát, HSMT, mục tiêu",
+        "3. Nhiệm vụ từng bước (Chain-of-Thought) — Không gộp tắt",
+        "4. Định dạng đầu ra (Structured Output) — Bảng cột / JSON",
+        "5. Ví dụ mẫu (Few-shot) — 2–3 mẫu phân loại chuẩn",
+        "6. Ràng buộc & Lối thoát — Cấm suy diễn; ghi 'Chưa xác minh'",
+    ], "box", 11.5, bold=True, sub=0.4)
+    return f
+
+
+def fig_7_cach_ket_noi():
+    """Bản đồ 7 cách kết nối AI với công cụ làm việc trong doanh nghiệp."""
+    f = Fig("ex-7conn", 720, 246, "Bảy cách kết nối AI với công cụ và dữ liệu doanh nghiệp từ dễ đến tự động")
+    rows = [
+        ("1. Chat UI (Tải tệp)", "Tải PDF/Excel thủ công lên ChatGPT, Claude", "Buổi 1–2", "box"),
+        ("2. Add-in Văn phòng", "AI chạy ngay trong Word, Excel, Copilot", "Buổi 1", "box"),
+        ("3. Kho tri thức (RAG)", "NotebookLM / Project nối Sổ tay & quy trình", "Buổi 4", "r-brand"),
+        ("4. Code Interpreter", "AI tự viết & chạy Python trên CSV/BOQ lớn", "Buổi 2–3", "r-brand"),
+        ("5. API & Automation", "n8n / Make / Power Automate + OpenAI API", "Buổi 5", "r-acc"),
+        ("6. Tool Use & MCP", "AI chủ động đọc Sheets, Drive, Email qua MCP", "Buổi 5", "r-acc"),
+        ("7. Web App nội bộ", "Vibe Coding dựng Apps Script + Sheets/Drive", "Buổi 6", "r-ok"),
+    ]
+    for i, (name, desc, buoi, cls) in enumerate(rows):
+        y = 8 + i * 33
+        f.box(10, y, 188, 27, [name], cls, 11.5)
+        f.box(206, y, 404, 27, [desc], "box", 11, bold=False)
+        f.box(618, y, 92, 27, [buoi], cls, 11)
+    return f
+
+
+def fig_rag_ben_trong():
+    """Giải phẫu cơ chế RAG (Chunking → Embedding → Hybrid Search → Context + Nguồn)."""
+    f = Fig("ex-rag-inside", 720, 178, "Cơ chế bên trong của RAG: vì sao Trợ lý AI trả lời đúng Sổ tay nội bộ")
+    chevrons(f, [
+        (["1. Chunking", "Cắt Sổ tay theo", "từng mục ##"], "box"),
+        (["2. Embedding", "Đổi từng đoạn", "thành vector số"], "r-brand"),
+        (["3. Hybrid Search", "Tìm theo nghĩa", "+ từ khóa / mã"], "r-acc"),
+        (["4. Generation", "LLM chỉ đọc đoạn", "tìm được + nguồn"], "r-ok"),
+    ], 8, 18, 174, 96, 176, tip=14, size=11.5)
+    f.box(10, 132, 700, 34, ["Khác với huấn luyện lại (Fine-tuning): khi chính sách cọc hay giá thuê đổi, chỉ cần cập nhật file trong Kho tri thức trong 1 phút"], "box", 11.5, bold=True)
+    return f
+

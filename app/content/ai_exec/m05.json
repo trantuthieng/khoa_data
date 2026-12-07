@@ -241,6 +241,299 @@
      "callout": "apply"
     },
     {
+     "t": "h3",
+     "text": "Hiểu bản chất 3 cơ chế kết nối AI với phần mềm doanh nghiệp (API · Webhook · MCP)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Cơ chế kết nối",
+        "plain": "Cơ chế kết nối"
+       },
+       {
+        "html": "Hoạt động như thế nào? (Dễ hiểu cho lãnh đạo)",
+        "plain": "Hoạt động như thế nào? (Dễ hiểu cho lãnh đạo)"
+       },
+       {
+        "html": "Ví dụ cụ thể tại An Phát Office",
+        "plain": "Ví dụ cụ thể tại An Phát Office"
+       }
+      ],
+      [
+       {
+        "html": "<strong>1. API (Cổng giao tiếp máy–máy)</strong>",
+        "plain": "1. API (Cổng giao tiếp máy–máy)"
+       },
+       {
+        "html": "Giống 'người phục vụ' mang đơn hàng dạng JSON (kèm <em>API Key</em> làm thẻ ra vào) gửi tới nhà bếp AI (OpenAI/Claude) rồi mang đúng đĩa kết quả JSON trả về cho phần mềm công ty. Tính phí theo lượng token thực dùng (rất rẻ cho SME).",
+        "plain": "Giống 'người phục vụ' mang đơn hàng dạng JSON (kèm API Key làm thẻ ra vào) gửi tới nhà bếp AI (OpenAI/Claude) rồi mang đúng đĩa kết quả JSON trả về cho phần mềm công ty. Tính phí theo lượng token thực dùng (rất rẻ cho SME)."
+       },
+       {
+        "html": "Workflow gửi nội dung báo giá Minh Quân tới API kèm yêu cầu <code>json_schema</code> → nhận lại đúng 8 dòng dữ liệu chuẩn đổ vào Google Sheets.",
+        "plain": "Workflow gửi nội dung báo giá Minh Quân tới API kèm yêu cầu json_schema → nhận lại đúng 8 dòng dữ liệu chuẩn đổ vào Google Sheets."
+       }
+      ],
+      [
+       {
+        "html": "<strong>2. Webhook vs Schedule (Lịch chạy)</strong>",
+        "plain": "2. Webhook vs Schedule (Lịch chạy)"
+       },
+       {
+        "html": "<strong>Schedule</strong> là báo thức chạy định kỳ theo giờ cố định. <strong>Webhook</strong> là chuông báo tức thì: vừa có sự kiện xảy ra ở phần mềm A là lập tức bắn tín hiệu sang quy trình xử lý.",
+        "plain": "Schedule là báo thức chạy định kỳ theo giờ cố định. Webhook là chuông báo tức thì: vừa có sự kiện xảy ra ở phần mềm A là lập tức bắn tín hiệu sang quy trình xử lý."
+       },
+       {
+        "html": "<em>Schedule:</em> 08:00 mỗi sáng quét bảng hợp đồng–công nợ. <em>Webhook:</em> Khách vừa điền form báo sự cố thang máy là bắn ngay sang AI phân loại khẩn cấp &amp; nhắn Kỹ thuật trong 5 giây.",
+        "plain": "Schedule: 08:00 mỗi sáng quét bảng hợp đồng–công nợ. Webhook: Khách vừa điền form báo sự cố thang máy là bắn ngay sang AI phân loại khẩn cấp &amp; nhắn Kỹ thuật trong 5 giây."
+       }
+      ],
+      [
+       {
+        "html": "<strong>3. Function Calling &amp; MCP (Model Context Protocol)</strong>",
+        "plain": "3. Function Calling &amp; MCP (Model Context Protocol)"
+       },
+       {
+        "html": "Thay vì con người phải gắn dây cứng từng bước, <strong>Function Calling</strong> cho phép AI tự quyết định lúc nào cần gọi công cụ nào. <strong>MCP</strong> là chuẩn kết nối thống nhất (ví như <em>'cổng USB-C của AI'</em>) giúp cắm 1 lần là AI đọc được Google Sheets, Drive, Gmail, CRM dưới rào chắn phân quyền <em>Chỉ đọc (Read-only)</em>.",
+        "plain": "Thay vì con người phải gắn dây cứng từng bước, Function Calling cho phép AI tự quyết định lúc nào cần gọi công cụ nào. MCP là chuẩn kết nối thống nhất (ví như 'cổng USB-C của AI') giúp cắm 1 lần là AI đọc được Google Sheets, Drive, Gmail, CRM dưới rào chắn phân quyền Chỉ đọc (Read-only)."
+       },
+       {
+        "html": "Giám đốc hỏi 1 câu về Tòa C → AI tự gọi MCP đọc song song Google Sheets hợp đồng (5 HĐ sắp hết hạn) và Drive báo giá T5 (545,8 tr trước VAT) để tổng hợp trả lời.",
+        "plain": "Giám đốc hỏi 1 câu về Tòa C → AI tự gọi MCP đọc song song Google Sheets hợp đồng (5 HĐ sắp hết hạn) và Drive báo giá T5 (545,8 tr trước VAT) để tổng hợp trả lời."
+       }
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Ví dụ gói dữ liệu gửi/nhận thật qua API (minh họa dễ đọc)"
+    },
+    {
+     "t": "code",
+     "text": "// 1. Phần mềm gửi sang OpenAI / Claude API (Request):\n{\n  \"model\": \"gpt-4.1-mini\",\n  \"temperature\": 0.1,\n  \"system\": \"Bóc tách báo giá công trình thành JSON. Không suy diễn.\",\n  \"user\": \"<Nội dung đọc từ file bao_gia_nha_thau_A_minh_quan.txt>\"\n}\n\n// 2. AI API trả về dữ liệu có cấu trúc (Response) để ghi thẳng vào Google Sheets:\n{\n  \"nha_thau\": \"Công ty TNHH Xây dựng Minh Quân\",\n  \"chua_vat\": true,\n  \"hang_muc\": [\n    {\"stt\": 4, \"ten\": \"Sàn thảm tấm nhập khẩu\", \"dvt\": \"m2\", \"kl\": 260, \"don_gia\": 420000, \"thanh_tien_ghi\": 119200000}\n  ]\n}\n// → Ngay sau đó, công thức Google Sheets tự kiểm tra: 260 × 420.000 = 109.200.000 ≠ 119.200.000 → BÁO LỆCH +10 TRIỆU!"
+    },
+    {
+     "t": "widget",
+     "name": "flow",
+     "spec": {
+      "label": "Cách kết nối AI với công cụ doanh nghiệp: API Automation và giao thức MCP",
+      "w": 694,
+      "h": 152,
+      "nodes": [
+       {
+        "id": "ceo",
+        "x": 10,
+        "y": 42,
+        "w": 130,
+        "h": 68,
+        "t": [
+         "Giám đốc /",
+         "Sự kiện Drive",
+         "(Yêu cầu mới)"
+        ],
+        "k": "note"
+       },
+       {
+        "id": "ai",
+        "x": 178,
+        "y": 42,
+        "w": 142,
+        "h": 68,
+        "t": [
+         "AI Model",
+         "Hiểu yêu cầu &",
+         "chọn công cụ"
+        ],
+        "k": "brand"
+       },
+       {
+        "id": "conn",
+        "x": 358,
+        "y": 42,
+        "w": 138,
+        "h": 68,
+        "t": [
+         "Cổng API / MCP",
+         "Kiểm quyền",
+         "(Least Privilege)"
+        ],
+        "k": "acc"
+       },
+       {
+        "id": "tools",
+        "x": 534,
+        "y": 12,
+        "w": 146,
+        "h": 54,
+        "t": [
+         "Google Sheets",
+         "Bảng HĐ & Công nợ"
+        ],
+        "k": "note"
+       },
+       {
+        "id": "drive",
+        "x": 534,
+        "y": 82,
+        "w": 146,
+        "h": 54,
+        "t": [
+         "Google Drive",
+         "PDF Báo giá T5"
+        ],
+        "k": "note"
+       }
+      ],
+      "edges": [
+       {
+        "id": "e1",
+        "a": "ceo",
+        "b": "ai"
+       },
+       {
+        "id": "e2",
+        "a": "ai",
+        "b": "conn",
+        "lb": "gọi hàm JSON"
+       },
+       {
+        "id": "e3",
+        "a": "conn",
+        "b": "tools"
+       },
+       {
+        "id": "e4",
+        "a": "conn",
+        "b": "drive"
+       }
+      ],
+      "scenarios": [
+       {
+        "name": "Kết nối qua API (Automation bóc tách)",
+        "intro": "Hệ thống tự gửi file báo giá PDF tới OpenAI/Claude API để nhận JSON chuẩn rồi đẩy thẳng vào Google Sheets.",
+        "steps": [
+         {
+          "s": "Nhận sự kiện",
+          "t": "Nhà thầu tải báo giá Minh Quân vào thư mục Drive",
+          "on": [
+           "ceo"
+          ],
+          "go": [],
+          "x": "Workflow (n8n/Make/Apps Script) đọc nội dung file và đóng gói thành Request API."
+         },
+         {
+          "s": "Gọi AI API",
+          "t": "Gửi System Prompt + nội dung báo giá kèm API Key",
+          "on": [
+           "ai"
+          ],
+          "go": [
+           "e1"
+          ],
+          "x": "API yêu cầu mô hình trả đúng JSON 8 trường (không viết văn dài dòng).",
+          "msg": "Request JSON",
+          "code": "{\"model\":\"gpt-4.1\",\"temperature\":0.1,\n \"response_format\":\"json_schema\"}"
+         },
+         {
+          "s": "Kiểm soát cổng",
+          "t": "Hệ thống nhận JSON 8 dòng & kiểm tra hợp lệ",
+          "on": [
+           "conn"
+          ],
+          "go": [
+           "e2"
+          ],
+          "x": "API Key cấp quyền gọi mô hình; Google Sheets chỉ cấp quyền ghi vào đúng 1 sheet BaoGia.",
+          "msg": "8 dòng JSON",
+          "tone": {
+           "conn": "ok"
+          }
+         },
+         {
+          "s": "Ghi vào Sheets",
+          "t": "Tự động điền 8 dòng vào Google Sheets & chạy công thức",
+          "on": [
+           "tools"
+          ],
+          "go": [
+           "e3"
+          ],
+          "x": "Công thức Sheets lập tức bắt lỗi dòng #4 lệch +10 triệu mà không cần AI cộng nhẩm.",
+          "msg": "Phát hiện +10 tr!",
+          "tone": {
+           "tools": "ok"
+          }
+         }
+        ]
+       },
+       {
+        "name": "Kết nối qua MCP (AI chủ động dùng nhiều công cụ)",
+        "intro": "Giám đốc hỏi: 'Tòa C đang có mấy hợp đồng sắp hết hạn và báo giá cải tạo T5 hiện bao nhiêu?'",
+        "steps": [
+         {
+          "s": "Câu hỏi điều hành",
+          "t": "Giám đốc gõ 1 câu hỏi bằng tiếng Việt tự nhiên",
+          "on": [
+           "ceo"
+          ],
+          "go": [],
+          "x": "Câu hỏi cần dữ liệu nằm ở 2 nơi khác nhau: Sheets hợp đồng và Drive báo giá."
+         },
+         {
+          "s": "Function Calling",
+          "t": "AI tự nhận ra cần gọi 2 công cụ qua giao thức MCP",
+          "on": [
+           "ai"
+          ],
+          "go": [
+           "e1"
+          ],
+          "x": "AI không đoán mò; nó phát ra 2 lời gọi hàm đọc dữ liệu có cấu trúc.",
+          "msg": "Chọn 2 tool MCP",
+          "code": "1. sheets.query(toa='C', trangThai='Sắp hết hạn')\n2. drive.read('bao_gia_nha_thau_A_minh_quan.txt')"
+         },
+         {
+          "s": "Phân quyền MCP",
+          "t": "Cổng MCP kiểm tra: AI chỉ có quyền CHỈ ĐỌC (Read-only)",
+          "on": [
+           "conn"
+          ],
+          "go": [
+           "e2"
+          ],
+          "x": "AI được phép đọc Sheets và Drive, nhưng BỊ CHẶN nếu cố sửa hợp đồng hay gửi email tự động.",
+          "msg": "Read-only OK",
+          "tone": {
+           "conn": "ok"
+          }
+         },
+         {
+          "s": "Tổng hợp đa nguồn",
+          "t": "Đọc song song cả Sheets & Drive rồi trả lời trong 15 giây",
+          "on": [
+           "tools",
+           "drive"
+          ],
+          "go": [
+           "e3",
+           "e4"
+          ],
+          "x": "Kết quả: Tòa C có 5 HĐ sắp hết hạn (HD004 chưa có phương án); báo giá Minh Quân 545,8 tr trước VAT (sau sửa lỗi 10 tr). Mọi con số đều có nguồn thật!",
+          "msg": "Khớp 2 nguồn thật",
+          "tone": {
+           "tools": "ok",
+           "drive": "ok"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "caption": "Chạy 2 kịch bản: Kết nối qua API Automation (bóc tách báo giá) và Kết nối qua MCP (AI đọc đa nguồn dữ liệu sống)",
+     "plain": "Chạy 2 kịch bản: Kết nối qua API Automation (bóc tách báo giá) và Kết nối qua MCP (AI đọc đa nguồn dữ liệu sống)"
+    },
+    {
      "t": "widget",
      "name": "flow",
      "spec": {

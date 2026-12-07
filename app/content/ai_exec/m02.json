@@ -71,6 +71,85 @@
      ]
     },
     {
+     "t": "h3",
+     "text": "Hiểu sâu cơ chế AI khi bóc tách hồ sơ dài (PDF, ảnh chụp, BOQ)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Khía cạnh kỹ thuật",
+        "plain": "Khía cạnh kỹ thuật"
+       },
+       {
+        "html": "AI xử lý ra sao?",
+        "plain": "AI xử lý ra sao?"
+       },
+       {
+        "html": "Áp dụng ngay khi bóc tách báo giá / hồ sơ thầu",
+        "plain": "Áp dụng ngay khi bóc tách báo giá / hồ sơ thầu"
+       }
+      ],
+      [
+       {
+        "html": "<strong>PDF có lớp chữ vs PDF scan/ảnh</strong>",
+        "plain": "PDF có lớp chữ vs PDF scan/ảnh"
+       },
+       {
+        "html": "PDF xuất từ Word/Excel có sẵn văn bản số; PDF scan đóng dấu là ảnh chụp nên AI phải chạy nhận dạng chữ (<em>Multimodal OCR</em>), dễ đọc nhầm số <code>6/8</code> hoặc lệch cột.",
+        "plain": "PDF xuất từ Word/Excel có sẵn văn bản số; PDF scan đóng dấu là ảnh chụp nên AI phải chạy nhận dạng chữ (Multimodal OCR), dễ đọc nhầm số 6/8 hoặc lệch cột."
+       },
+       {
+        "html": "Với báo giá scan mờ, luôn kiểm tra lại cột <em>Khối lượng</em> và <em>Đơn giá</em> bằng cách đối chiếu tổng cộng trên Excel.",
+        "plain": "Với báo giá scan mờ, luôn kiểm tra lại cột Khối lượng và Đơn giá bằng cách đối chiếu tổng cộng trên Excel."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Structured Output &amp; Temperature thấp</strong>",
+        "plain": "Structured Output &amp; Temperature thấp"
+       },
+       {
+        "html": "Ép đầu ra thành bảng CSV/JSON cố định ở mức <code>Temperature ≈ 0–0,1</code> giúp AI không thêm bớt chữ và trích đúng trường.",
+        "plain": "Ép đầu ra thành bảng CSV/JSON cố định ở mức Temperature ≈ 0–0,1 giúp AI không thêm bớt chữ và trích đúng trường."
+       },
+       {
+        "html": "Yêu cầu giữ nguyên <code>STT gốc</code> của nhà thầu để phát hiện ngay nếu AI nhảy cóc dòng.",
+        "plain": "Yêu cầu giữ nguyên STT gốc của nhà thầu để phát hiện ngay nếu AI nhảy cóc dòng."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Kết nối Code Interpreter (Python)</strong>",
+        "plain": "Kết nối Code Interpreter (Python)"
+       },
+       {
+        "html": "Khi bảng BOQ dài 100–500 dòng, AI có thể tự viết đoạn mã Python trích xuất từng dòng và chạy phép kiểm tra <code>KL × Đơn giá == Thành tiền</code>.",
+        "plain": "Khi bảng BOQ dài 100–500 dòng, AI có thể tự viết đoạn mã Python trích xuất từng dòng và chạy phép kiểm tra KL × Đơn giá == Thành tiền."
+       },
+       {
+        "html": "Kết hợp <strong>Tầng 1 (Chat UI) + Tầng 4 (Python Sandbox)</strong> bắt chính xác lỗi nhân dòng #4 của Minh Quân (dư 10 triệu).",
+        "plain": "Kết hợp Tầng 1 (Chat UI) + Tầng 4 (Python Sandbox) bắt chính xác lỗi nhân dòng #4 của Minh Quân (dư 10 triệu)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chống Lost in the Middle</strong>",
+        "plain": "Chống Lost in the Middle"
+       },
+       {
+        "html": "Đưa cả bộ HSMT 40 trang + 3 báo giá cùng lúc khiến AI dễ bỏ sót điều kiện phạt ở trang giữa.",
+        "plain": "Đưa cả bộ HSMT 40 trang + 3 báo giá cùng lúc khiến AI dễ bỏ sót điều kiện phạt ở trang giữa."
+       },
+       {
+        "html": "Tách thành 2 bước: Bước 1 bóc tách từng nhà thầu riêng; Bước 2 ghép 2 bảng chuẩn rồi mới đối chiếu ngang (Bid Leveling).",
+        "plain": "Tách thành 2 bước: Bước 1 bóc tách từng nhà thầu riêng; Bước 2 ghép 2 bảng chuẩn rồi mới đối chiếu ngang (Bid Leveling)."
+       }
+      ]
+     ]
+    },
+    {
      "t": "figure",
      "html": "<svg class=\"dg\" viewBox=\"0 0 720 206\" role=\"img\" aria-label=\"Ba rủi ro khi bóc tách bảng khối lượng BOQ bằng AI và cách kiểm soát\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-boq-risk-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-boq-risk-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-boq-risk-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-boq-risk-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-boq-risk-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"10\" y=\"10\" width=\"224\" height=\"54\" rx=\"8\" class=\"r-bad\"/><text x=\"122.0\" y=\"33.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\">1. Sót / gộp dòng</text><text x=\"122.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\">Bảng &gt; 50 dòng bị AI rút gọn</text><line x1=\"122\" y1=\"64\" x2=\"122\" y2=\"92\" class=\"l-brand\" marker-end=\"url(#ex-boq-risk-brand)\"/><rect x=\"10\" y=\"94\" width=\"224\" height=\"56\" rx=\"8\" class=\"r-ok\"/><text x=\"122.0\" y=\"110.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Cách kiểm soát</text><text x=\"122.0\" y=\"126.2\" font-size=\"10.5\" text-anchor=\"middle\">Ép đánh số STT gốc</text><text x=\"122.0\" y=\"142.0\" font-size=\"10.5\" text-anchor=\"middle\">Dùng Python trích xuất</text><rect x=\"248\" y=\"10\" width=\"224\" height=\"54\" rx=\"8\" class=\"r-acc\"/><text x=\"360.0\" y=\"33.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\">2. Lệch cột PDF</text><text x=\"360.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\">Ô gộp / scan mờ sai ĐVT, KL</text><line x1=\"360\" y1=\"64\" x2=\"360\" y2=\"92\" class=\"l-brand\" marker-end=\"url(#ex-boq-risk-brand)\"/><rect x=\"248\" y=\"94\" width=\"224\" height=\"56\" rx=\"8\" class=\"r-ok\"/><text x=\"360.0\" y=\"110.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Cách kiểm soát</text><text x=\"360.0\" y=\"126.2\" font-size=\"10.5\" text-anchor=\"middle\">Trích nguồn trang/dòng</text><text x=\"360.0\" y=\"142.0\" font-size=\"10.5\" text-anchor=\"middle\">Đối chiếu bản gốc</text><rect x=\"486\" y=\"10\" width=\"224\" height=\"54\" rx=\"8\" class=\"r-brand\"/><text x=\"598.0\" y=\"33.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\">3. AI cộng sai số</text><text x=\"598.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\">LLM đoán chữ, không bấm máy</text><line x1=\"598\" y1=\"64\" x2=\"598\" y2=\"92\" class=\"l-brand\" marker-end=\"url(#ex-boq-risk-brand)\"/><rect x=\"486\" y=\"94\" width=\"224\" height=\"56\" rx=\"8\" class=\"r-ok\"/><text x=\"598.0\" y=\"110.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Cách kiểm soát</text><text x=\"598.0\" y=\"126.2\" font-size=\"10.5\" text-anchor=\"middle\">AI chỉ bóc trường dữ liệu</text><text x=\"598.0\" y=\"142.0\" font-size=\"10.5\" text-anchor=\"middle\">Excel tính lại &amp; khớp tổng</text><rect x=\"10\" y=\"166\" width=\"700\" height=\"32\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"186.2\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Nguyên tắc vàng: AI đọc hiểu &amp; chuẩn hóa — Excel/Code kiểm tra chéo phép nhân và tổng tiền</text></svg>",
      "caption": "3 rủi ro chết người khi bóc tách bảng khối lượng (BOQ) bằng AI và nguyên tắc kiểm soát",

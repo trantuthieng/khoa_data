@@ -109,6 +109,62 @@
      ]
     },
     {
+     "t": "h3",
+     "text": "Kết nối AI với công cụ tính toán: Hỏi LLM chay vs Code Interpreter (Python Sandbox)"
+    },
+    {
+     "t": "p",
+     "html": "Đây là khác biệt quan trọng nhất giữa dùng AI nghiệp dư và dùng AI phân tích dữ liệu chuyên nghiệp (<strong>Cách kết nối Tầng 4</strong>):",
+     "plain": "Đây là khác biệt quan trọng nhất giữa dùng AI nghiệp dư và dùng AI phân tích dữ liệu chuyên nghiệp (Cách kết nối Tầng 4):"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Cách làm",
+        "plain": "Cách làm"
+       },
+       {
+        "html": "Cơ chế bên trong",
+        "plain": "Cơ chế bên trong"
+       },
+       {
+        "html": "Ví dụ trên file 24 dòng <code>du_lieu_cho_thue_an_phat_2026.csv</code>",
+        "plain": "Ví dụ trên file 24 dòng du_lieu_cho_thue_an_phat_2026.csv"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Hỏi LLM chay</strong><br><em>(không chạy mã)</em>",
+        "plain": "Hỏi LLM chay(không chạy mã)"
+       },
+       {
+        "html": "AI đọc file như đọc văn bản rồi 'ước lượng/cộng nhẩm' từng token — rất dễ sai cộng tổng, sai % tăng trưởng hoặc nhầm dòng giữa các tháng.",
+        "plain": "AI đọc file như đọc văn bản rồi 'ước lượng/cộng nhẩm' từng token — rất dễ sai cộng tổng, sai % tăng trưởng hoặc nhầm dòng giữa các tháng."
+       },
+       {
+        "html": "Dễ cộng nhầm tổng doanh thu T10/T11 hoặc tính sai biên lợi nhuận gộp Tòa C (36,1%) và điểm hòa vốn 83,33%.",
+        "plain": "Dễ cộng nhầm tổng doanh thu T10/T11 hoặc tính sai biên lợi nhuận gộp Tòa C (36,1%) và điểm hòa vốn 83,33%."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Nối Code Interpreter / Python Sandbox</strong>",
+        "plain": "Nối Code Interpreter / Python Sandbox"
+       },
+       {
+        "html": "AI tự viết mã Python (pandas), chạy thật trên file CSV trong hộp cát bảo mật để tính toán và vẽ biểu đồ, rồi mới đọc kết quả chính xác để nhận định.",
+        "plain": "AI tự viết mã Python (pandas), chạy thật trên file CSV trong hộp cát bảo mật để tính toán và vẽ biểu đồ, rồi mới đọc kết quả chính xác để nhận định."
+       },
+       {
+        "html": "Tính đúng từng đồng: DT T11 = 2.480 tr (+8,2% so với 2.292 tr T10), LN gộp A=548 / B=335 / C=130 / D=405 tr, xuất lại file Excel kèm công thức.",
+        "plain": "Tính đúng từng đồng: DT T11 = 2.480 tr (+8,2% so với 2.292 tr T10), LN gộp A=548 / B=335 / C=130 / D=405 tr, xuất lại file Excel kèm công thức."
+       }
+      ]
+     ]
+    },
+    {
      "t": "activity",
      "id": "ex03-check",
      "title": "Kiểm tra nhanh Buổi 3",

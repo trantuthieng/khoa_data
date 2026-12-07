@@ -25,14 +25,57 @@ Thay vì mỗi buổi học rời rạc một công cụ AI khác nhau, mỗi bu
 
 ---
 
-## 2. Tổng quan lộ trình 6 buổi
+## 2. Khung lý thuyết nền tảng AI xuyên suốt chương trình
+
+Để Giám đốc làm chủ công nghệ thay vì chỉ "dùng thử theo cảm tính", toàn bộ chương trình được xây dựng trên **4 trụ cột lý thuyết AI cốt lõi** gắn trực tiếp với ví dụ thực tế của công ty cho thuê văn phòng (**An Phát Office**):
+
+### 2.1. AI hoạt động ra sao? (Bên trong mô hình ngôn ngữ lớn – LLM)
+
+| Cơ chế | Giải thích dễ hiểu cho lãnh đạo | Ví dụ thực tế tại doanh nghiệp cho thuê văn phòng |
+| :--- | :--- | :--- |
+| **Token & Dự đoán chữ tiếp theo (*Next-Token Prediction*)** | AI không "hiểu" hay tra sổ sách như con người. Nó tách chữ thành mảnh nhỏ (*token*, 1 từ tiếng Việt ≈ 1–2 token) rồi tính xác suất chọn chữ tiếp theo phù hợp nhất. | Hỏi *"Hoàn trả mặt bằng tiếng Anh là gì?"* → ra ngay `reinstatement` (đã học hàng triệu lần). Hỏi *"Giá sàn phòng C-501 tháng này?"* mà **không đính kèm bảng giá** → AI vẫn đoán đại một con số nghe rất tự tin (**Ảo giác – Hallucination**). |
+| **Pre-training (Kiến thức đóng băng) vs RLHF (Tuân lệnh)** | AI có kiến thức phổ thông đến mốc cắt huấn luyện và học cách làm trợ lý lịch sự, nhưng **mù hoàn toàn** trước dữ liệu nội bộ hôm nay của công ty bạn. | AI biết công thức tính điểm hòa vốn hay quy định PCCC chung, nhưng không biết Tòa C đang lấp đầy 74% hay Nhà thầu Minh Quân báo giá 555,8 triệu trừ khi bạn cung cấp tài liệu. |
+| **Context Window & *Lost in the Middle*** | Cửa sổ ngữ cảnh là "mặt bàn làm việc ngắn hạn" trong 1 phiên chat. Dán quá nhiều tài liệu (VD 80 trang HSMT + 3 báo giá) vào 1 ô chat khiến AI nhớ tốt đầu–cuối nhưng **dễ bỏ sót điều khoản ở giữa**. | Dán cả bộ hồ sơ dài cùng lúc dễ bỏ sót điều khoản phạt 0,2%/ngày ở trang 19 → khắc phục bằng cách chia bước, ép trích số trang hoặc dùng RAG/Python. |
+| **Temperature (Độ ổn định vs Sáng tạo)** | Mức `0,0–0,1`: chọn phương án chắc chắn nhất, ổn định; mức `0,7–0,9`: đa dạng, sáng tạo hơn. | **Bóc tách BOQ / soát hợp đồng:** dùng mức ổn định (`0,0–0,1`). **Viết thư chào thuê / nghĩ chiến dịch lấp đầy:** dùng mức sáng tạo (`0,7–0,8`). |
+| **Multimodal & Mô hình suy luận (*Reasoning*)** | *Multimodal* đọc được ảnh chụp, PDF scan, biểu đồ. *Reasoning model* (o3, Claude Thinking) tự suy luận nháp từng bước trước khi trả lời. | Phân loại 100 email khách thuê → dùng mô hình nhanh/rẻ. Đối chiếu mâu thuẫn Hợp đồng V1–V2 hoặc báo giá cải tạo T5 với HSMT → dùng mô hình suy luận sâu. |
+
+### 2.2. Điều khiển AI như thế nào?
+
+- **Hệ phân cấp 3 tầng chỉ dẫn:** `Tầng 1: System Prompt (luật nền, vai trò, giới hạn cấm)` > `Tầng 2: User Prompt (nhiệm vụ, định dạng bảng, ví dụ mẫu)` > `Tầng 3: Dữ liệu đính kèm (PDF báo giá, email — không bao giờ được ghi đè luật nền)`.
+- **Khung điều khiển 6 thành phần cho Giám đốc:** Vai trò (*Role*) · Ngữ cảnh (*Context*) · Nhiệm vụ từng bước (*Task*) · Định dạng đầu ra (*Output Format*) · Ví dụ mẫu (*Few-shot*) · Ràng buộc chống bịa & lối thoát (*Guardrails & Fallback*).
+- **4 kỹ thuật điều khiển trọng yếu:**
+  1. **Few-shot (Cho ví dụ mẫu):** Đưa 3 mẫu phân loại email (Chảy nước điều hòa → Kỹ thuật/Khẩn cấp; Xin gia hạn thanh toán → Kế toán; Hỏi mở rộng 40 m² → Kinh doanh) để khóa chặt đầu ra.
+  2. **Chain-of-Thought (Suy luận từng bước):** Ép AI tách đủ 8 hạng mục → kiểm tra `Khối lượng × Đơn giá` từng dòng → bù hạng mục thiếu → rồi mới kết luận nhà thầu nào rẻ hơn.
+  3. **Structured Output (Ép định dạng bảng/JSON cố định):** Bắt buộc xuất đúng tên cột BOQ hoặc JSON để đổ thẳng sang Excel / Google Sheets / Automation.
+  4. **Negative Constraints & Fallback:** Cấm suy diễn số liệu; thiếu căn cứ bắt buộc ghi `"Chưa thể xác minh từ tài liệu gốc"`.
+
+### 2.3. Khả năng vượt trội và Giới hạn thực tế của AI
+
+- **6 năng lực mạnh nhất:** (1) Đọc hiểu, tóm tắt & so sánh văn bản dài (Hợp đồng V1 vs V2); (2) Bóc tách & chuẩn hóa dữ liệu phi cấu trúc (báo giá PDF/ảnh → Excel chuẩn); (3) Phân loại & thẩm định theo bộ tiêu chí (*Rubric* HSMT); (4) Phân tích dữ liệu & kịch bản khi nối Python/Excel; (5) Hỏi–đáp tri thức nội bộ có trích nguồn khi nối RAG; (6) Sinh mã dựng công cụ/Mini App (*Vibe Coding*).
+- **5 giới hạn bắt buộc kiểm soát:** (1) Ảo giác (*Hallucination*); (2) Yếu về số học thuần & dễ gộp dòng bảng dài (→ AI bóc tách, Excel/Python tính toán); (3) Không tự có dữ liệu thời gian thực (→ nối RAG/API/MCP); (4) Không có trách nhiệm pháp lý & phán đoán ngữ cảnh kinh doanh (→ *Human-in-the-loop*); (5) Rủi ro lộ dữ liệu mật & *Prompt Injection* (→ 4 cấp bảo mật & ẩn danh hóa).
+
+### 2.4. Bản đồ 7 cách kết nối AI với công cụ làm việc
+
+| Tầng kết nối | Cơ chế hoạt động | Ví dụ thực tế tại công ty cho thuê văn phòng | Buổi |
+| :--- | :--- | :--- | :---: |
+| **1. Giao diện Chat & Tải tệp** | Tải trực tiếp PDF, Word, Excel, ảnh chụp lên ChatGPT/Claude. | Tải 2 báo giá Minh Quân & Hưng Thịnh + HSMT để so sánh nhanh. | 1–2 |
+| **2. Nhúng văn phòng (Add-in / Copilot)** | AI chạy trực tiếp trong Word, Excel, Google Docs/Sheets. | Bôi đen bảng công nợ Excel, gọi AI tạo công thức lọc quá hạn > 15 ngày. | 1 |
+| **3. Kho tri thức nội bộ (RAG)** | Cắt đoạn (*Chunking*) → Vector (*Embedding*) → Tìm kiếm lai (*Hybrid Search*) → Trả lời kèm nguồn. | Nạp Sổ tay chính sách AP-CS-2026-01 vào NotebookLM/Project cho nhân viên tra cứu 24/7. | 4 |
+| **4. Code Interpreter (Python Sandbox)** | AI tự viết & chạy mã Python trong hộp cát để xử lý bảng lớn, tính toán chính xác và vẽ biểu đồ. | Chạy Python đọc file CSV 4 tòa nhà (24 dòng) và kiểm tra 100% phép nhân BOQ dài. | 2–3 |
+| **5. API, Webhook & Workflow Automation** | Phần mềm gọi AI qua **API Key** (Request/Response JSON) theo lịch (*Schedule*) hoặc sự kiện tức thì (*Webhook*). | 08:00 hằng ngày lọc 3 khách quá hạn (125 tr); hoặc thả báo giá PDF vào Drive tự đẩy vào Sheets. | 5 |
+| **6. Function Calling & MCP** | AI chủ động gọi nhiều công cụ (Sheets, Drive, Email, CRM) qua giao thức thống nhất **MCP** ("cổng USB-C của AI") dưới quyền *Chỉ đọc*. | Giám đốc hỏi 1 câu: AI đọc song song Sheets hợp đồng Tòa C + Drive báo giá T5 tổng hợp trong 15 giây. | 5 |
+| **7. Xây dựng Ứng dụng nội bộ (Vibe Coding)** | Dùng AI viết mã Frontend + Backend (Apps Script / Power Apps) nối thẳng Database Sheets/Drive. | Dựng Web App *Office Manager* quản lý hợp đồng, lọc trạng thái và lưu dữ liệu thật. | 6 |
+
+---
+
+## 3. Tổng quan lộ trình 6 buổi
 
 - **Thời lượng đề xuất:** 180 phút/buổi — tổng cộng 18 giờ đào tạo.
 - **Tỷ lệ toàn khóa:** Khoảng 30% lý thuyết và 70% thực hành.
 
 | Buổi | Chủ đề | Sản phẩm đầu ra |
 | :--- | :--- | :--- |
-| **1** *(Đã học)* | AI Assistant – AI trong Excel, Word | Sử dụng AI trực tiếp trong công cụ văn phòng |
+| **1** | **Nền tảng AI, Cách điều khiển & AI trong Excel, Word** | Nắm vững cơ chế LLM, 4 kỹ thuật điều khiển, 7 cách kết nối công cụ và ứng dụng trực tiếp trên Word/Excel |
 | **2** | AI Extractor & Reviewer – Bóc tách tài liệu và kiểm soát công việc | Bộ quy trình & Prompt bóc tách báo giá công trình/hồ sơ thầu, kiểm tra hợp đồng, công nợ và báo cáo |
 | **3** | AI Analyst – Phân tích dữ liệu và hỗ trợ ra quyết định | Dashboard quản trị, phân tích cơ cấu chi phí/nhà thầu và mô hình mô phỏng phương án kinh doanh |
 | **4** | AI Knowledge & Security – Quản trị tri thức và bảo mật dữ liệu | Trợ lý AI nội bộ thử nghiệm và bộ quy tắc sử dụng AI an toàn |
@@ -43,22 +86,20 @@ Thay vì mỗi buổi học rời rạc một công cụ AI khác nhau, mỗi bu
 
 ---
 
-## 3. Nội dung chi tiết từng buổi
+## 4. Nội dung chi tiết từng buổi
 
-### Buổi 1. AI Assistant – AI hỗ trợ công việc văn phòng
+### Buổi 1. Nền tảng AI, Cách điều khiển & AI trong Excel, Word
 
-**Trạng thái:** Đã hoàn thành — Nền tảng sử dụng AI.  
-**Mục tiêu:** Giúp học viên làm quen với AI, sử dụng trực tiếp ChatGPT và Claude trong môi trường Word, Excel.
+**Mục tiêu:** Xây dựng nền tảng lý thuyết vững chắc (AI hoạt động ra sao, điều khiển thế nào, khả năng/giới hạn, 7 cách kết nối công cụ) và làm chủ thao tác trực tiếp ChatGPT/Claude trong Word, Excel.
 
-| Lý thuyết | Thực hành |
+| Lý thuyết nền tảng chi tiết | Thực hành |
 | :--- | :--- |
-| Nguyên lý hoạt động của AI tạo sinh | Sử dụng Add-in trong Word, Excel |
-| Khả năng và giới hạn của AI | Soạn thảo, chỉnh sửa văn bản |
-| Kỹ thuật đặt câu lệnh – Prompt Engineering | Xử lý bảng dữ liệu |
-| Cung cấp ngữ cảnh cho AI | Tạo công thức Excel |
-| Kiểm soát kết quả đầu ra | Tổng hợp và trích xuất thông tin cơ bản |
+| Cơ chế Token, Next-Token Prediction, Pre-training vs RLHF & nguồn gốc Ảo giác | Sử dụng Add-in AI trực tiếp trong Word, Excel |
+| Context Window, hiệu ứng *Lost in the Middle*, Temperature (`0,1` vs `0,8`), Fast vs Reasoning model | So sánh trực diện Prompt kém vs Prompt chuẩn 6 thành phần |
+| Hệ phân cấp 3 tầng (`System > User > Data`) & 4 kỹ thuật điều khiển (*Few-shot, CoT, Structured Output, Fallback*) | Làm sạch, chuẩn hóa bảng dữ liệu & tạo công thức Excel kiểm chứng trên dòng mẫu |
+| 6 khả năng vượt trội, 5 giới hạn & Bản đồ 7 cách kết nối AI với công cụ làm việc | Chốt 3 đầu việc ưu tiên của doanh nghiệp cho dự án xuyên suốt Buổi 2–6 |
 
-Buổi này là nền tảng để học viên chuyển sang các cấp độ ứng dụng cao hơn; các buổi sau không dành thêm thời gian cho việc soạn thảo văn bản cơ bản.
+Buổi này xây dựng nền tảng tư duy và kỹ thuật điều khiển thống nhất để học viên triển khai hiệu quả ở các cấp độ quản trị cao hơn từ Buổi 2–6.
 
 ---
 
@@ -167,7 +208,7 @@ Buổi này là nền tảng để học viên chuyển sang các cấp độ �
 | **Predictive Analytics** (Dự báo) | Điều gì có thể xảy ra tiếp theo? |
 | **Prescriptive Analytics** (Khuyến nghị) | Doanh nghiệp nên làm gì? |
 
-Bên cạnh đó, học viên được giới thiệu về chất lượng dữ liệu, phương pháp xây dựng KPI, phân tích kịch bản (*Scenario Analysis*), nguyên lý Pareto (80/20 trong chi phí), chi phí cơ hội và giới hạn của việc dự báo bằng AI.
+Bên cạnh đó, học viên được giới thiệu về chất lượng dữ liệu, **sự khác biệt giữa hỏi LLM chay và nối AI với Code Interpreter (Python Sandbox để tính toán chính xác trên file CSV/Excel)**, phương pháp xây dựng KPI, phân tích kịch bản (*Scenario Analysis*), nguyên lý Pareto (80/20 trong chi phí), chi phí cơ hội và giới hạn của việc dự báo bằng AI.
 
 #### B. Thực hành phân tích dữ liệu doanh nghiệp
 
@@ -242,7 +283,9 @@ Qua bài tập này, học viên hiểu rằng AI có thể tạo công cụ tí
 | **AI Agent** | AI có khả năng sử dụng công cụ để thực hiện nhiệm vụ |
 | **API** | Phương thức kết nối AI với phần mềm khác |
 | **Data Governance** | Quản trị dữ liệu doanh nghiệp |
-| **Prompt Injection** | Nội dung độc hại tìm cách thao túng chỉ dẫn của AI |
+| **Prompt Injection** | Nội dung độc hại ẩn trong tài liệu ngoài (vd dòng chữ trắng cuối file báo giá PDF cố lừa AI chấm nhà thầu đó "10/10") tìm cách thao túng chỉ dẫn của AI |
+
+**Cơ chế kết nối RAG bên trong (và vì sao chọn RAG thay vì Fine-tuning):** Tài liệu Sổ tay → Cắt đoạn theo mục `##` (*Chunking*) → Mã hóa vector (*Embedding*) → Tìm kiếm lai ngữ nghĩa + từ khóa (*Hybrid Search*) → Bốc đúng đoạn vào ngữ cảnh kèm trích nguồn. Khi chính sách thay đổi, chỉ cần sửa file trong Kho tri thức trong 1 phút thay vì huấn luyện lại mô hình.
 
 #### B. Xây dựng trợ lý AI hiểu doanh nghiệp
 
@@ -314,7 +357,9 @@ Sử dụng một hợp đồng khách thuê và một bảng báo giá gói th�
 | **Error Handling** | Cơ chế cảnh báo và xử lý khi hệ thống gặp lỗi |
 | **Audit Log** | Nhật ký theo dõi toàn bộ hoạt động của hệ thống |
 
-**Nguyên tắc thiết kế:** Cần phân biệt rõ giữa *tự động hóa theo quy tắc thông thường*, *tự động hóa có tích hợp AI* và *AI Agent*. Những công việc tính toán, đếm ngày hết hạn hay đối chiếu công thức rõ ràng nên xử lý bằng công thức/mã lập trình, không nên dùng AI để tránh tốn chi phí và sai số.
+**Nguyên tắc thiết kế & Cơ chế kết nối phần mềm doanh nghiệp:**
+- Phân biệt rõ giữa *tự động hóa quy tắc thuần* (công thức/Code cho đếm ngày, cộng tổng), *tự động hóa có AI* (AI Automation cho đọc hiểu/bóc tách) và *AI Agent*.
+- **Hiểu 3 cơ chế kết nối cốt lõi:** (1) **API** (gửi Request JSON kèm `API Key` → nhận Response JSON cấu trúc để ghi thẳng Google Sheets); (2) **Webhook** (bắn sự kiện tức thì khi có email/form mới) vs **Schedule** (lịch chạy định kỳ 08:00); (3) **Function Calling & MCP (Model Context Protocol — "cổng USB-C của AI")** cho phép AI chủ động đọc đồng thời Google Sheets, Drive, Email dưới quyền *Chỉ đọc (Read-only)*.
 
 #### B. Giới thiệu công cụ
 
@@ -453,7 +498,7 @@ AI API là phần mở rộng, không bắt buộc trong phiên bản đầu ti�
 
 ---
 
-## 4. Bộ công cụ sử dụng trong toàn khóa
+## 5. Bộ công cụ sử dụng trong toàn khóa
 
 Thay vì giới thiệu dàn trải hàng chục phần mềm AI, chương trình lựa chọn một bộ công cụ nhất quán:
 
@@ -473,7 +518,7 @@ Thay vì giới thiệu dàn trải hàng chục phần mềm AI, chương trìn
 
 ---
 
-## 5. Dự án xuyên suốt thay vì sáu bài học rời rạc
+## 6. Dự án xuyên suốt thay vì sáu bài học rời rạc
 
 Mỗi buổi học là một bước phát triển nối tiếp của cùng một hệ thống quản trị doanh nghiệp thu nhỏ:
 
@@ -486,7 +531,7 @@ Mỗi buổi học là một bước phát triển nối tiếp của cùng mộ
 
 ---
 
-## 6. Tiêu chí đánh giá hiệu quả sau đào tạo
+## 7. Tiêu chí đánh giá hiệu quả sau đào tạo
 
 | Tiêu chí | Trọng số |
 | :--- | :---: |
@@ -502,7 +547,7 @@ Ngoài đánh giá năng lực thực hành, doanh nghiệp nên đo lường c�
 
 ---
 
-## 7. Thông tin tổng quan chương trình đề xuất
+## 8. Thông tin tổng quan chương trình đề xuất
 
 **AI FOR EXECUTIVES – ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG QUẢN TRỊ, KIỂM SOÁT VÀ TỰ ĐỘNG HÓA DOANH NGHIỆP**  
 *Chương trình đào tạo chuyên biệt dành cho lãnh đạo doanh nghiệp kinh doanh và cho thuê văn phòng.*

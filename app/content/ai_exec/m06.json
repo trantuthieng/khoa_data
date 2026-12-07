@@ -184,8 +184,14 @@
     },
     {
      "t": "p",
-     "html": "<strong>Lưu ý quan trọng:</strong> AI API là phần mở rộng không bắt buộc ở phiên bản đầu tiên; ứng dụng có thể được <strong>tạo mã bằng AI</strong> nhưng vận hành ổn định bằng quy tắc nghiệp vụ thông thường. Nếu doanh nghiệp dùng Microsoft 365, có thể áp dụng tư duy tương tự trên <strong>SharePoint Lists + Power Apps</strong>.",
-     "plain": "Lưu ý quan trọng: AI API là phần mở rộng không bắt buộc ở phiên bản đầu tiên; ứng dụng có thể được tạo mã bằng AI nhưng vận hành ổn định bằng quy tắc nghiệp vụ thông thường. Nếu doanh nghiệp dùng Microsoft 365, có thể áp dụng tư duy tương tự trên SharePoint Lists + Power Apps."
+     "html": "<strong>Lưu ý quan trọng (Phân biệt Build-time AI vs Run-time AI):</strong> Cần tách rạch ròi giữa <strong>dùng AI để viết mã xây dựng ứng dụng (Build-time / Vibe Coding)</strong> và <strong>nhúng AI API vào ứng dụng lúc vận hành (Run-time)</strong>. Phiên bản đầu tiên (MVP) chỉ cần AI tạo mã nguồn HTML/Apps Script, còn lúc nhân viên bấm thêm/lọc hợp đồng hằng ngày thì ứng dụng chạy bằng quy tắc nghiệp vụ thuần (nhanh tức thì, ổn định 100%, 0 đồng phí API). Chỉ nối thêm AI API khi thật sự cần nút tóm tắt/phân tích thông minh. Nếu doanh nghiệp dùng Microsoft 365, có thể áp dụng tư duy tương tự trên <strong>SharePoint Lists + Power Apps</strong>.",
+     "plain": "Lưu ý quan trọng (Phân biệt Build-time AI vs Run-time AI): Cần tách rạch ròi giữa dùng AI để viết mã xây dựng ứng dụng (Build-time / Vibe Coding) và nhúng AI API vào ứng dụng lúc vận hành (Run-time). Phiên bản đầu tiên (MVP) chỉ cần AI tạo mã nguồn HTML/Apps Script, còn lúc nhân viên bấm thêm/lọc hợp đồng hằng ngày thì ứng dụng chạy bằng quy tắc nghiệp vụ thuần (nhanh tức thì, ổn định 100%, 0 đồng phí API). Chỉ nối thêm AI API khi thật sự cần nút tóm tắt/phân tích thông minh. Nếu doanh nghiệp dùng Microsoft 365, có thể áp dụng tư duy tương tự trên SharePoint Lists + Power Apps."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Vòng lặp điều khiển AI khi Vibe Coding (4 bước):</strong> (1) Viết đặc tả nghiệp vụ &amp; danh sách cột dữ liệu → (2) Yêu cầu AI sinh mã khung gọn nhẹ → (3) Chạy thử trên trình duyệt, gặp lỗi thì chụp/dán nguyên thông báo lỗi cho AI sửa đúng chỗ → (4) Kiểm thử phân quyền &amp; sao lưu dữ liệu trước khi đưa vào dùng thật.",
+     "plain": "Vòng lặp điều khiển AI khi Vibe Coding (4 bước): (1) Viết đặc tả nghiệp vụ &amp; danh sách cột dữ liệu → (2) Yêu cầu AI sinh mã khung gọn nhẹ → (3) Chạy thử trên trình duyệt, gặp lỗi thì chụp/dán nguyên thông báo lỗi cho AI sửa đúng chỗ → (4) Kiểm thử phân quyền &amp; sao lưu dữ liệu trước khi đưa vào dùng thật.",
+     "callout": "example"
     },
     {
      "t": "table",
