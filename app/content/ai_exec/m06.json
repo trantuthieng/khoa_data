@@ -267,13 +267,13 @@
       "id": "s1"
     },
     {
-      "title": "C. Chiến lược triển khai AI cho Doanh nghiệp (Maturity Model · Buy vs Build · 90 ngày)",
+      "title": "C. Chiến lược triển khai AI cho Doanh nghiệp (Maturity Model · Buy vs Build · 90 ngày · ROI · Con người)",
       "kind": "content",
       "blocks": [
         {
           "t": "p",
-          "html": "Sau khi nhìn trọn 6 mảng năng lực AI, câu hỏi chiến lược của Giám đốc là: <strong>doanh nghiệp mình đang ở bậc trưởng thành nào, nên mua sẵn hay tự dựng, và bắt đầu 90 ngày đầu thế nào để có ROI thật?</strong>",
-          "plain": "Sau khi nhìn trọn 6 mảng năng lực AI, câu hỏi chiến lược của Giám đốc là: doanh nghiệp mình đang ở bậc trưởng thành nào, nên mua sẵn hay tự dựng, và bắt đầu 90 ngày đầu thế nào để có ROI thật?"
+          "html": "Sau khi nhìn trọn 6 mảng năng lực AI, câu hỏi chiến lược của Giám đốc là: <strong>doanh nghiệp mình đang ở bậc trưởng thành nào, nên mua sẵn hay tự dựng, bắt đầu 90 ngày đầu thế nào, tính ROI ra sao và chuẩn bị con người thế nào để AI thật sự được dùng?</strong>",
+          "plain": "Sau khi nhìn trọn 6 mảng năng lực AI, câu hỏi chiến lược của Giám đốc là: doanh nghiệp mình đang ở bậc trưởng thành nào, nên mua sẵn hay tự dựng, bắt đầu 90 ngày đầu thế nào, tính ROI ra sao và chuẩn bị con người thế nào để AI thật sự được dùng?"
         },
         {
           "t": "h3",
@@ -455,6 +455,232 @@
           ]
         },
         {
+          "t": "h3",
+          "text": "3. Tính thử chi phí & ROI của 1 Quick Win (số liệu minh họa)"
+        },
+        {
+          "t": "p",
+          "html": "Ví dụ: tự động phân loại email khách thuê và soạn sẵn bản nháp trả lời (Buổi 5). Thay các giả định bằng số thật của doanh nghiệp Anh/Chị:",
+          "plain": "Ví dụ: tự động phân loại email khách thuê và soạn sẵn bản nháp trả lời (Buổi 5). Thay các giả định bằng số thật của doanh nghiệp Anh/Chị:"
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Hạng mục",
+                "plain": "Hạng mục"
+              },
+              {
+                "html": "Trước khi có AI",
+                "plain": "Trước khi có AI"
+              },
+              {
+                "html": "Sau khi có AI",
+                "plain": "Sau khi có AI"
+              },
+              {
+                "html": "Ghi chú",
+                "plain": "Ghi chú"
+              }
+            ],
+            [
+              {
+                "html": "Thời gian xử lý ~60 email/ngày",
+                "plain": "Thời gian xử lý ~60 email/ngày"
+              },
+              {
+                "html": "2 giờ/ngày → 44 giờ/tháng",
+                "plain": "2 giờ/ngày → 44 giờ/tháng"
+              },
+              {
+                "html": "0,5 giờ/ngày duyệt &amp; bấm gửi → 11 giờ/tháng",
+                "plain": "0,5 giờ/ngày duyệt &amp; bấm gửi → 11 giờ/tháng"
+              },
+              {
+                "html": "Đo thật qua 2 tuần chạy song song; đã gồm thời gian con người kiểm chứng.",
+                "plain": "Đo thật qua 2 tuần chạy song song; đã gồm thời gian con người kiểm chứng."
+              }
+            ],
+            [
+              {
+                "html": "Giá trị giờ công tiết kiệm",
+                "plain": "Giá trị giờ công tiết kiệm"
+              },
+              {
+                "html": "—",
+                "plain": "—"
+              },
+              {
+                "html": "33 giờ × ~85.000 đ ≈ <strong>2,8 tr/tháng</strong>",
+                "plain": "33 giờ × ~85.000 đ ≈ 2,8 tr/tháng"
+              },
+              {
+                "html": "Chi phí 1 giờ công ≈ (lương + bảo hiểm ~15 tr) / 176 giờ.",
+                "plain": "Chi phí 1 giờ công ≈ (lương + bảo hiểm ~15 tr) / 176 giờ."
+              }
+            ],
+            [
+              {
+                "html": "Chi phí AI hằng tháng",
+                "plain": "Chi phí AI hằng tháng"
+              },
+              {
+                "html": "—",
+                "plain": "—"
+              },
+              {
+                "html": "≈ <strong>1,2 tr/tháng</strong>",
+                "plain": "≈ 1,2 tr/tháng"
+              },
+              {
+                "html": "1 tài khoản AI doanh nghiệp ~20–30 USD/người/tháng (giá tham khảo); phí API phân loại ~1.300 email dưới 0,1 tr; nền tảng tự động hóa gói nhỏ ~0,3–0,5 tr (0 đ nếu dùng Apps Script/Power Automate có sẵn).",
+                "plain": "1 tài khoản AI doanh nghiệp ~20–30 USD/người/tháng (giá tham khảo); phí API phân loại ~1.300 email dưới 0,1 tr; nền tảng tự động hóa gói nhỏ ~0,3–0,5 tr (0 đ nếu dùng Apps Script/Power Automate có sẵn)."
+              }
+            ],
+            [
+              {
+                "html": "Chi phí một lần",
+                "plain": "Chi phí một lần"
+              },
+              {
+                "html": "—",
+                "plain": "—"
+              },
+              {
+                "html": "≈ <strong>3 tr</strong>",
+                "plain": "≈ 3 tr"
+              },
+              {
+                "html": "Thiết lập &amp; kiểm thử ~20 giờ + đào tạo người dùng.",
+                "plain": "Thiết lập &amp; kiểm thử ~20 giờ + đào tạo người dùng."
+              }
+            ],
+            [
+              {
+                "html": "<strong>Kết quả</strong>",
+                "plain": "Kết quả"
+              },
+              {
+                "html": "",
+                "plain": ""
+              },
+              {
+                "html": "Lợi ích ròng ≈ <strong>1,6 tr/tháng</strong> → hoàn vốn chi phí một lần sau <strong>~2 tháng</strong>",
+                "plain": "Lợi ích ròng ≈ 1,6 tr/tháng → hoàn vốn chi phí một lần sau ~2 tháng"
+              },
+              {
+                "html": "Lợi ích khó quy ra tiền: email khẩn được chuyển kỹ thuật trong vài phút thay vì vài giờ.",
+                "plain": "Lợi ích khó quy ra tiền: email khẩn được chuyển kỹ thuật trong vài phút thay vì vài giờ."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<strong>Nguyên tắc đọc ROI:</strong> (1) Phần lớn chi phí thật nằm ở thiết lập, dọn dữ liệu và thời gian con người kiểm chứng — không phải tiền tài khoản; (2) Nếu lợi ích ròng âm hoặc xấp xỉ 0 sau 2 tuần đo thật thì dừng, không nhân rộng; (3) Lợi ích lớn nhất thường là tốc độ phản hồi và giảm lỗi — chọn sẵn 1 chỉ số đo trước–sau (thời gian phản hồi, số lỗi) ngay từ đầu.",
+          "plain": "Nguyên tắc đọc ROI: (1) Phần lớn chi phí thật nằm ở thiết lập, dọn dữ liệu và thời gian con người kiểm chứng — không phải tiền tài khoản; (2) Nếu lợi ích ròng âm hoặc xấp xỉ 0 sau 2 tuần đo thật thì dừng, không nhân rộng; (3) Lợi ích lớn nhất thường là tốc độ phản hồi và giảm lỗi — chọn sẵn 1 chỉ số đo trước–sau (thời gian phản hồi, số lỗi) ngay từ đầu.",
+          "callout": "apply"
+        },
+        {
+          "t": "h3",
+          "text": "4. Vấn đề con người & tổ chức khi đưa AI vào doanh nghiệp"
+        },
+        {
+          "t": "p",
+          "html": "Công nghệ thường không phải rào cản lớn nhất. Phần lớn dự án AI chững lại vì con người và cách tổ chức:",
+          "plain": "Công nghệ thường không phải rào cản lớn nhất. Phần lớn dự án AI chững lại vì con người và cách tổ chức:"
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Vấn đề",
+                "plain": "Vấn đề"
+              },
+              {
+                "html": "Biểu hiện thường gặp",
+                "plain": "Biểu hiện thường gặp"
+              },
+              {
+                "html": "Cách xử lý của Giám đốc",
+                "plain": "Cách xử lý của Giám đốc"
+              }
+            ],
+            [
+              {
+                "html": "<strong>1. Ai chịu trách nhiệm khi AI sai?</strong>",
+                "plain": "1. Ai chịu trách nhiệm khi AI sai?"
+              },
+              {
+                "html": "Gửi nhầm báo giá, sai điều khoản rồi giải thích 'do AI làm'.",
+                "plain": "Gửi nhầm báo giá, sai điều khoản rồi giải thích 'do AI làm'."
+              },
+              {
+                "html": "Ghi vào quy chế: người dùng AI và người duyệt chịu trách nhiệm như tự làm. AI là công cụ, không phải chủ thể chịu trách nhiệm.",
+                "plain": "Ghi vào quy chế: người dùng AI và người duyệt chịu trách nhiệm như tự làm. AI là công cụ, không phải chủ thể chịu trách nhiệm."
+              }
+            ],
+            [
+              {
+                "html": "<strong>2. Ỷ lại, duyệt cho có (<em>Automation bias</em>)</strong>",
+                "plain": "2. Ỷ lại, duyệt cho có (Automation bias)"
+              },
+              {
+                "html": "Sau vài tuần AI làm đúng, người duyệt không còn đọc kỹ, lỗi bắt đầu lọt qua.",
+                "plain": "Sau vài tuần AI làm đúng, người duyệt không còn đọc kỹ, lỗi bắt đầu lọt qua."
+              },
+              {
+                "html": "Checklist kiểm chứng bắt buộc cho đầu ra quan trọng; kiểm tra ngẫu nhiên 5–10% kết quả mỗi tháng; khi đào tạo cài sẵn 'lỗi thử' để luyện thói quen soát.",
+                "plain": "Checklist kiểm chứng bắt buộc cho đầu ra quan trọng; kiểm tra ngẫu nhiên 5–10% kết quả mỗi tháng; khi đào tạo cài sẵn 'lỗi thử' để luyện thói quen soát."
+              }
+            ],
+            [
+              {
+                "html": "<strong>3. Lo mất việc &amp; chống đối ngầm</strong>",
+                "plain": "3. Lo mất việc &amp; chống đối ngầm"
+              },
+              {
+                "html": "Nhân viên giấu việc dùng AI hoặc không chia sẻ cách làm hay; có người cố chứng minh AI sai.",
+                "plain": "Nhân viên giấu việc dùng AI hoặc không chia sẻ cách làm hay; có người cố chứng minh AI sai."
+              },
+              {
+                "html": "Truyền thông rõ: AI nhận phần việc lặp lại, con người chuyển sang việc giá trị cao hơn; ghi nhận, khen thưởng người chia sẻ quy trình AI hiệu quả.",
+                "plain": "Truyền thông rõ: AI nhận phần việc lặp lại, con người chuyển sang việc giá trị cao hơn; ghi nhận, khen thưởng người chia sẻ quy trình AI hiệu quả."
+              }
+            ],
+            [
+              {
+                "html": "<strong>4. Không có đầu mối</strong>",
+                "plain": "4. Không có đầu mối"
+              },
+              {
+                "html": "Mỗi phòng tự mua một công cụ; không ai theo dõi chi phí, rủi ro và bài học.",
+                "plain": "Mỗi phòng tự mua một công cụ; không ai theo dõi chi phí, rủi ro và bài học."
+              },
+              {
+                "html": "Chỉ định 1 đầu mối AI cấp công ty + 1 'đại sứ AI' ở mỗi phòng; họp 30 phút/tháng rà chi phí, sự cố và Quick Win mới.",
+                "plain": "Chỉ định 1 đầu mối AI cấp công ty + 1 'đại sứ AI' ở mỗi phòng; họp 30 phút/tháng rà chi phí, sự cố và Quick Win mới."
+              }
+            ],
+            [
+              {
+                "html": "<strong>5. Kỹ năng không đồng đều</strong>",
+                "plain": "5. Kỹ năng không đồng đều"
+              },
+              {
+                "html": "Vài người dùng rất giỏi, đa số bỏ cuộc sau lần thử đầu kết quả chung chung.",
+                "plain": "Vài người dùng rất giỏi, đa số bỏ cuộc sau lần thử đầu kết quả chung chung."
+              },
+              {
+                "html": "Thư viện câu lệnh mẫu dùng chung (khung 6 thành phần); buổi chia sẻ 30 phút hằng tháng do đại sứ AI dẫn.",
+                "plain": "Thư viện câu lệnh mẫu dùng chung (khung 6 thành phần); buổi chia sẻ 30 phút hằng tháng do đại sứ AI dẫn."
+              }
+            ]
+          ]
+        },
+        {
           "t": "p",
           "html": "<strong>Tránh 3 cái bẫy phổ biến:</strong> (1) Mua công cụ trước khi có bài toán; (2) Ôm đồm tự động hóa quy trình vốn đang lộn xộn; (3) Bỏ qua yếu tố đào tạo thói quen kiểm chứng của con người.",
           "plain": "Tránh 3 cái bẫy phổ biến: (1) Mua công cụ trước khi có bài toán; (2) Ôm đồm tự động hóa quy trình vốn đang lộn xộn; (3) Bỏ qua yếu tố đào tạo thói quen kiểm chứng của con người.",
@@ -557,8 +783,8 @@
             ],
             [
               {
-                "html": "45 phút",
-                "plain": "45 phút"
+                "html": "40 phút",
+                "plain": "40 phút"
               },
               {
                 "html": "Phần B: Demo trực tiếp sinh mã 1 công cụ tính toán từ bản đặc tả mẫu + tương tác 2-trong-1 trên ExecLab + thử sửa lỗi/thêm tính năng ngay tại lớp.",
@@ -567,22 +793,22 @@
             ],
             [
               {
-                "html": "35 phút",
-                "plain": "35 phút"
+                "html": "45 phút",
+                "plain": "45 phút"
               },
               {
-                "html": "Phần C: Khung chiến lược AI 90 ngày, ma trận chọn Quick Wins & 3 cái bẫy cần tránh.",
-                "plain": "Phần C: Khung chiến lược AI 90 ngày, ma trận chọn Quick Wins & 3 cái bẫy cần tránh."
+                "html": "Phần C: Mô hình trưởng thành, Buy–Configure–Build, lộ trình 90 ngày, tính thử ROI 1 Quick Win (học viên thay số thật của mình), 5 vấn đề con người & tổ chức, 3 cái bẫy cần tránh.",
+                "plain": "Phần C: Mô hình trưởng thành, Buy–Configure–Build, lộ trình 90 ngày, tính thử ROI 1 Quick Win (học viên thay số thật của mình), 5 vấn đề con người & tổ chức, 3 cái bẫy cần tránh."
               }
             ],
             [
               {
-                "html": "40 phút",
-                "plain": "40 phút"
+                "html": "35 phút",
+                "plain": "35 phút"
               },
               {
-                "html": "Phiếu trải nghiệm 6: mỗi học viên trình bày nhanh 1 Quick Win cho 30 ngày tới.",
-                "plain": "Phiếu trải nghiệm 6: mỗi học viên trình bày nhanh 1 Quick Win cho 30 ngày tới."
+                "html": "Phiếu trải nghiệm 6: mỗi học viên trình bày nhanh 1 Quick Win cho 30 ngày tới kèm ước tính ROI và người làm đầu mối.",
+                "plain": "Phiếu trải nghiệm 6: mỗi học viên trình bày nhanh 1 Quick Win cho 30 ngày tới kèm ước tính ROI và người làm đầu mối."
               }
             ],
             [
@@ -974,6 +1200,11 @@
           "id": "q2",
           "text": "Nêu 3 sai lầm phổ biến nhất khi doanh nghiệp triển khai AI và cách phòng tránh.",
           "answer": "(1) Mua công cụ trước khi xác định bài toán → chọn Quick Wins trước; (2) Bỏ qua chuẩn hóa dữ liệu & quy chế bảo mật → ban hành quy chế 4 cấp ngay tháng đầu; (3) Kỳ vọng AI thay người 100% → thiết kế Human-in-the-loop và đo hiệu quả trước–sau thực tế."
+        },
+        {
+          "id": "q3",
+          "text": "Cách tính nhanh ROI của một Quick Win AI là gì, và khi nhân rộng cần xử lý những vấn đề con người nào?",
+          "answer": "ROI: (giờ công tiết kiệm × chi phí 1 giờ công) − chi phí AI hằng tháng (tài khoản + API + nền tảng tự động hóa), so với chi phí một lần (thiết lập, kiểm thử, đào tạo); số giờ phải đo thật qua 2 tuần chạy song song và đã trừ thời gian con người kiểm chứng. Vấn đề con người: quy định rõ ai chịu trách nhiệm khi AI sai, chống ỷ lại bằng kiểm tra ngẫu nhiên, truyền thông để nhân viên không lo mất việc, và chỉ định đầu mối AI cùng đại sứ AI ở từng phòng."
         }
       ]
     },
@@ -1011,7 +1242,7 @@
         },
         {
           "id": "q2",
-          "text": "Khi muốn AI phân loại 200 tin nhắn khách hàng theo đúng 4 nhãn cố định, cấu hình và kỹ thuật nào tối ưu nhất?",
+          "text": "Khi thiết lập quy trình AI (qua API/công cụ tự động hóa) để phân loại 200 tin nhắn khách hàng theo đúng 4 nhãn cố định, cấu hình và kỹ thuật nào tối ưu nhất?",
           "options": [
             {
               "key": "A",
@@ -1031,7 +1262,7 @@
             }
           ],
           "correct": "B",
-          "explain": "Temperature thấp + ví dụ mẫu + định dạng cố định giúp đầu ra nhất quán tuyệt đối.",
+          "explain": "Temperature thấp + ví dụ mẫu + định dạng cố định giúp đầu ra nhất quán. (Trong app chat không chỉnh được Temperature — thay bằng lời dặn 'chỉ chọn 1 trong 4 nhãn, không giải thích'.)",
           "module": 1
         },
         {

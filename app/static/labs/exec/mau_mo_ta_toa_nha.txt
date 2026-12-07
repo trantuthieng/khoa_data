@@ -1,0 +1,14 @@
+# MÔ TẢ TÒA NHÀ ĐỂ AI DỰNG SLIDE / BROCHURE (MINH HỌA BUỔI 2 – PRESENTATION AI)
+(Dữ liệu giả lập – dùng thử với Gamma, Copilot PowerPoint, Gemini Slides hoặc ChatGPT/Claude)
+
+Tên tòa nhà: Tòa văn phòng Mẫu (hạng B) – 12 tầng nổi, 2 tầng hầm.
+Vị trí: mặt đường lớn, cách trung tâm hành chính quận 5 phút đi xe; gần 2 tuyến xe buýt.
+Diện tích sàn điển hình: 650 m²/tầng; đang trống: tầng 7 (220 m²) và tầng 9 (380 m²), chia nhỏ được từ 100 m².
+Giá chào thuê: 340.000 đ/m²/tháng (chưa VAT); phí dịch vụ 65.000 đ/m²/tháng.
+Tiện ích: 4 thang máy tốc độ cao, điều hòa trung tâm, máy phát dự phòng 100% tải, bãi xe 2 tầng hầm, lễ tân & an ninh 24/7, phòng họp chung đặt theo giờ.
+Điểm khác biệt: hỗ trợ miễn tiền thuê thi công tối đa 15 ngày; hợp đồng linh hoạt từ 24 tháng; đội kỹ thuật có mặt trong 15 phút khi có sự cố khẩn.
+Khách hàng mục tiêu: công ty công nghệ, văn phòng đại diện 20–60 nhân sự.
+
+Yêu cầu gợi ý cho AI: dựng bộ 6 slide giới thiệu (Bìa · Vị trí · Mặt bằng trống · Tiện ích · Chính sách thuê · Liên hệ),
+giọng văn chuyên nghiệp, mỗi slide tối đa 40 chữ; KHÔNG tự thêm con số, giải thưởng hay chứng chỉ không có trong mô tả;
+ảnh minh họa phải ghi chú "Hình ảnh minh họa tạo bằng AI".

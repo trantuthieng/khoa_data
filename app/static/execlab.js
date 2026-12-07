@@ -183,11 +183,11 @@
       zones() {
         return [
           { id: 'A', name: 'Khu A (Hạng B+)', occ: 96, rev: 795, margin: 64.5, debt: 15, trend: [740, 755, 770, 775, 785, 795], anomIdx: -1,
-            note: 'Python Sandbox: Khu A duy trì biên lợi nhuận gộp cao nhất (64,5%), doanh thu tăng đều 6 tháng và công nợ thấp.' },
+            note: 'Python Sandbox: Khu A có biên lợi nhuận gộp cao nhất (tháng 11: 64,5%; cộng dồn 6 tháng: 64,1%), doanh thu tăng đều 6 tháng và công nợ thấp.' },
           { id: 'B', name: 'Khu B (Hạng B)', occ: 86, rev: 560, margin: 57.5, debt: 36, trend: [510, 528, 536, 545, 470, 560], anomIdx: 4,
-            note: 'Cảnh báo bất thường từ Python: Tháng 10 (cột đỏ) diện tích thuê tăng lên 1.530 m² nhưng doanh thu sụt về 470 triệu (đơn giá bình quân giảm bất thường). AI đề nghị kiểm tra chứng từ gốc thay vì tự đoán.' },
+            note: 'Cảnh báo bất thường từ Python: Tháng 10 (cột đỏ) diện tích thuê tăng lên 1.530 m² nhưng doanh thu sụt về 470 triệu (đơn giá bình quân rơi từ ~360 xuống ~307 nghìn đ/m²). Biên lợi nhuận tháng 11 là 57,5% nhưng cộng dồn 6 tháng chỉ 55,8% vì bị tháng 10 kéo xuống. AI đề nghị kiểm tra chứng từ gốc thay vì tự đoán.' },
           { id: 'C', name: 'Khu C (Hạng C)', occ: 75, rev: 342, margin: 36.8, debt: 82, trend: [315, 324, 320, 334, 336, 342], anomIdx: -1,
-            note: 'Python Sandbox: Khu C có biên lợi nhuận thấp nhất (36,8%) và công nợ tăng liên tục 6 tháng (54 → 82 triệu) dù tỷ lệ lấp đầy nhích nhẹ.' },
+            note: 'Python Sandbox: Khu C có biên lợi nhuận thấp nhất (tháng 11: 36,8%; cộng dồn 6 tháng: 35,8%) và công nợ tăng liên tục 6 tháng (54 → 82 triệu) dù tỷ lệ lấp đầy nhích nhẹ.' },
         ];
       },
       curZone() {
@@ -354,7 +354,7 @@
           <div class="exl-grid">
             <div class="exl-kpi brand"><span>Doanh thu T11</span><b>{{ curZone.revLabel }}</b><small>Tính bằng Python</small></div>
             <div class="exl-kpi" :class="curZone.occ < 80 ? 'bad' : 'ok'"><span>Tỷ lệ lấp đầy</span><b>{{ curZone.occ }}%</b><small>Tháng gần nhất</small></div>
-            <div class="exl-kpi" :class="curZone.margin < 45 ? 'bad' : 'ok'"><span>Biên lợi nhuận gộp</span><b>{{ curZone.margin }}%</b><small>(DT − CP) / DT</small></div>
+            <div class="exl-kpi" :class="curZone.margin < 45 ? 'bad' : 'ok'"><span>Biên lợi nhuận gộp T11</span><b>{{ curZone.margin }}%</b><small>(DT − CP) / DT · tháng 11</small></div>
             <div class="exl-kpi bad"><span>Công nợ quá hạn</span><b>{{ curZone.debt }} triệu</b><small>Cần theo dõi</small></div>
           </div>
           <div class="exl-box">

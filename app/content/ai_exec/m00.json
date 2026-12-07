@@ -136,8 +136,8 @@
                 "plain": "Điều chỉnh độ 'mạo hiểm' trên phân phối xác suất token: mức thấp (0,0–0,1) chọn phương án chắc chắn nhất, nhất quán; mức cao (0,7–0,9) mở rộng từ ngữ đa dạng hơn."
               },
               {
-                "html": "Soát lỗi, bóc tách bảng biểu, phân loại → cần Temperature thấp. Viết ý tưởng truyền thông, thư chào thuê nhiều giọng văn → hợp Temperature cao hơn.",
-                "plain": "Soát lỗi, bóc tách bảng biểu, phân loại → cần Temperature thấp. Viết ý tưởng truyền thông, thư chào thuê nhiều giọng văn → hợp Temperature cao hơn."
+                "html": "Soát lỗi, bóc tách bảng biểu, phân loại → cần Temperature thấp. Viết ý tưởng truyền thông, thư chào thuê nhiều giọng văn → hợp Temperature cao hơn. <em>(Trong app chat ChatGPT/Claude/Gemini không chỉnh được thông số này; chỉ chỉnh khi dùng qua API, AI Studio hoặc công cụ tự động hóa — trong khung chat thay bằng lời dặn.)</em>",
+                "plain": "Soát lỗi, bóc tách bảng biểu, phân loại → cần Temperature thấp. Viết ý tưởng truyền thông, thư chào thuê nhiều giọng văn → hợp Temperature cao hơn. (Trong app chat ChatGPT/Claude/Gemini không chỉnh được thông số này; chỉ chỉnh khi dùng qua API, AI Studio hoặc công cụ tự động hóa — trong khung chat thay bằng lời dặn.)"
               }
             ],
             [
@@ -654,8 +654,8 @@
                 "plain": "AI Tạo phần mềm &amp; Chiến lược triển khai AI"
               },
               {
-                "html": "Dựng công cụ web tính báo giá thuê &amp; Mini App theo dõi từ mô tả bằng lời, hiểu Coding Agent (Claude Code/Codex) và lập bản đồ AI 90 ngày",
-                "plain": "Dựng công cụ web tính báo giá thuê &amp; Mini App theo dõi từ mô tả bằng lời, hiểu Coding Agent (Claude Code/Codex) và lập bản đồ AI 90 ngày"
+                "html": "Dựng công cụ web tính báo giá thuê &amp; Mini App theo dõi từ mô tả bằng lời, hiểu Coding Agent (Claude Code/Codex), tính thử ROI 1 Quick Win, xử lý vấn đề con người & tổ chức và lập bản đồ AI 90 ngày",
+                "plain": "Dựng công cụ web tính báo giá thuê &amp; Mini App theo dõi từ mô tả bằng lời, hiểu Coding Agent (Claude Code/Codex), tính thử ROI 1 Quick Win, xử lý vấn đề con người & tổ chức và lập bản đồ AI 90 ngày"
               }
             ]
           ]
@@ -803,6 +803,16 @@
               "html": "<a href=\"/static/labs/exec/mau_bien_ban_hop_ghi_am.txt\" download>mau_bien_ban_hop_ghi_am.txt</a> – Buổi 2 · Bản chép âm thanh cuộc họp 15 phút để minh họa Meeting AI rút trích đầu việc",
               "level": 0,
               "plain": "mau_bien_ban_hop_ghi_am.txt – Buổi 2 · Bản chép âm thanh cuộc họp 15 phút để minh họa Meeting AI rút trích đầu việc"
+            },
+            {
+              "html": "<a href=\"/static/labs/exec/mau_phieu_chi_so_cong_to.png\" download>mau_phieu_chi_so_cong_to.png</a> – Buổi 2 · Ảnh chụp phiếu ghi chỉ số công tơ viết tay (có 1 số bị gạch sửa & 1 số viết mờ) để minh họa Vision đọc ảnh ra bảng",
+              "level": 0,
+              "plain": "mau_phieu_chi_so_cong_to.png – Buổi 2 · Ảnh chụp phiếu ghi chỉ số công tơ viết tay (có 1 số bị gạch sửa & 1 số viết mờ) để minh họa Vision đọc ảnh ra bảng"
+            },
+            {
+              "html": "<a href=\"/static/labs/exec/mau_mo_ta_toa_nha.txt\" download>mau_mo_ta_toa_nha.txt</a> – Buổi 2 · Mô tả tòa nhà để minh họa AI dựng nhanh bộ slide / brochure giới thiệu",
+              "level": 0,
+              "plain": "mau_mo_ta_toa_nha.txt – Buổi 2 · Mô tả tòa nhà để minh họa AI dựng nhanh bộ slide / brochure giới thiệu"
             },
             {
               "html": "<a href=\"/static/labs/exec/mau_du_lieu_van_hanh_6thang.csv\" download>mau_du_lieu_van_hanh_6thang.csv</a> – Buổi 3 · Bảng dữ liệu 6 tháng (có 1 điểm bất thường) để minh họa Code Interpreter / Python",

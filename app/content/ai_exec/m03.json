@@ -9,8 +9,8 @@
       "blocks": [
         {
           "t": "p",
-          "html": "Khi rời khỏi văn bản để bước sang <strong>nghiên cứu và số liệu</strong>, câu hỏi quan trọng nhất là: <em>vì sao một mô hình ngôn ngữ vốn yếu toán học lại có thể trở thành chuyên viên nghiên cứu và phân tích dữ liệu xuất sắc?</em> Câu trả lời nằm ở <strong>3 kiến trúc mở rộng</strong> (Tầng kết nối số 3):",
-          "plain": "Khi rời khỏi văn bản để bước sang nghiên cứu và số liệu, câu hỏi quan trọng nhất là: vì sao một mô hình ngôn ngữ vốn yếu toán học lại có thể trở thành chuyên viên nghiên cứu và phân tích dữ liệu xuất sắc? Câu trả lời nằm ở 3 kiến trúc mở rộng (Tầng kết nối số 3):"
+          "html": "Khi rời khỏi văn bản để bước sang <strong>nghiên cứu và số liệu</strong>, câu hỏi quan trọng nhất là: <em>vì sao một mô hình ngôn ngữ vốn yếu toán học lại có thể trở thành chuyên viên nghiên cứu và phân tích dữ liệu xuất sắc?</em> Câu trả lời nằm ở các <strong>kiến trúc mở rộng</strong> (Tầng kết nối số 3): Deep Research cho thông tin bên ngoài, Python Sandbox cho phép tính và AI đọc hiểu cho dữ liệu chữ tự do — phục vụ đủ <strong>4 cấp độ phân tích</strong> mà lãnh đạo cần:",
+          "plain": "Khi rời khỏi văn bản để bước sang nghiên cứu và số liệu, câu hỏi quan trọng nhất là: vì sao một mô hình ngôn ngữ vốn yếu toán học lại có thể trở thành chuyên viên nghiên cứu và phân tích dữ liệu xuất sắc? Câu trả lời nằm ở các kiến trúc mở rộng (Tầng kết nối số 3): Deep Research cho thông tin bên ngoài, Python Sandbox cho phép tính và AI đọc hiểu cho dữ liệu chữ tự do — phục vụ đủ 4 cấp độ phân tích mà lãnh đạo cần:"
         },
         {
           "t": "activity",
@@ -27,6 +27,121 @@
           "html": "<svg class=\"dg\" viewBox=\"0 0 720 156\" role=\"img\" aria-label=\"Bốn cấp độ phân tích dữ liệu với AI từ mô tả quá khứ đến mô phỏng quyết định\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-4cap-pt-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-4cap-pt-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-4cap-pt-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-4cap-pt-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-4cap-pt-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><polygon points=\"8,18 168,18 182,61.0 168,104 8,104\" class=\"box\"/><text x=\"88.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">1. Descriptive</text><text x=\"88.0\" y=\"65.0\" font-size=\"11.5\" text-anchor=\"middle\">Điều gì đã xảy ra?</text><text x=\"88.0\" y=\"80.0\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">Tổng hợp KPI, biểu đồ</text><polygon points=\"184,18 344,18 358,61.0 344,104 184,104 198,61.0\" class=\"r-acc\"/><text x=\"271.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">2. Diagnostic</text><text x=\"271.0\" y=\"65.0\" font-size=\"11.5\" text-anchor=\"middle\">Tại sao xảy ra?</text><text x=\"271.0\" y=\"80.0\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">Tìm nguyên nhân, bất thường</text><polygon points=\"360,18 520,18 534,61.0 520,104 360,104 374,61.0\" class=\"r-brand\"/><text x=\"447.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">3. Predictive</text><text x=\"447.0\" y=\"65.0\" font-size=\"11.5\" text-anchor=\"middle\">Điều gì tiếp theo?</text><text x=\"447.0\" y=\"80.0\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">3 kịch bản + giả định</text><polygon points=\"536,18 696,18 710,61.0 696,104 536,104 550,61.0\" class=\"r-ok\"/><text x=\"623.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">4. Prescriptive</text><text x=\"623.0\" y=\"65.0\" font-size=\"11.5\" text-anchor=\"middle\">Nên chọn gì?</text><text x=\"623.0\" y=\"80.0\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">Mô phỏng điểm hòa vốn</text><text x=\"360\" y=\"136\" font-size=\"11.5\" text-anchor=\"middle\" class=\"f-mut\">Kết hợp Deep Research (dữ liệu ngoài) + Python Sandbox (tính toán chính xác) để AI hỗ trợ ra quyết định</text></svg>",
           "caption": "Bốn cấp độ phân tích dữ liệu kết hợp Deep Research và Python Sandbox",
           "plain": "Bốn cấp độ phân tích dữ liệu kết hợp Deep Research và Python Sandbox"
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Cấp độ phân tích",
+                "plain": "Cấp độ phân tích"
+              },
+              {
+                "html": "Câu hỏi quản trị",
+                "plain": "Câu hỏi quản trị"
+              },
+              {
+                "html": "AI hỗ trợ thế nào?",
+                "plain": "AI hỗ trợ thế nào?"
+              },
+              {
+                "html": "Ví dụ từ tệp dữ liệu mẫu 6 tháng",
+                "plain": "Ví dụ từ tệp dữ liệu mẫu 6 tháng"
+              },
+              {
+                "html": "Lãnh đạo cần kiểm soát",
+                "plain": "Lãnh đạo cần kiểm soát"
+              }
+            ],
+            [
+              {
+                "html": "<strong>1. Mô tả</strong><br><em>(Descriptive)</em>",
+                "plain": "1. Mô tả(Descriptive)"
+              },
+              {
+                "html": "Điều gì đã xảy ra?",
+                "plain": "Điều gì đã xảy ra?"
+              },
+              {
+                "html": "Python tổng hợp KPI, vẽ biểu đồ theo tháng/khu vực.",
+                "plain": "Python tổng hợp KPI, vẽ biểu đồ theo tháng/khu vực."
+              },
+              {
+                "html": "Doanh thu tháng 11 cả 3 khu 1.697 tr; biên lợi nhuận gộp cộng dồn 6 tháng: Khu A 64,1% · B 55,8% · C 35,8%.",
+                "plain": "Doanh thu tháng 11 cả 3 khu 1.697 tr; biên lợi nhuận gộp cộng dồn 6 tháng: Khu A 64,1% · B 55,8% · C 35,8%."
+              },
+              {
+                "html": "Con số phải do Python/Excel tính, không để AI cộng nhẩm.",
+                "plain": "Con số phải do Python/Excel tính, không để AI cộng nhẩm."
+              }
+            ],
+            [
+              {
+                "html": "<strong>2. Chẩn đoán</strong><br><em>(Diagnostic)</em>",
+                "plain": "2. Chẩn đoán(Diagnostic)"
+              },
+              {
+                "html": "Vì sao lại như vậy?",
+                "plain": "Vì sao lại như vậy?"
+              },
+              {
+                "html": "Tìm điểm bất thường, so sánh chéo, nhóm nguyên nhân chính (Pareto).",
+                "plain": "Tìm điểm bất thường, so sánh chéo, nhóm nguyên nhân chính (Pareto)."
+              },
+              {
+                "html": "Khu B tháng 10: diện tích thuê tăng nhưng doanh thu giảm → đơn giá rơi từ ~360 xuống ~307 nghìn đ/m².",
+                "plain": "Khu B tháng 10: diện tích thuê tăng nhưng doanh thu giảm → đơn giá rơi từ ~360 xuống ~307 nghìn đ/m²."
+              },
+              {
+                "html": "AI chỉ nêu <em>giả thuyết</em>; nguyên nhân thật phải xác minh bằng chứng từ.",
+                "plain": "AI chỉ nêu giả thuyết; nguyên nhân thật phải xác minh bằng chứng từ."
+              }
+            ],
+            [
+              {
+                "html": "<strong>3. Dự báo</strong><br><em>(Predictive)</em>",
+                "plain": "3. Dự báo(Predictive)"
+              },
+              {
+                "html": "Điều gì có thể xảy ra?",
+                "plain": "Điều gì có thể xảy ra?"
+              },
+              {
+                "html": "Kéo xu hướng thành 3 kịch bản kèm giả định.",
+                "plain": "Kéo xu hướng thành 3 kịch bản kèm giả định."
+              },
+              {
+                "html": "Công nợ Khu C tăng đều 54 → 82 tr (~5,6 tr/tháng); nếu giữ nhịp này, 5 tháng nữa ~110 tr (kịch bản cơ sở).",
+                "plain": "Công nợ Khu C tăng đều 54 → 82 tr (~5,6 tr/tháng); nếu giữ nhịp này, 5 tháng nữa ~110 tr (kịch bản cơ sở)."
+              },
+              {
+                "html": "Chuỗi 6 tháng quá ngắn để thấy mùa vụ; luôn đòi 3 kịch bản.",
+                "plain": "Chuỗi 6 tháng quá ngắn để thấy mùa vụ; luôn đòi 3 kịch bản."
+              }
+            ],
+            [
+              {
+                "html": "<strong>4. Khuyến nghị</strong><br><em>(Prescriptive)</em>",
+                "plain": "4. Khuyến nghị(Prescriptive)"
+              },
+              {
+                "html": "Nên làm gì?",
+                "plain": "Nên làm gì?"
+              },
+              {
+                "html": "Dựng mô hình mô phỏng so sánh phương án, điểm hòa vốn, độ nhạy.",
+                "plain": "Dựng mô hình mô phỏng so sánh phương án, điểm hòa vốn, độ nhạy."
+              },
+              {
+                "html": "Thử thanh trượt giảm giá vs giữ giá + ưu đãi ở Ví dụ 4.",
+                "plain": "Thử thanh trượt giảm giá vs giữ giá + ưu đãi ở Ví dụ 4."
+              },
+              {
+                "html": "Quyết định thuộc lãnh đạo — AI không biết quan hệ khách hàng hay chiến lược riêng.",
+                "plain": "Quyết định thuộc lãnh đạo — AI không biết quan hệ khách hàng hay chiến lược riêng."
+              }
+            ]
+          ]
         },
         {
           "t": "h3",
@@ -133,9 +248,9 @@
               "plain": "Phân tích dữ liệu phi cấu trúc (Semantic Clustering &amp; Sentiment): Với khảo sát khách hàng hay email tự do, AI mã hóa từng bình luận thành vector ý nghĩa để tự gom nhóm chủ đề (Topic Modeling), chấm sắc thái cảm xúc (Sentiment Analysis) và ghép với chỉ số định lượng — cầu nối mà bảng tính truyền thống không làm được."
             },
             {
-              "html": "<strong>Bẫy Tương quan vs Nhân quả (Correlation ≠ Causation):</strong> AI rất nhạy trong việc tìm hai chỉ số cùng tăng/giảm, nhưng dễ diễn giải nhầm tương quan thành nguyên nhân (VD thấy tháng 10 doanh thu giảm trùng lúc đổi nhân sự nên kết luận do nhân sự, trong khi thực tế do miễn tiền thuê fit-out). Lãnh đạo luôn yêu cầu AI nêu <em>giả thuyết cần xác minh</em> thay vì kết luận nguyên nhân chắc chắn.",
+              "html": "<strong>Bẫy Tương quan vs Nhân quả (Correlation ≠ Causation):</strong> AI rất nhạy trong việc tìm hai chỉ số cùng tăng/giảm, nhưng dễ diễn giải nhầm tương quan thành nguyên nhân (VD giả sử Khu B đổi trưởng nhóm kinh doanh đúng tháng 10 — AI có thể kết luận 'doanh thu giảm do nhân sự', trong khi nguyên nhân thật có thể là miễn tiền thuê fit-out, ghi nhận doanh thu trễ hay lỗi nhập liệu; chỉ chứng từ gốc mới trả lời được). Lãnh đạo luôn yêu cầu AI nêu <em>giả thuyết cần xác minh</em> thay vì kết luận nguyên nhân chắc chắn.",
               "level": 0,
-              "plain": "Bẫy Tương quan vs Nhân quả (Correlation ≠ Causation): AI rất nhạy trong việc tìm hai chỉ số cùng tăng/giảm, nhưng dễ diễn giải nhầm tương quan thành nguyên nhân (VD thấy tháng 10 doanh thu giảm trùng lúc đổi nhân sự nên kết luận do nhân sự, trong khi thực tế do miễn tiền thuê fit-out). Lãnh đạo luôn yêu cầu AI nêu giả thuyết cần xác minh thay vì kết luận nguyên nhân chắc chắn."
+              "plain": "Bẫy Tương quan vs Nhân quả (Correlation ≠ Causation): AI rất nhạy trong việc tìm hai chỉ số cùng tăng/giảm, nhưng dễ diễn giải nhầm tương quan thành nguyên nhân (VD giả sử Khu B đổi trưởng nhóm kinh doanh đúng tháng 10 — AI có thể kết luận 'doanh thu giảm do nhân sự', trong khi nguyên nhân thật có thể là miễn tiền thuê fit-out, ghi nhận doanh thu trễ hay lỗi nhập liệu; chỉ chứng từ gốc mới trả lời được). Lãnh đạo luôn yêu cầu AI nêu giả thuyết cần xác minh thay vì kết luận nguyên nhân chắc chắn."
             }
           ]
         },
@@ -237,14 +352,14 @@
           "ordered": false,
           "items": [
             {
-              "html": "<strong>Thống kê chính xác bằng Python:</strong> Khu A đạt biên lợi nhuận gộp 64,5%; Khu B 57,5%; Khu C thấp nhất 36,8% và công nợ tăng liên tục 6 tháng.",
+              "html": "<strong>Thống kê chính xác bằng Python:</strong> Biên lợi nhuận gộp cộng dồn 6 tháng — Khu A 64,1%; Khu B 55,8%; Khu C thấp nhất 35,8% (riêng tháng 11: 64,5% / 57,5% / 36,8%). Công nợ quá hạn Khu C tăng liên tục 6 tháng (54 → 82 triệu).",
               "level": 0,
-              "plain": "Thống kê chính xác bằng Python: Khu A đạt biên lợi nhuận gộp 64,5%; Khu B 57,5%; Khu C thấp nhất 36,8% và công nợ tăng liên tục 6 tháng."
+              "plain": "Thống kê chính xác bằng Python: Biên lợi nhuận gộp cộng dồn 6 tháng — Khu A 64,1%; Khu B 55,8%; Khu C thấp nhất 35,8% (riêng tháng 11: 64,5% / 57,5% / 36,8%). Công nợ quá hạn Khu C tăng liên tục 6 tháng (54 → 82 triệu)."
             },
             {
-              "html": "<strong>Phát hiện điểm bất thường tự động:</strong> Ở tháng 10, Khu B tăng diện tích thuê (1.512 → 1.530 m²) nhưng doanh thu lại sụt mạnh (545 → 470 triệu) — đơn giá bình quân rơi bất thường. AI không đoán bừa mà gợi ý 3 giả thuyết cần kế toán kiểm tra (miễn tiền thuê, ghi nhận trễ hay lỗi nhập liệu).",
+              "html": "<strong>Phát hiện điểm bất thường tự động:</strong> Ở tháng 10, Khu B tăng diện tích thuê (1.512 → 1.530 m²) nhưng doanh thu lại sụt mạnh (545 → 470 triệu) — đơn giá bình quân rơi bất thường (~360 → ~307 nghìn đ/m²). AI không đoán bừa mà gợi ý 3 giả thuyết cần kế toán kiểm tra (miễn tiền thuê, ghi nhận trễ hay lỗi nhập liệu).",
               "level": 0,
-              "plain": "Phát hiện điểm bất thường tự động: Ở tháng 10, Khu B tăng diện tích thuê (1.512 → 1.530 m²) nhưng doanh thu lại sụt mạnh (545 → 470 triệu) — đơn giá bình quân rơi bất thường. AI không đoán bừa mà gợi ý 3 giả thuyết cần kế toán kiểm tra (miễn tiền thuê, ghi nhận trễ hay lỗi nhập liệu)."
+              "plain": "Phát hiện điểm bất thường tự động: Ở tháng 10, Khu B tăng diện tích thuê (1.512 → 1.530 m²) nhưng doanh thu lại sụt mạnh (545 → 470 triệu) — đơn giá bình quân rơi bất thường (~360 → ~307 nghìn đ/m²). AI không đoán bừa mà gợi ý 3 giả thuyết cần kế toán kiểm tra (miễn tiền thuê, ghi nhận trễ hay lỗi nhập liệu)."
             }
           ]
         },

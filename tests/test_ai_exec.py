@@ -120,7 +120,7 @@ class AiExecCourse(unittest.TestCase):
         # Mọi link file tải về trong tất cả 7 module đều trả 200 OK (11 tệp mẫu độc lập)
         raw = str(mods)
         links = set(re.findall(r'/static/labs/exec/[^"\'<> ]+', raw))
-        self.assertEqual(len(links), 11)
+        self.assertEqual(len(links), 13)
         for url in links:
             self.assertEqual(self.client.get(url).status_code, 200, url)
 

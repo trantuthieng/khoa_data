@@ -256,6 +256,108 @@ Yêu cầu kỹ thuật & kiểm soát:
 """
 
 
+MAU_MO_TA_TOA_NHA = """# MÔ TẢ TÒA NHÀ ĐỂ AI DỰNG SLIDE / BROCHURE (MINH HỌA BUỔI 2 – PRESENTATION AI)
+(Dữ liệu giả lập – dùng thử với Gamma, Copilot PowerPoint, Gemini Slides hoặc ChatGPT/Claude)
+
+Tên tòa nhà: Tòa văn phòng Mẫu (hạng B) – 12 tầng nổi, 2 tầng hầm.
+Vị trí: mặt đường lớn, cách trung tâm hành chính quận 5 phút đi xe; gần 2 tuyến xe buýt.
+Diện tích sàn điển hình: 650 m²/tầng; đang trống: tầng 7 (220 m²) và tầng 9 (380 m²), chia nhỏ được từ 100 m².
+Giá chào thuê: 340.000 đ/m²/tháng (chưa VAT); phí dịch vụ 65.000 đ/m²/tháng.
+Tiện ích: 4 thang máy tốc độ cao, điều hòa trung tâm, máy phát dự phòng 100% tải, bãi xe 2 tầng hầm, lễ tân & an ninh 24/7, phòng họp chung đặt theo giờ.
+Điểm khác biệt: hỗ trợ miễn tiền thuê thi công tối đa 15 ngày; hợp đồng linh hoạt từ 24 tháng; đội kỹ thuật có mặt trong 15 phút khi có sự cố khẩn.
+Khách hàng mục tiêu: công ty công nghệ, văn phòng đại diện 20–60 nhân sự.
+
+Yêu cầu gợi ý cho AI: dựng bộ 6 slide giới thiệu (Bìa · Vị trí · Mặt bằng trống · Tiện ích · Chính sách thuê · Liên hệ),
+giọng văn chuyên nghiệp, mỗi slide tối đa 40 chữ; KHÔNG tự thêm con số, giải thưởng hay chứng chỉ không có trong mô tả;
+ảnh minh họa phải ghi chú "Hình ảnh minh họa tạo bằng AI".
+"""
+
+
+def _phieu_cong_to_png():
+    """Ảnh chụp giả lập phiếu ghi chỉ số công tơ viết tay (Buổi 2 – Vision).
+
+    Cố ý có 1 số bị gạch sửa (phòng 604) và 1 số viết mờ, khó đọc (phòng 605) để AI phải gắn cờ
+    'cần đối chiếu ảnh gốc'. Dựng bằng Pillow + font Windows; seed cố định để ảnh luôn giống nhau.
+    """
+    import random
+    from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+    rnd = random.Random(2026)
+    fonts = Path("C:/Windows/Fonts")
+
+    def font(name, size):
+        try:
+            return ImageFont.truetype(str(fonts / name), size)
+        except OSError:
+            return ImageFont.load_default()
+
+    W, H = 1400, 1000
+    img = Image.new("RGB", (W, H), (247, 244, 236))
+    d = ImageDraw.Draw(img)
+    for _ in range(9000):  # vân giấy nhẹ
+        x, y = rnd.randrange(W), rnd.randrange(H)
+        g = rnd.randint(228, 242)
+        d.point((x, y), fill=(g, g - 3, g - 10))
+    f_title, f_head, f_cell = font("arialbd.ttf", 34), font("arialbd.ttf", 22), font("arial.ttf", 20)
+    f_hand, f_hand_s = font("segoepr.ttf", 30), font("segoepr.ttf", 24)
+    f_note = font("Candarai.ttf", 27)  # font viết tay của Windows thiếu dấu tiếng Việt → ghi chú dùng Candara nghiêng
+    ink, ink_light = (28, 52, 140), (120, 135, 190)
+
+    d.text((70, 50), "PHIẾU GHI CHỈ SỐ CÔNG TƠ ĐIỆN – NƯỚC", font=f_title, fill=(25, 25, 25))
+    d.text((70, 100), "Tầng: 6        Kỳ ghi: tháng 11/2026        Mẫu BM-KT-07 (dữ liệu giả lập)", font=f_cell, fill=(60, 60, 60))
+
+    cols = [70, 200, 420, 640, 840, 1040, 1330]
+    heads = ["Phòng", "Điện – số cũ", "Điện – số mới", "Nước – số cũ", "Nước – số mới", "Ghi chú"]
+    top, rh = 160, 95
+    for i, h in enumerate(heads):
+        d.text((cols[i] + 12, top + 30), h, font=f_head, fill=(30, 30, 30))
+    rows = [
+        ("601", "12.480", "13.105", "342", "356", ""),
+        ("602", "8.915", "9.390", "210", "219", "khách báo điện tăng"),
+        ("603", "15.230", "15.230", "128", "128", "phòng trống"),
+        ("604", "10.044", "10.621", "288", "301", ""),
+        ("605", "6.702", "7.018", "175", "183", ""),
+    ]
+    n = len(rows) + 1
+    for r in range(n + 1):
+        y = top + r * rh
+        d.line([(cols[0], y), (cols[-1], y)], fill=(70, 70, 70), width=2)
+    for x in cols:
+        d.line([(x, top), (x, top + n * rh)], fill=(70, 70, 70), width=2)
+
+    for r, row in enumerate(rows, 1):
+        y = top + r * rh + 22
+        for c, val in enumerate(row):
+            if not val:
+                continue
+            fnt = f_note if c == 5 else f_hand
+            x = cols[c] + 14 + rnd.randint(-4, 6)
+            yy = y + rnd.randint(-5, 5)
+            if row[0] == "604" and c == 2:
+                # số viết sai bị gạch, số đúng viết chen phía trên
+                d.text((x, yy + 14), "10.612", font=f_hand_s, fill=ink)
+                d.line([(x - 4, yy + 32), (x + 100, yy + 26)], fill=ink, width=3)
+                d.text((x + 70, yy - 16), val, font=f_hand_s, fill=ink)
+                continue
+            if row[0] == "605" and c == 2:
+                layer = Image.new("RGBA", (220, 70), (0, 0, 0, 0))
+                ImageDraw.Draw(layer).text((6, 8), val, font=f_hand, fill=ink_light + (255,))
+                layer = layer.filter(ImageFilter.GaussianBlur(2.3))
+                img.paste(layer, (x, yy), layer)
+                continue
+            d.text((x, yy), val, font=fnt, fill=ink)
+
+    d.text((70, top + n * rh + 40), "Người ghi:", font=f_cell, fill=(60, 60, 60))
+    d.text((190, top + n * rh + 28), "Hùng – KT", font=f_hand, fill=ink)
+    d.text((760, top + n * rh + 40), "Ngày ghi:", font=f_cell, fill=(60, 60, 60))
+    d.text((870, top + n * rh + 28), "30/11/2026", font=f_hand, fill=ink)
+
+    img = img.rotate(-1.4, resample=Image.BICUBIC, expand=False, fillcolor=(200, 198, 190))
+    buf = io.BytesIO()
+    img.save(buf, format="PNG", optimize=True)
+    return buf.getvalue()
+
+
 def _csv_text(rows):
     buf = io.StringIO()
     writer = csv.writer(buf, lineterminator="\n")
@@ -283,6 +385,14 @@ FILES = {
     "mau_bien_ban_hop_ghi_am.txt": (
         MAU_BIEN_BAN_HOP_GHI_AM,
         "Buổi 2 · Bản chép âm thanh cuộc họp 15 phút để minh họa Meeting AI rút trích đầu việc",
+    ),
+    "mau_phieu_chi_so_cong_to.png": (
+        _phieu_cong_to_png(),
+        "Buổi 2 · Ảnh chụp phiếu ghi chỉ số công tơ viết tay (có 1 số bị gạch sửa & 1 số viết mờ) để minh họa Vision đọc ảnh ra bảng",
+    ),
+    "mau_mo_ta_toa_nha.txt": (
+        MAU_MO_TA_TOA_NHA,
+        "Buổi 2 · Mô tả tòa nhà để minh họa AI dựng nhanh bộ slide / brochure giới thiệu",
     ),
     "mau_du_lieu_van_hanh_6thang.csv": (
         _csv_text(MAU_DU_LIEU_VAN_HANH),
@@ -318,5 +428,8 @@ def write_files():
         if old.is_file() and old.name not in FILES:
             old.unlink()
     for name, (content, _) in FILES.items():
-        (TARGET / name).write_text(content, encoding="utf-8")
+        if isinstance(content, bytes):
+            (TARGET / name).write_bytes(content)
+        else:
+            (TARGET / name).write_text(content, encoding="utf-8")
     return list(FILES.keys())

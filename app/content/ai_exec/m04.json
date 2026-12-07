@@ -460,7 +460,7 @@
         },
         {
           "t": "h3",
-          "text": "2. Ba rủi ro an ninh đặc thù của AI & Tuân thủ pháp luật Việt Nam"
+          "text": "2. Rủi ro an ninh đặc thù của AI & Khung pháp lý Việt Nam"
         },
         {
           "t": "list",
@@ -477,11 +477,22 @@
               "plain": "Rò rỉ qua tiện ích mở rộng (Data Exfiltration via Add-ins): Cài các tiện ích trình duyệt/Add-in AI không rõ nguồn gốc có thể đọc toàn bộ nội dung email, bảng tính trên màn hình và gửi ra máy chủ bên thứ ba dù doanh nghiệp đã mua gói AI trả phí."
             },
             {
-              "html": "<strong>Tuân thủ bảo vệ dữ liệu cá nhân tại Việt Nam:</strong> Họ tên, số CCCD, số điện thoại, email cá nhân của khách hàng/nhân sự trên hợp đồng thuộc phạm vi điều chỉnh của Nghị định 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân — bắt buộc ẩn danh hóa trước khi xử lý trên công cụ AI bên ngoài.",
+              "html": "<strong>Bảo vệ dữ liệu cá nhân:</strong> Từ 01/01/2026, căn cứ chính là <strong>Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15</strong> và <strong>Nghị định 356/2025/NĐ-CP</strong> hướng dẫn thi hành (khung trước đây là Nghị định 13/2023/NĐ-CP). Họ tên, số CCCD, số điện thoại, email cá nhân của khách hàng/nhân sự là dữ liệu cá nhân; dán chúng lên công cụ AI bên ngoài cũng là một hoạt động xử lý dữ liệu cần căn cứ hợp pháp — cách an toàn nhất là <strong>ẩn danh hóa trước khi xử lý</strong>.",
               "level": 0,
-              "plain": "Tuân thủ bảo vệ dữ liệu cá nhân tại Việt Nam: Họ tên, số CCCD, số điện thoại, email cá nhân của khách hàng/nhân sự trên hợp đồng thuộc phạm vi điều chỉnh của Nghị định 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân — bắt buộc ẩn danh hóa trước khi xử lý trên công cụ AI bên ngoài."
+              "plain": "Bảo vệ dữ liệu cá nhân: Từ 01/01/2026, căn cứ chính là Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và Nghị định 356/2025/NĐ-CP hướng dẫn thi hành (khung trước đây là Nghị định 13/2023/NĐ-CP). Họ tên, số CCCD, số điện thoại, email cá nhân của khách hàng/nhân sự là dữ liệu cá nhân; dán chúng lên công cụ AI bên ngoài cũng là một hoạt động xử lý dữ liệu cần căn cứ hợp pháp — cách an toàn nhất là ẩn danh hóa trước khi xử lý."
+            },
+            {
+              "html": "<strong>Luật Trí tuệ nhân tạo số 134/2025/QH15 (hiệu lực 01/3/2026):</strong> luật đầu tiên điều chỉnh toàn diện việc phát triển, cung cấp và sử dụng AI tại Việt Nam, có danh mục hành vi bị cấm và thời gian chuyển tiếp cho hệ thống AI đang vận hành. Với doanh nghiệp <em>ứng dụng</em> AI, ba việc nên làm ngay: (1) minh bạch khi khách hàng đang làm việc với AI hoặc nhận nội dung do AI tạo (chatbot, ảnh minh họa, thư tự động); (2) giữ con người chịu trách nhiệm với quyết định quan trọng; (3) giao pháp chế theo dõi nghị định, thông tư hướng dẫn trước khi đưa AI tiếp xúc trực tiếp khách hàng.",
+              "level": 0,
+              "plain": "Luật Trí tuệ nhân tạo số 134/2025/QH15 (hiệu lực 01/3/2026): luật đầu tiên điều chỉnh toàn diện việc phát triển, cung cấp và sử dụng AI tại Việt Nam, có danh mục hành vi bị cấm và thời gian chuyển tiếp cho hệ thống AI đang vận hành. Với doanh nghiệp ứng dụng AI, ba việc nên làm ngay: (1) minh bạch khi khách hàng đang làm việc với AI hoặc nhận nội dung do AI tạo (chatbot, ảnh minh họa, thư tự động); (2) giữ con người chịu trách nhiệm với quyết định quan trọng; (3) giao pháp chế theo dõi nghị định, thông tư hướng dẫn trước khi đưa AI tiếp xúc trực tiếp khách hàng."
             }
           ]
+        },
+        {
+          "t": "p",
+          "html": "<em>Lưu ý cho giảng viên:</em> văn bản pháp luật về dữ liệu và AI đang được ban hành, sửa đổi nhanh — đối chiếu văn bản gốc mới nhất (Công báo, thuvienphapluat.vn) trước mỗi khóa học.",
+          "plain": "Lưu ý cho giảng viên: văn bản pháp luật về dữ liệu và AI đang được ban hành, sửa đổi nhanh — đối chiếu văn bản gốc mới nhất (Công báo, thuvienphapluat.vn) trước mỗi khóa học.",
+          "callout": "apply"
         },
         {
           "t": "activity",
@@ -626,14 +637,23 @@
         },
         {
           "t": "p",
-          "html": "<strong>Điều cần chú ý về năng lực AI này.</strong> Ẩn danh mất chưa đến 2 phút nhưng triệt tiêu hoàn toàn rủi ro lộ bí mật thương mại và dữ liệu cá nhân.",
-          "plain": "Điều cần chú ý về năng lực AI này. Ẩn danh mất chưa đến 2 phút nhưng triệt tiêu hoàn toàn rủi ro lộ bí mật thương mại và dữ liệu cá nhân.",
+          "html": "<strong>Điều cần chú ý về năng lực AI này.</strong> Ẩn danh mất chưa đến 2 phút nhưng triệt tiêu hoàn toàn rủi ro lộ bí mật thương mại và dữ liệu cá nhân. Lưu ý: bước ẩn danh làm <strong>trên máy</strong> (Tìm &amp; Thay thế trong Word, xóa dòng ghi chú mật) — không nhờ AI bên ngoài ẩn danh hộ, vì khi đó dữ liệu thật đã rời khỏi công ty.",
+          "plain": "Điều cần chú ý về năng lực AI này. Ẩn danh mất chưa đến 2 phút nhưng triệt tiêu hoàn toàn rủi ro lộ bí mật thương mại và dữ liệu cá nhân. Lưu ý: bước ẩn danh làm trên máy (Tìm &amp; Thay thế trong Word, xóa dòng ghi chú mật) — không nhờ AI bên ngoài ẩn danh hộ, vì khi đó dữ liệu thật đã rời khỏi công ty.",
           "callout": "apply"
         },
         {
           "t": "details",
           "title": "Tham khảo: câu lệnh & tệp mẫu của ví dụ",
           "blocks": [
+            {
+              "t": "p",
+              "html": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):",
+              "plain": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):"
+            },
+            {
+              "t": "code",
+              "text": "[Chỉ dán bản ĐÃ ẩn danh – tuyệt đối không dán bản gốc]\nBạn là chuyên viên pháp chế của bên cho thuê văn phòng.\nRà soát các điều khoản bên thuê KH-01 đề nghị dưới đây và lập bảng:\nĐiều khoản đề nghị | Rủi ro cho bên cho thuê | Mức rủi ro (Cao/TB/Thấp) | Phương án đàm phán đề xuất.\nGiữ nguyên các mã giả (KH-01, NGUOI-DAI-DIEN); không suy đoán danh tính thật; thiếu thông tin để đánh giá thì ghi 'Chưa đủ căn cứ'."
+            },
             {
               "t": "p",
               "html": "Tệp mẫu độc lập đi kèm ví dụ:",
@@ -772,8 +792,8 @@
                 "plain": "40 phút"
               },
               {
-                "html": "Phần A: RAG vs Fine-tuning, giải phẫu 4 bước RAG, NotebookLM/Projects & chạy FlowDemo.",
-                "plain": "Phần A: RAG vs Fine-tuning, giải phẫu 4 bước RAG, NotebookLM/Projects & chạy FlowDemo."
+                "html": "Phần A: RAG vs Fine-tuning, giải phẫu 5 bước RAG, NotebookLM/Projects & chạy FlowDemo.",
+                "plain": "Phần A: RAG vs Fine-tuning, giải phẫu 5 bước RAG, NotebookLM/Projects & chạy FlowDemo."
               }
             ],
             [
@@ -782,8 +802,8 @@
                 "plain": "35 phút"
               },
               {
-                "html": "Phần B: 4 cấp bảo mật, tài khoản miễn phí vs doanh nghiệp, Luật bảo vệ dữ liệu cá nhân & Prompt Injection + Kiểm tra nhanh 4 câu.",
-                "plain": "Phần B: 4 cấp bảo mật, tài khoản miễn phí vs doanh nghiệp, Luật bảo vệ dữ liệu cá nhân & Prompt Injection + Kiểm tra nhanh 4 câu."
+                "html": "Phần B: 4 cấp bảo mật, tài khoản miễn phí vs doanh nghiệp, Luật Bảo vệ dữ liệu cá nhân 2025 & Luật Trí tuệ nhân tạo 2025 (đối chiếu văn bản mới nhất trước buổi học), Prompt Injection + Kiểm tra nhanh 4 câu.",
+                "plain": "Phần B: 4 cấp bảo mật, tài khoản miễn phí vs doanh nghiệp, Luật Bảo vệ dữ liệu cá nhân 2025 & Luật Trí tuệ nhân tạo 2025 (đối chiếu văn bản mới nhất trước buổi học), Prompt Injection + Kiểm tra nhanh 4 câu."
               }
             ],
             [
@@ -1203,8 +1223,8 @@
       "questions": [
         {
           "id": "q1",
-          "text": "Giải thích ngắn gọn 4 bước bên trong cơ chế RAG (Chunking → Embedding → Hybrid Search → Generation).",
-          "answer": "Tài liệu được cắt thành từng đoạn rõ mục (Chunking) → mã hóa thành vector ngữ nghĩa (Embedding) → khi có câu hỏi, hệ thống tìm đoạn khớp cả nghĩa lẫn từ khóa (Hybrid Search) → LLM chỉ đọc các đoạn tìm được để trả lời kèm nguồn (Generation)."
+          "text": "Giải thích ngắn gọn 5 bước bên trong đường ống RAG (Nạp & làm sạch → Chunking → Embedding → Hybrid Search → Grounded Generation).",
+          "answer": "Tài liệu được làm sạch, bỏ bản cũ/mâu thuẫn (Ingestion & Cleaning) → cắt thành từng đoạn rõ mục kèm nhãn phiên bản (Chunking) → mã hóa thành vector ngữ nghĩa (Embedding) → khi có câu hỏi, hệ thống tìm đoạn khớp cả nghĩa lẫn từ khóa (Hybrid Search) → LLM chỉ đọc các đoạn vượt ngưỡng tin cậy để trả lời kèm nguồn, không đủ ngưỡng thì báo chưa có quy định (Grounded Generation)."
         },
         {
           "id": "q2",

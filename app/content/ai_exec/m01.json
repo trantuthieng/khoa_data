@@ -137,9 +137,9 @@
               "plain": "Giai đoạn 2 – SFT (Tinh chỉnh có giám sát): Con người đưa hàng trăm nghìn cặp hỏi–đáp chuẩn mực để dạy mô hình cách tóm tắt, lập bảng, phân tích và tuân theo chỉ dẫn."
             },
             {
-              "html": "<strong>Giai đoạn 3 – RLHF &amp; Reasoning Post-training:</strong> Mô hình học từ phản hồi chấm điểm (đâu là câu trả lời hữu ích, trung thực, an toàn). Đặc biệt ở dòng <strong>Reasoning Model</strong> (o3, Claude Thinking, Gemini Thinking), AI được huấn luyện học tăng cường để <em>tự suy luận nháp nhiều bước trước khi trả lời</em> — gọi là <strong>Test-time Compute</strong> (dùng thêm thời gian suy nghĩ lúc trả lời để giảm mạnh lỗi logic).",
+              "html": "<strong>Giai đoạn 3 – RLHF &amp; Reasoning Post-training:</strong> Mô hình học từ phản hồi chấm điểm (đâu là câu trả lời hữu ích, trung thực, an toàn). Đặc biệt ở dòng <strong>Reasoning Model</strong> (chế độ <em>Thinking / Suy luận</em> trên ChatGPT, Claude, Gemini — tên gọi thay đổi theo từng phiên bản), AI được huấn luyện học tăng cường để <em>tự suy luận nháp nhiều bước trước khi trả lời</em> — gọi là <strong>Test-time Compute</strong> (dùng thêm thời gian suy nghĩ lúc trả lời để giảm mạnh lỗi logic).",
               "level": 0,
-              "plain": "Giai đoạn 3 – RLHF &amp; Reasoning Post-training: Mô hình học từ phản hồi chấm điểm (đâu là câu trả lời hữu ích, trung thực, an toàn). Đặc biệt ở dòng Reasoning Model (o3, Claude Thinking, Gemini Thinking), AI được huấn luyện học tăng cường để tự suy luận nháp nhiều bước trước khi trả lời — gọi là Test-time Compute (dùng thêm thời gian suy nghĩ lúc trả lời để giảm mạnh lỗi logic)."
+              "plain": "Giai đoạn 3 – RLHF &amp; Reasoning Post-training: Mô hình học từ phản hồi chấm điểm (đâu là câu trả lời hữu ích, trung thực, an toàn). Đặc biệt ở dòng Reasoning Model (chế độ Thinking / Suy luận trên ChatGPT, Claude, Gemini — tên gọi thay đổi theo từng phiên bản), AI được huấn luyện học tăng cường để tự suy luận nháp nhiều bước trước khi trả lời — gọi là Test-time Compute (dùng thêm thời gian suy nghĩ lúc trả lời để giảm mạnh lỗi logic)."
             }
           ]
         },
@@ -173,9 +173,9 @@
               "plain": "3. Context Window, Context Rot &amp; Lost in the Middle: Dù cửa sổ ngữ cảnh ngày nay lên tới 128K–1 triệu token, chất lượng suy luận vẫn suy giảm dần khi nhồi quá nhiều thông tin nhiễu (Context Rot) và dễ sót chi tiết kẹp ở phần giữa văn bản dài. Hết phiên trò chuyện, bộ nhớ này xóa sạch trừ khi có cơ chế nhớ riêng."
             },
             {
-              "html": "<strong>4. Temperature &amp; Top-p (Kiểm soát độ ngẫu nhiên):</strong> Tại mỗi bước, AI gán xác suất cho hàng chục nghìn token ứng viên. <em>Temperature thấp</em> (<code>0,0–0,1</code>) luôn chọn ứng viên xác suất cao nhất → kết quả lặp lại ổn định (chuẩn cho bóc tách, phân loại, soát lỗi). <em>Temperature cao</em> (<code>0,7–0,9</code>) mở rộng xác suất cho các từ ít phổ biến hơn → văn phong linh hoạt, giàu ý tưởng hơn.",
+              "html": "<strong>4. Temperature &amp; Top-p (Kiểm soát độ ngẫu nhiên):</strong> Tại mỗi bước, AI gán xác suất cho hàng chục nghìn token ứng viên. <em>Temperature thấp</em> (<code>0,0–0,1</code>) luôn chọn ứng viên xác suất cao nhất → kết quả lặp lại ổn định (chuẩn cho bóc tách, phân loại, soát lỗi). <em>Temperature cao</em> (<code>0,7–0,9</code>) mở rộng xác suất cho các từ ít phổ biến hơn → văn phong linh hoạt, giàu ý tưởng hơn. <strong>Lưu ý thực tế:</strong> trong ứng dụng chat ChatGPT / Claude / Gemini, người dùng <em>không chỉnh trực tiếp</em> được Temperature — nhà cung cấp đã đặt sẵn (mô hình suy luận thường cố định). Thông số này chỉ chỉnh được khi dùng qua API, Google AI Studio hoặc công cụ tự động hóa (Make, n8n, Dify…). Trong khung chat, đạt hiệu quả tương đương bằng lời dặn: <em>'Chỉ trích nguyên văn, không diễn giải'</em> khi cần ổn định; <em>'Đưa 5 phương án thật khác nhau'</em> khi cần sáng tạo.",
               "level": 0,
-              "plain": "4. Temperature &amp; Top-p (Kiểm soát độ ngẫu nhiên): Tại mỗi bước, AI gán xác suất cho hàng chục nghìn token ứng viên. Temperature thấp (0,0–0,1) luôn chọn ứng viên xác suất cao nhất → kết quả lặp lại ổn định (chuẩn cho bóc tách, phân loại, soát lỗi). Temperature cao (0,7–0,9) mở rộng xác suất cho các từ ít phổ biến hơn → văn phong linh hoạt, giàu ý tưởng hơn."
+              "plain": "4. Temperature &amp; Top-p (Kiểm soát độ ngẫu nhiên): Tại mỗi bước, AI gán xác suất cho hàng chục nghìn token ứng viên. Temperature thấp (0,0–0,1) luôn chọn ứng viên xác suất cao nhất → kết quả lặp lại ổn định (chuẩn cho bóc tách, phân loại, soát lỗi). Temperature cao (0,7–0,9) mở rộng xác suất cho các từ ít phổ biến hơn → văn phong linh hoạt, giàu ý tưởng hơn. Lưu ý thực tế: trong ứng dụng chat ChatGPT / Claude / Gemini, người dùng không chỉnh trực tiếp được Temperature — nhà cung cấp đã đặt sẵn (mô hình suy luận thường cố định). Thông số này chỉ chỉnh được khi dùng qua API, Google AI Studio hoặc công cụ tự động hóa (Make, n8n, Dify…). Trong khung chat, đạt hiệu quả tương đương bằng lời dặn: 'Chỉ trích nguyên văn, không diễn giải' khi cần ổn định; 'Đưa 5 phương án thật khác nhau' khi cần sáng tạo."
             },
             {
               "html": "<strong>5. Ba nguyên nhân gốc của Ảo giác (Hallucination):</strong> (a) <em>Thiếu dữ kiện</em> nhưng mô hình được huấn luyện luôn phải trả lời trôi chảy thay vì nói không biết; (b) <em>Nhầm lẫn thực thể</em> (trộn thông tin giữa hai văn bản/sự kiện na ná nhau); (c) <em>Sycophancy (Hiệu ứng chiều lòng)</em> — nếu người hỏi đặt câu hỏi dẫn dắt sai, AI có xu hướng hùa theo để làm vừa lòng người dùng!",
@@ -811,8 +811,8 @@
         },
         {
           "t": "p",
-          "html": "<strong>3 quy tắc vàng mang về từ Buổi 1:</strong> (1) Chọn đúng mô hình: nhanh cho việc hàng loạt, suy luận sâu cho việc nhiều ràng buộc; (2) Chỉnh đúng mức ổn định: Temperature thấp khi soát lỗi/bóc tách, cao hơn khi sáng tạo; (3) Giao việc rõ 6 thành phần và luôn gắn luật <em>'Thiếu dữ kiện thì ghi Chưa đủ căn cứ'</em> để chặn ảo giác.",
-          "plain": "3 quy tắc vàng mang về từ Buổi 1: (1) Chọn đúng mô hình: nhanh cho việc hàng loạt, suy luận sâu cho việc nhiều ràng buộc; (2) Chỉnh đúng mức ổn định: Temperature thấp khi soát lỗi/bóc tách, cao hơn khi sáng tạo; (3) Giao việc rõ 6 thành phần và luôn gắn luật 'Thiếu dữ kiện thì ghi Chưa đủ căn cứ' để chặn ảo giác.",
+          "html": "<strong>3 quy tắc vàng mang về từ Buổi 1:</strong> (1) Chọn đúng mô hình: nhanh cho việc hàng loạt, suy luận sâu cho việc nhiều ràng buộc; (2) Chỉnh đúng mức ổn định: Temperature thấp khi soát lỗi/bóc tách, cao hơn khi sáng tạo (khi dùng qua API/công cụ tự động hóa; trong app chat thì dặn bằng lời: 'bám nguyên văn' hoặc 'đưa nhiều phương án'); (3) Giao việc rõ 6 thành phần và luôn gắn luật <em>'Thiếu dữ kiện thì ghi Chưa đủ căn cứ'</em> để chặn ảo giác.",
+          "plain": "3 quy tắc vàng mang về từ Buổi 1: (1) Chọn đúng mô hình: nhanh cho việc hàng loạt, suy luận sâu cho việc nhiều ràng buộc; (2) Chỉnh đúng mức ổn định: Temperature thấp khi soát lỗi/bóc tách, cao hơn khi sáng tạo (khi dùng qua API/công cụ tự động hóa; trong app chat thì dặn bằng lời: 'bám nguyên văn' hoặc 'đưa nhiều phương án'); (3) Giao việc rõ 6 thành phần và luôn gắn luật 'Thiếu dữ kiện thì ghi Chưa đủ căn cứ' để chặn ảo giác.",
           "reveal": "ex01-th1"
         }
       ],
@@ -861,8 +861,8 @@
                 "plain": "40 phút"
               },
               {
-                "html": "Phần A: Bản đồ hệ sinh thái AI (3 thế hệ AI, ChatGPT/Claude/Gemini/Copilot) & 5 cơ chế bên trong LLM + chạy FlowDemo dự đoán token.",
-                "plain": "Phần A: Bản đồ hệ sinh thái AI (3 thế hệ AI, ChatGPT/Claude/Gemini/Copilot) & 5 cơ chế bên trong LLM + chạy FlowDemo dự đoán token."
+                "html": "Phần A: Bản đồ hệ sinh thái AI (4 thế hệ AI, 3 giai đoạn huấn luyện, ChatGPT/Claude/Gemini/Copilot) & 6 cơ chế bên trong LLM + chạy FlowDemo dự đoán token. Nhắc rõ: Temperature chỉ chỉnh được qua API/công cụ tự động hóa, không có trong app chat.",
+                "plain": "Phần A: Bản đồ hệ sinh thái AI (4 thế hệ AI, 3 giai đoạn huấn luyện, ChatGPT/Claude/Gemini/Copilot) & 6 cơ chế bên trong LLM + chạy FlowDemo dự đoán token. Nhắc rõ: Temperature chỉ chỉnh được qua API/công cụ tự động hóa, không có trong app chat."
               }
             ],
             [
@@ -945,7 +945,7 @@
         },
         {
           "id": "q2",
-          "text": "Với hai công việc: (1) Trích xuất dữ liệu từ bảng biểu và soát lỗi văn bản; (2) Nghĩ 5 ý tưởng tiêu đề giới thiệu không gian văn phòng mới — nên chọn mức Temperature nào?",
+          "text": "Khi thiết lập AI qua API hoặc công cụ tự động hóa (nơi chỉnh được Temperature) cho hai công việc: (1) Trích xuất dữ liệu từ bảng biểu và soát lỗi văn bản; (2) Nghĩ 5 ý tưởng tiêu đề giới thiệu không gian văn phòng mới — nên chọn mức Temperature nào?",
           "options": [
             {
               "key": "A",
@@ -965,7 +965,7 @@
             }
           ],
           "correct": "B",
-          "explain": "Temperature kiểm soát độ ngẫu nhiên khi chọn token: việc cần chính xác và lặp lại nhất quán phải dùng mức thấp."
+          "explain": "Temperature kiểm soát độ ngẫu nhiên khi chọn token: việc cần chính xác và lặp lại nhất quán phải dùng mức thấp. Trong app chat không chỉnh được thông số này — thay bằng lời dặn 'bám nguyên văn' hoặc 'đưa nhiều phương án khác nhau'."
         },
         {
           "id": "q3",
@@ -1033,9 +1033,9 @@
             680
           ],
           "label": "Bản đồ chọn dòng mô hình AI & kỹ thuật điều khiển phù hợp",
-          "hint": "Gắn mức Temperature / chế độ phù hợp cho 3 dòng năng lực AI ở cột ①, rồi nối sang nguyên tắc điều khiển & giới hạn cần kiểm soát ở cột ②.",
+          "hint": "Gắn mức Temperature / chế độ phù hợp cho 3 dòng năng lực AI ở cột ①, rồi nối sang nguyên tắc điều khiển & giới hạn cần kiểm soát ở cột ②. (Temperature chỉ chỉnh được khi dùng qua API/công cụ tự động hóa; trong app chat, mức 'thấp' tương đương lời dặn 'bám nguyên văn', mức 'cao' tương đương 'đưa nhiều phương án khác nhau'.)",
           "steps": [
-            "Ở cột ①, chọn chế độ Temperature phù hợp và ghi 1 ví dụ 'AI làm được gì' cho mỗi dòng mô hình.",
+            "Ở cột ①, chọn chế độ Temperature (ổn định hay sáng tạo) phù hợp và ghi 1 ví dụ 'AI làm được gì' cho mỗi dòng mô hình.",
             "Ở cột ②, ghi rõ kỹ thuật điều khiển chính và rủi ro cần tránh (ảo giác, sót thông tin giữa văn bản dài).",
             "Kéo dây nối từ từng dòng mô hình sang chốt điều khiển tương ứng."
           ],

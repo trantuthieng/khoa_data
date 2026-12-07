@@ -707,20 +707,20 @@
             ],
             [
               {
-                "html": "Điều 4 – Cọc &amp; phạt",
-                "plain": "Điều 4 – Cọc &amp; phạt"
+                "html": "Điều 4 – Cọc &amp; thanh toán",
+                "plain": "Điều 4 – Cọc &amp; thanh toán"
               },
               {
-                "html": "Cọc 3 tháng nộp sau ký 5 ngày; phạt 0,05%/ngày",
-                "plain": "Cọc 3 tháng nộp sau ký 5 ngày; phạt 0,05%/ngày"
+                "html": "Cọc 3 tháng <em>tiền thuê + phí DV</em>, nộp trong 5 ngày sau ký; thanh toán quý trước <strong>ngày 05</strong>; phạt chậm 0,05%/ngày",
+                "plain": "Cọc 3 tháng tiền thuê + phí DV, nộp trong 5 ngày sau ký; thanh toán quý trước ngày 05; phạt chậm 0,05%/ngày"
               },
               {
-                "html": "Cọc 1 tháng nộp khi bàn giao; bỏ lãi phạt",
-                "plain": "Cọc 1 tháng nộp khi bàn giao; bỏ lãi phạt"
+                "html": "Cọc 1 tháng <em>chỉ tiền thuê (bỏ phí DV)</em>, nộp khi bàn giao; hạn thanh toán lùi sang <strong>ngày 15</strong>; <strong>xóa</strong> lãi phạt",
+                "plain": "Cọc 1 tháng chỉ tiền thuê (bỏ phí DV), nộp khi bàn giao; hạn thanh toán lùi sang ngày 15; xóa lãi phạt"
               },
               {
-                "html": "Rủi ro dòng tiền &amp; chậm trả",
-                "plain": "Rủi ro dòng tiền &amp; chậm trả"
+                "html": "Rủi ro cao – tiền cọc giảm ~72% (1.215.000 → 340.000 đ/m²), thu tiền chậm 10 ngày mỗi quý, mất công cụ răn đe chậm trả",
+                "plain": "Rủi ro cao – tiền cọc giảm ~72% (1.215.000 → 340.000 đ/m²), thu tiền chậm 10 ngày mỗi quý, mất công cụ răn đe chậm trả"
               }
             ],
             [
@@ -745,8 +745,8 @@
         },
         {
           "t": "p",
-          "html": "<strong>Điều cần chú ý về năng lực AI này.</strong> Thay vì đọc dò từng câu chữ bằng mắt thường, AI chỉ ra trọn vẹn các sửa đổi tinh vi (nhất là những dòng bị <em>xóa</em> như lãi chậm trả hay hoàn trả mặt bằng) để lãnh đạo kiểm ngay tại đúng điều khoản gốc.",
-          "plain": "Điều cần chú ý về năng lực AI này. Thay vì đọc dò từng câu chữ bằng mắt thường, AI chỉ ra trọn vẹn các sửa đổi tinh vi (nhất là những dòng bị xóa như lãi chậm trả hay hoàn trả mặt bằng) để lãnh đạo kiểm ngay tại đúng điều khoản gốc.",
+          "html": "<strong>Điều cần chú ý về năng lực AI này.</strong> Thay vì đọc dò từng câu chữ bằng mắt thường, AI chỉ ra các sửa đổi tinh vi (nhất là những dòng bị <em>xóa</em> như lãi chậm trả hay hoàn trả mặt bằng) để lãnh đạo kiểm ngay tại đúng điều khoản gốc. Nhưng chính bảng của AI cũng phải soát lại: khi một Điều có nhiều thay đổi nhỏ (như Điều 4 có tới 4 điểm sửa), AI hay gộp hoặc bỏ sót 1–2 chi tiết như <em>'bỏ phí DV khỏi tiền cọc'</em> hay <em>'hạn thanh toán 05 → 15'</em>. Cách khắc phục: yêu cầu AI liệt kê <strong>từng câu</strong> của mỗi Điều, hoặc mở phiên thứ hai độc lập để soát lại (kiểm chứng 2 lớp).",
+          "plain": "Điều cần chú ý về năng lực AI này. Thay vì đọc dò từng câu chữ bằng mắt thường, AI chỉ ra các sửa đổi tinh vi (nhất là những dòng bị xóa như lãi chậm trả hay hoàn trả mặt bằng) để lãnh đạo kiểm ngay tại đúng điều khoản gốc. Nhưng chính bảng của AI cũng phải soát lại: khi một Điều có nhiều thay đổi nhỏ (như Điều 4 có tới 4 điểm sửa), AI hay gộp hoặc bỏ sót 1–2 chi tiết như 'bỏ phí DV khỏi tiền cọc' hay 'hạn thanh toán 05 → 15'. Cách khắc phục: yêu cầu AI liệt kê từng câu của mỗi Điều, hoặc mở phiên thứ hai độc lập để soát lại (kiểm chứng 2 lớp).",
           "callout": "apply"
         },
         {
@@ -941,12 +941,12 @@
                 "plain": "4. Vision – Đọc ảnh chụp thực tế &amp; PDF scan"
               },
               {
-                "html": "Chụp ảnh bằng điện thoại một phiếu kiểm tra kỹ thuật viết tay, bảng chỉ số công tơ điện–nước hoặc giấy phép scan → AI nhận diện chữ và đổ ra bảng Excel sạch trong vài giây.",
-                "plain": "Chụp ảnh bằng điện thoại một phiếu kiểm tra kỹ thuật viết tay, bảng chỉ số công tơ điện–nước hoặc giấy phép scan → AI nhận diện chữ và đổ ra bảng Excel sạch trong vài giây."
+                "html": "Chụp ảnh bằng điện thoại một phiếu kiểm tra kỹ thuật viết tay, bảng chỉ số công tơ điện–nước hoặc giấy phép scan → AI nhận diện chữ và đổ ra bảng Excel sạch trong vài giây. <em>Với ảnh mẫu đi kèm:</em> AI đổ ra bảng 5 phòng; Excel tính điện tiêu thụ (601: 625 kWh · 602: 475 · 603: 0 – phòng trống · 604: 577 · 605: 316); AI phải tự gắn cờ 2 ô cần xem lại: số bị gạch sửa ở phòng 604 và số viết mờ ở phòng 605.",
+                "plain": "Chụp ảnh bằng điện thoại một phiếu kiểm tra kỹ thuật viết tay, bảng chỉ số công tơ điện–nước hoặc giấy phép scan → AI nhận diện chữ và đổ ra bảng Excel sạch trong vài giây. Với ảnh mẫu đi kèm: AI đổ ra bảng 5 phòng; Excel tính điện tiêu thụ (601: 625 kWh · 602: 475 · 603: 0 – phòng trống · 604: 577 · 605: 316); AI phải tự gắn cờ 2 ô cần xem lại: số bị gạch sửa ở phòng 604 và số viết mờ ở phòng 605."
               },
               {
-                "html": "Ảnh lóa sáng, chữ viết quá ẩu hoặc bảng gộp nhiều ô dễ bị lệch dòng — cần đối chiếu nhanh với ảnh gốc.",
-                "plain": "Ảnh lóa sáng, chữ viết quá ẩu hoặc bảng gộp nhiều ô dễ bị lệch dòng — cần đối chiếu nhanh với ảnh gốc."
+                "html": "Ảnh lóa sáng, chữ viết quá ẩu, số bị gạch sửa hoặc bảng gộp nhiều ô dễ bị đọc sai/lệch dòng — yêu cầu AI <strong>gắn cờ ô không chắc chắn</strong> thay vì tự đoán, rồi đối chiếu nhanh với ảnh gốc.",
+                "plain": "Ảnh lóa sáng, chữ viết quá ẩu, số bị gạch sửa hoặc bảng gộp nhiều ô dễ bị đọc sai/lệch dòng — yêu cầu AI gắn cờ ô không chắc chắn thay vì tự đoán, rồi đối chiếu nhanh với ảnh gốc."
               }
             ],
             [
@@ -955,14 +955,55 @@
                 "plain": "5. Visual &amp; Presentation AI – Ảnh minh họa &amp; Slide"
               },
               {
-                "html": "Tải ảnh chụp một mặt bằng văn phòng đang trống (thô) → AI dựng ảnh minh họa 2 phong cách bố trí bàn ghế/phòng họp tham khảo; hoặc từ bản mô tả tòa nhà, AI tạo dàn ý và bộ slide giới thiệu trong 5 phút.",
-                "plain": "Tải ảnh chụp một mặt bằng văn phòng đang trống (thô) → AI dựng ảnh minh họa 2 phong cách bố trí bàn ghế/phòng họp tham khảo; hoặc từ bản mô tả tòa nhà, AI tạo dàn ý và bộ slide giới thiệu trong 5 phút."
+                "html": "Tải ảnh chụp một mặt bằng văn phòng đang trống (thô) → AI dựng ảnh minh họa 2 phong cách bố trí bàn ghế/phòng họp tham khảo; hoặc từ bản mô tả tòa nhà (tệp mẫu đi kèm), AI tạo dàn ý và bộ 6 slide giới thiệu trong 5 phút.",
+                "plain": "Tải ảnh chụp một mặt bằng văn phòng đang trống (thô) → AI dựng ảnh minh họa 2 phong cách bố trí bàn ghế/phòng họp tham khảo; hoặc từ bản mô tả tòa nhà (tệp mẫu đi kèm), AI tạo dàn ý và bộ 6 slide giới thiệu trong 5 phút."
               },
               {
-                "html": "Phù hợp trình bày ý tưởng nhanh; ghi rõ 'hình ảnh minh họa bằng AI' và không dùng thay bản vẽ thiết kế kỹ thuật.",
-                "plain": "Phù hợp trình bày ý tưởng nhanh; ghi rõ 'hình ảnh minh họa bằng AI' và không dùng thay bản vẽ thiết kế kỹ thuật."
+                "html": "Phù hợp trình bày ý tưởng nhanh; ghi rõ 'hình ảnh minh họa bằng AI' và không dùng thay bản vẽ thiết kế kỹ thuật. Kiểm tra AI không tự thêm con số, giải thưởng, chứng chỉ không có trong mô tả.",
+                "plain": "Phù hợp trình bày ý tưởng nhanh; ghi rõ 'hình ảnh minh họa bằng AI' và không dùng thay bản vẽ thiết kế kỹ thuật. Kiểm tra AI không tự thêm con số, giải thưởng, chứng chỉ không có trong mô tả."
               }
             ]
+          ]
+        },
+        {
+          "t": "details",
+          "title": "Tham khảo: câu lệnh & tệp mẫu của năng lực 4–5",
+          "blocks": [
+            {
+              "t": "p",
+              "html": "Câu lệnh minh họa cho ảnh phiếu công tơ (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):",
+              "plain": "Câu lệnh minh họa cho ảnh phiếu công tơ (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):"
+            },
+            {
+              "t": "code",
+              "text": "Đọc ảnh phiếu ghi chỉ số công tơ đính kèm và xuất bảng: Phòng | Điện số cũ | Điện số mới | Nước số cũ | Nước số mới | Ghi chú.\nQuy tắc: chép đúng số trên ảnh, KHÔNG tự tính tiêu thụ (Excel sẽ tính).\nÔ nào bị gạch sửa, viết mờ hoặc không chắc chắn: vẫn ghi giá trị đọc được nhưng thêm cột 'Cần xem lại' = CÓ và mô tả lý do."
+            },
+            {
+              "t": "p",
+              "html": "Tệp mẫu độc lập đi kèm:",
+              "plain": "Tệp mẫu độc lập đi kèm:"
+            },
+            {
+              "t": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "html": "<a href=\"/static/labs/exec/mau_phieu_chi_so_cong_to.png\" download>mau_phieu_chi_so_cong_to.png</a> – Buổi 2 · Ảnh chụp phiếu ghi chỉ số công tơ viết tay (có 1 số bị gạch sửa & 1 số viết mờ) để minh họa Vision đọc ảnh ra bảng",
+                  "level": 0,
+                  "plain": "mau_phieu_chi_so_cong_to.png – Buổi 2 · Ảnh chụp phiếu ghi chỉ số công tơ viết tay (có 1 số bị gạch sửa & 1 số viết mờ) để minh họa Vision đọc ảnh ra bảng"
+                },
+                {
+                  "html": "<a href=\"/static/labs/exec/mau_mo_ta_toa_nha.txt\" download>mau_mo_ta_toa_nha.txt</a> – Buổi 2 · Mô tả tòa nhà để minh họa AI dựng nhanh bộ slide / brochure giới thiệu",
+                  "level": 0,
+                  "plain": "mau_mo_ta_toa_nha.txt – Buổi 2 · Mô tả tòa nhà để minh họa AI dựng nhanh bộ slide / brochure giới thiệu"
+                }
+              ]
+            },
+            {
+              "t": "p",
+              "html": "Ảnh mặt bằng văn phòng trống để demo tạo ảnh bố trí nội thất: giảng viên tự chụp một mặt bằng thật (không có người, biển hiệu hay thông tin khách thuê).",
+              "plain": "Ảnh mặt bằng văn phòng trống để demo tạo ảnh bố trí nội thất: giảng viên tự chụp một mặt bằng thật (không có người, biển hiệu hay thông tin khách thuê)."
+            }
           ]
         }
       ],
@@ -1094,8 +1135,8 @@
                 "plain": "75 phút"
               },
               {
-                "html": "Phần B: Demo trực tiếp 5 ví dụ độc lập (ảnh chụp hiện trường → bảng; báo giá PDF + Excel kiểm số; đối chiếu 2 bản hợp đồng; ghi âm họp → bảng đầu việc; dựng ảnh bố trí mặt bằng & slide).",
-                "plain": "Phần B: Demo trực tiếp 5 ví dụ độc lập (ảnh chụp hiện trường → bảng; báo giá PDF + Excel kiểm số; đối chiếu 2 bản hợp đồng; ghi âm họp → bảng đầu việc; dựng ảnh bố trí mặt bằng & slide)."
+                "html": "Phần B: Demo trực tiếp 5 ví dụ độc lập (ảnh phiếu công tơ → bảng có gắn cờ ô gạch sửa/mờ; báo giá PDF + Excel kiểm số; đối chiếu 2 bản hợp đồng — soát lại xem AI có sót 4 điểm sửa ở Điều 4 không; ghi âm họp → bảng đầu việc; dựng slide từ tệp mô tả tòa nhà & ảnh bố trí mặt bằng). Chuẩn bị trước 1 ảnh mặt bằng trống tự chụp.",
+                "plain": "Phần B: Demo trực tiếp 5 ví dụ độc lập (ảnh phiếu công tơ → bảng có gắn cờ ô gạch sửa/mờ; báo giá PDF + Excel kiểm số; đối chiếu 2 bản hợp đồng — soát lại xem AI có sót 4 điểm sửa ở Điều 4 không; ghi âm họp → bảng đầu việc; dựng slide từ tệp mô tả tòa nhà & ảnh bố trí mặt bằng). Chuẩn bị trước 1 ảnh mặt bằng trống tự chụp."
               }
             ],
             [
