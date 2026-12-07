@@ -1,0 +1,31 @@
+# BỘ 06 EMAIL KHÁCH THUÊ MẪU (DÙNG TEST PHÂN LOẠI TỰ ĐỘNG – BUỔI 5)
+
+--- EMAIL 1 ---
+Từ: hanh.nt@abctech.vn (Phòng A-501)
+Tiêu đề: Điều hòa phòng họp A-501 bị chảy nước
+Nội dung: Chào Ban quản lý, từ 9h sáng nay máy lạnh khu vực phòng họp A-501 bị rỉ nước xuống bàn làm việc. Nhờ kỹ thuật lên kiểm tra gấp giúp chúng tôi trước 11h vì chiều có khách hàng họp.
+
+--- EMAIL 2 ---
+Từ: ketoan@novasolutions.vn (Phòng A-801)
+Tiêu đề: Xin gia hạn thanh toán tiền thuê tháng 11
+Nội dung: Chào bộ phận kế toán, do đối tác chậm chuyển tiền nên công ty xin phép thanh toán khoản 52,5 triệu đồng tiền thuê phòng A-801 vào ngày 15/12. Xin gửi giúp lại hóa đơn VAT bản PDF.
+
+--- EMAIL 3 ---
+Từ: ceo@globaltrading.vn (Phòng C-201)
+Tiêu đề: Trao đổi gia hạn hợp đồng HD004 và mở rộng thêm 40 m2
+Nội dung: Hợp đồng của chúng tôi sắp hết hạn ngày 30/12. Công ty dự kiến gia hạn thêm 2 năm và muốn hỏi phòng C-202 kế bên còn trống không để thuê mở rộng. Đề nghị kinh doanh gửi báo giá ưu đãi.
+
+--- EMAIL 4 ---
+Từ: admin@minhanhgroup.vn (Phòng B-302)
+Tiêu đề: Đăng ký làm việc ngoài giờ thứ Bảy tuần này
+Nội dung: Chúng tôi có 6 nhân viên làm việc ngoài giờ từ 13h00 đến 18h00 thứ Bảy ngày 12/12, cần bật điều hòa khu B-302. Nhờ BQL xác nhận và báo mức phí ngoài giờ.
+
+--- EMAIL 5 ---
+Từ: ops@dongalogistics.vn (Phòng C-405)
+Tiêu đề: Thang máy số 2 Tòa C có tiếng kêu lạ và rung nhẹ
+Nội dung: Sáng nay nhân viên đi thang máy số 2 Tòa C thấy thang dừng tầng 4 bị giật và có tiếng kêu lạ. Đề nghị Ban quản lý kiểm tra an toàn ngay lập tức.
+
+--- EMAIL 6 ---
+Từ: legal@thinhvuongcap.vn (Phòng D-701)
+Tiêu đề: Gửi lại bản sửa điều khoản đặt cọc phụ lục gia hạn HD008
+Nội dung: Chúng tôi đã xem phụ lục gia hạn và đề nghị điều chỉnh mục đặt cọc bổ sung cũng như lịch xuất hóa đơn quý I/2027. Nhờ bộ phận kinh doanh và kế toán phản hồi trong tuần này.

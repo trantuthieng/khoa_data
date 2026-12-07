@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vào lớp | An toàn ứng dụng &amp; Dữ liệu · AI Agent</title>
+<title>Vào lớp | An toàn dữ liệu · AI Agent · AI cho Giám đốc</title>
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/static/app.css">
 <link rel="stylesheet" href="/static/studio.css">
@@ -17,11 +17,13 @@
       <div class="brand story-brand">
         <span v-html="logo"></span>
         <span v-if="storyCourse === 'ai-agent'">AI Agent – Nhân sự ảo<br><small>Quy trình &amp; tự động hóa thông minh</small></span>
+        <span v-else-if="storyCourse === 'ai-exec'">AI for Executives<br><small>Quản trị, bóc tách &amp; tự động hóa cho thuê văn phòng</small></span>
         <span v-else>An toàn ứng dụng &amp; Dữ liệu<br><small>dành cho cán bộ vận hành</small></span>
       </div>
       <div class="course-switch" role="tablist" aria-label="Chọn chương trình học">
-        <button type="button" :class="{active: storyCourse !== 'ai-agent'}" @click="setCourse('atdl')">An toàn dữ liệu</button>
-        <button type="button" :class="{active: storyCourse === 'ai-agent'}" @click="setCourse('ai-agent')">AI Agent – Nhân sự ảo</button>
+        <button type="button" :class="{active: storyCourse === 'atdl'}" @click="setCourse('atdl')">An toàn dữ liệu</button>
+        <button type="button" :class="{active: storyCourse === 'ai-agent'}" @click="setCourse('ai-agent')">AI Agent</button>
+        <button type="button" :class="{active: storyCourse === 'ai-exec'}" @click="setCourse('ai-exec')">AI cho Giám đốc</button>
       </div>
     </div>
 
@@ -34,6 +36,17 @@
         <div><span class="path-number">01</span><p><b>Thiết kế tư duy &amp; Tri thức nội bộ</b><small>Persona 4 thành phần, Chunking, Top K và trích dẫn chống ảo giác</small></p></div>
         <div><span class="path-number">02</span><p><b>Tự động hóa quy trình &amp; Công cụ</b><small>Workflow rẽ nhánh IF/ELIF/ELSE, JSON Schema và Guardrails 3 tầng</small></p></div>
         <div><span class="path-number">03</span><p><b>Điều phối đội ngũ Multi-Agent</b><small>Mô hình Phân cấp – Tuần tự – Phản hồi và đánh giá KPI tự động</small></p></div>
+      </div>
+    </div>
+    <div v-else-if="storyCourse === 'ai-exec'" class="story-content">
+      <span class="eyebrow story-eyebrow">AI FOR EXECUTIVES – CHO THUÊ VĂN PHÒNG</span>
+      <h1>Quản trị &amp; kiểm soát<br>doanh nghiệp bằng AI.</h1>
+      <p>Lộ trình 6 buổi thực chiến dành cho Giám đốc: từ bóc tách báo giá công trình, hồ sơ đấu thầu, phân tích KPI 4 tòa nhà đến bảo mật dữ liệu, tự động hóa và dựng Web App quản trị.</p>
+      <div class="story-topics"><span>Bóc tách BOQ/Thầu</span><span>Dashboard KPI</span><span>Automation &amp; App</span></div>
+      <div class="course-path">
+        <div><span class="path-number">01</span><p><b>Bóc tách tài liệu &amp; Kiểm soát 2 lớp</b><small>So sánh báo giá nhà thầu (Bid Leveling), HSMT/HSDT và rà soát hợp đồng thuê</small></p></div>
+        <div><span class="path-number">02</span><p><b>Phân tích dữ liệu, Tri thức &amp; Bảo mật</b><small>Dashboard quản trị, mô phỏng giảm giá–ROI, trợ lý RAG và bảo mật 4 cấp độ</small></p></div>
+        <div><span class="path-number">03</span><p><b>Tự động hóa &amp; Xây dựng Web App</b><small>Cảnh báo công nợ 08:00, tự động bóc tách PDF và Office Manager Mini App</small></p></div>
       </div>
     </div>
     <div v-else class="story-content">
@@ -49,6 +62,7 @@
     </div>
 
     <div v-if="storyCourse === 'ai-agent'" class="story-footer"><span><b>5</b> buổi học</span><span><b>5</b> bài thực hành</span><span class="story-individual">Bảng kéo–thả &amp; Phòng lab</span></div>
+    <div v-else-if="storyCourse === 'ai-exec'" class="story-footer"><span><b>6</b> buổi học</span><span><b>18</b> giờ thực chiến</span><span class="story-individual">Mô phỏng &amp; Dự án xuyên suốt</span></div>
     <div v-else class="story-footer"><span><b>5</b> ngày học</span><span><b>10</b> buổi học</span><span class="story-individual">Thực hành cá nhân</span></div>
   </section>
   <main class="entrance-form-area">
@@ -91,7 +105,7 @@
     <p class="muted" style="font-size:14px;margin-bottom:0;margin-top:20px">Các tình huống và dữ liệu thực hành đều giả lập. Không đưa dữ liệu thật của khách hàng, nhân sự hoặc hệ thống vận hành vào bài làm.</p>
     <div class="join-teacher-link"><span>Bạn phụ trách lớp học?</span><a href="/teacher">Dành cho giảng viên →</a></div>
   </div>
-  <p class="entrance-footnote">{{ storyCourse === 'ai-agent' ? 'AI Agent – Xây dựng đội ngũ nhân sự ảo & tự động hóa quy trình' : 'An toàn ứng dụng & Dữ liệu dành cho cán bộ vận hành' }} <span>Học để áp dụng trong công việc</span></p>
+  <p class="entrance-footnote">{{ storyCourse === 'ai-agent' ? 'AI Agent – Xây dựng đội ngũ nhân sự ảo & tự động hóa quy trình' : (storyCourse === 'ai-exec' ? 'AI for Executives – Ứng dụng AI trong quản trị, kiểm soát & tự động hóa doanh nghiệp' : 'An toàn ứng dụng & Dữ liệu dành cho cán bộ vận hành') }} <span>Học để áp dụng trong công việc</span></p>
   </main>
 </div>
 <script src="/static/index.js"></script>

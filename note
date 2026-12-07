@@ -1,0 +1,521 @@
+# Lộ trình 6 buổi đào tạo ứng dụng AI dành cho Giám đốc công ty cho thuê văn phòng
+
+---
+
+## 1. Định hướng chương trình đào tạo
+
+Đối với đối tượng là Giám đốc doanh nghiệp, chương trình không đi theo hướng đào tạo sử dụng ChatGPT để viết email, soạn hợp đồng hay tạo nội dung đơn thuần. Đây chỉ là cấp độ khởi đầu.
+
+Trọng tâm của chương trình là chuyển đổi tư duy từ **AI hỗ trợ thực hiện công việc** sang **AI hỗ trợ bóc tách dữ liệu, kiểm soát chất lượng, quản trị, ra quyết định và tự động hóa hoạt động doanh nghiệp.**
+
+Sau 6 buổi, học viên có khả năng sử dụng AI ở 6 cấp độ:
+
+| Cấp độ | Vai trò của AI | Trọng tâm ứng dụng |
+| :--- | :--- | :--- |
+| **01** | **AI Assistant** | Trợ lý thực hiện công việc văn phòng cơ bản |
+| **02** | **AI Extractor & Reviewer** | Bóc tách tài liệu (báo giá công trình, hồ sơ thầu), kiểm tra, đối chiếu và phát hiện sai sót |
+| **03** | **AI Analyst** | Phân tích dữ liệu, so sánh phương án kinh doanh/nhà thầu và hỗ trợ ra quyết định |
+| **04** | **AI Knowledge & Security** | Quản trị tri thức nội bộ và kiểm soát bảo mật dữ liệu doanh nghiệp |
+| **05** | **AI Automation** | Tự động hóa quy trình vận hành, bóc tách tài liệu và báo cáo định kỳ |
+| **06** | **AI Application** | Xây dựng ứng dụng quản trị phục vụ trực tiếp cho doanh nghiệp |
+
+Chương trình lấy chính các nghiệp vụ cốt lõi của công ty cho thuê văn phòng làm dữ liệu xuyên suốt: quản lý hợp đồng thuê, khách thuê, diện tích trống, công nợ, doanh thu, chi phí vận hành, **báo giá công trình cải tạo/fit-out, bảo trì hệ thống MEP, hồ sơ đấu thầu**, chăm sóc khách hàng và báo cáo quản trị.
+
+Thay vì mỗi buổi học rời rạc một công cụ AI khác nhau, mỗi buổi sẽ giải quyết một nhóm vấn đề thực tế của doanh nghiệp, đồng thời tạo ra sản phẩm có thể tiếp tục sử dụng ngay sau khóa học.
+
+---
+
+## 2. Tổng quan lộ trình 6 buổi
+
+- **Thời lượng đề xuất:** 180 phút/buổi — tổng cộng 18 giờ đào tạo.
+- **Tỷ lệ toàn khóa:** Khoảng 30% lý thuyết và 70% thực hành.
+
+| Buổi | Chủ đề | Sản phẩm đầu ra |
+| :--- | :--- | :--- |
+| **1** *(Đã học)* | AI Assistant – AI trong Excel, Word | Sử dụng AI trực tiếp trong công cụ văn phòng |
+| **2** | AI Extractor & Reviewer – Bóc tách tài liệu và kiểm soát công việc | Bộ quy trình & Prompt bóc tách báo giá công trình/hồ sơ thầu, kiểm tra hợp đồng, công nợ và báo cáo |
+| **3** | AI Analyst – Phân tích dữ liệu và hỗ trợ ra quyết định | Dashboard quản trị, phân tích cơ cấu chi phí/nhà thầu và mô hình mô phỏng phương án kinh doanh |
+| **4** | AI Knowledge & Security – Quản trị tri thức và bảo mật dữ liệu | Trợ lý AI nội bộ thử nghiệm và bộ quy tắc sử dụng AI an toàn |
+| **5** | AI Automation – Tự động hóa quy trình vận hành | Quy trình tự động xử lý/bóc tách dữ liệu, cảnh báo công nợ–hợp đồng và tổng hợp báo cáo |
+| **6** | AI Application – Xây dựng ứng dụng bằng AI | Một ứng dụng Web App quản lý cho thuê văn phòng đơn giản có thể chạy thử nghiệm |
+
+> **Lưu ý tùy chọn mở rộng:** Trường hợp doanh nghiệp có mảng đầu tư xây dựng, cải tạo hoặc đấu thầu với khối lượng hồ sơ lớn (bảng khối lượng BOQ dài hàng trăm dòng), có thể tách Buổi 2 thành 2 buổi (tổng 7 buổi) để thực hành chuyên sâu trực tiếp trên bộ hồ sơ thật của công ty.
+
+---
+
+## 3. Nội dung chi tiết từng buổi
+
+### Buổi 1. AI Assistant – AI hỗ trợ công việc văn phòng
+
+**Trạng thái:** Đã hoàn thành — Nền tảng sử dụng AI.  
+**Mục tiêu:** Giúp học viên làm quen với AI, sử dụng trực tiếp ChatGPT và Claude trong môi trường Word, Excel.
+
+| Lý thuyết | Thực hành |
+| :--- | :--- |
+| Nguyên lý hoạt động của AI tạo sinh | Sử dụng Add-in trong Word, Excel |
+| Khả năng và giới hạn của AI | Soạn thảo, chỉnh sửa văn bản |
+| Kỹ thuật đặt câu lệnh – Prompt Engineering | Xử lý bảng dữ liệu |
+| Cung cấp ngữ cảnh cho AI | Tạo công thức Excel |
+| Kiểm soát kết quả đầu ra | Tổng hợp và trích xuất thông tin cơ bản |
+
+Buổi này là nền tảng để học viên chuyển sang các cấp độ ứng dụng cao hơn; các buổi sau không dành thêm thời gian cho việc soạn thảo văn bản cơ bản.
+
+---
+
+### Buổi 2. AI Extractor & Reviewer – Bóc tách tài liệu, kiểm tra và kiểm soát chất lượng công việc
+
+- **Phân bổ thời gian:** 30% lý thuyết (54 phút) | 70% thực hành (126 phút)
+- **Tư duy trọng tâm:** Giám đốc không cần AI làm thay tất cả công việc của nhân viên, mà cần AI giúp **bóc tách nhanh dữ liệu từ các hồ sơ phức tạp** (báo giá công trình, hồ sơ đấu thầu, hợp đồng) và **kiểm tra công việc nhân viên có hệ thống**, hạn chế bỏ sót rủi ro.
+
+#### A. Nội dung lý thuyết
+
+- Phân biệt AI tạo nội dung (*Generator*), AI bóc tách dữ liệu (*Extractor*) và AI kiểm tra (*Reviewer*).
+- Kỹ thuật **bóc tách dữ liệu có cấu trúc (*Structured Extraction*)**: đọc file PDF, ảnh scan, Word, Excel nhiều định dạng và xuất ra bảng Excel chuẩn cột.
+- **3 rủi ro phổ biến khi bóc tách bảng khối lượng (BOQ) / báo giá dài** và cách khắc phục:
+  1. AI bỏ sót hoặc tự gộp dòng khi bảng quá dài.
+  2. File PDF scan hoặc bảng gộp ô (*merged cells*) bị lệch cột.
+  3. AI cộng trừ, nhân chia nhẩm sai → **Nguyên tắc kiểm soát:** AI chịu trách nhiệm bóc tách trường dữ liệu; Excel hoặc Python (*Code Interpreter*) chịu trách nhiệm tính lại `Khối lượng × Đơn giá = Thành tiền` và đối chiếu khớp đúng `Tổng cộng` trên bản gốc.
+- Hiện tượng AI suy diễn sai lệch (*Hallucination*) và kỹ thuật kiểm tra chéo giữa ChatGPT và Claude.
+- Xây dựng bộ tiêu chí đánh giá (*Rubric*) và yêu cầu AI phản biện, tìm lỗ hổng dựa trên tài liệu nguồn.
+- Nguyên tắc con người chịu trách nhiệm phê duyệt cuối cùng (*Human-in-the-loop*).
+
+#### B. Thực hành nghiệp vụ doanh nghiệp
+
+| Bài thực hành | Yêu cầu đối với AI |
+| :--- | :--- |
+| **1. Bóc tách báo giá công trình / bảng khối lượng (BOQ)** | Đọc file PDF/Word/Excel nhiều định dạng → xuất ra bảng Excel chuẩn gồm: STT, Hạng mục, Quy cách vật tư/xuất xứ, ĐVT, Khối lượng, Đơn giá, Thành tiền, VAT, Tiến độ, Bảo hành; kiểm tra chéo phép tính với tổng tiền gốc. |
+| **2. So sánh chéo báo giá 2–3 nhà thầu (*Bid Leveling*)** | Ghép các hạng mục tương ứng dù nhà thầu đặt tên/đơn vị tính khác nhau; phát hiện hạng mục báo thiếu, chênh lệch đơn giá bất thường và các "bẫy phát sinh" (chưa VAT, chưa gồm nhân công, vận chuyển, giàn giáo, hoàn trả mặt bằng). |
+| **3. Bóc tách hồ sơ mời thầu / dự thầu (HSMT / HSDT)** | Trích xuất yêu cầu kỹ thuật, năng lực, tiến độ, bảo lãnh, điều kiện thanh toán, điều khoản phạt; lập bảng kiểm (*checklist*) đánh giá nhà thầu đạt/chưa đạt và liệt kê điểm cần làm rõ. |
+| **4. Kiểm tra & so sánh phiên bản hợp đồng thuê văn phòng** | Phát hiện điều khoản bất lợi, mâu thuẫn hoặc thay đổi giữa 2 phiên bản (lưu ý đặc thù ngành: thời gian *fit-out*, tăng giá thuê định kỳ, phí làm ngoài giờ, tiền đặt cọc, hoàn trả mặt bằng). |
+| **5. Kiểm tra báo cáo công nợ, báo cáo nhân viên & đề xuất chi phí** | Đối chiếu số liệu không khớp, khoản nợ quá hạn, nhận định thiếu căn cứ và tính hợp lý của đề xuất mua sắm/sửa chữa. |
+
+#### C. Quy trình bóc tách và kiểm tra nhiều lớp bằng AI
+
+```text
+[1] Tài liệu đầu vào (Báo giá công trình PDF, HSMT/HSDT, Hợp đồng, Báo cáo)
+        │
+        ▼
+[2] AI 1 – Bóc tách chuẩn hóa & Kiểm tra lần đầu
+    • Trích xuất ra bảng Excel/CSV chuẩn cột (hoặc dùng Python kiểm tra bảng dài)
+    • Đối chiếu dữ liệu theo bộ tiêu chí nghiệp vụ (Rubric)
+        │
+        ▼
+[3] Kiểm chứng số học & AI 2 – Phản biện độc lập
+    • Kiểm tra chéo trên Excel: số dòng, Khối lượng × Đơn giá, Tổng cộng so với bản gốc
+    • Dùng AI thứ hai rà soát lỗi bỏ sót, bẫy loại trừ và kết luận thiếu căn cứ
+        │
+        ▼
+[4] Đối chiếu tài liệu gốc (theo số trang / vị trí dòng được trích dẫn)
+        │
+        ▼
+[5] Giám đốc xem xét, yêu cầu giải trình và phê duyệt cuối cùng
+```
+
+#### D. Prompt thực hành mẫu
+
+**Mẫu 1 – Prompt bóc tách và so sánh báo giá công trình / hồ sơ đấu thầu:**
+
+> Bạn đóng vai trò kỹ sư kinh tế xây dựng kiêm chuyên viên thẩm định đấu thầu của công ty quản lý và cho thuê văn phòng.
+>
+> Nhiệm vụ của bạn là bóc tách dữ liệu từ các file báo giá công trình / bảng khối lượng (BOQ) đính kèm và lập bảng so sánh các nhà thầu một cách trung thực, không tự suy diễn.
+>
+> Hãy thực hiện theo các bước sau:
+> 1. Bóc tách đầy đủ từng hạng mục ra bảng chuẩn gồm: `STT | Hạng mục | Quy cách / Vật tư / Xuất xứ | ĐVT | Khối lượng | Đơn giá | Thành tiền | Ghi chú & Trang/Dòng nguồn`. Tuyệt đối không gộp dòng hoặc bỏ sót dòng.
+> 2. Chuẩn hóa và đối chiếu ngang các hạng mục tương ứng giữa các nhà thầu (kể cả khi nhà thầu đặt tên hoặc dùng đơn vị tính khác nhau).
+> 3. Chỉ rõ các điểm rủi ro và bất thường:
+>    - Hạng mục nhà thầu này có nhưng nhà thầu khác bỏ trống/báo thiếu.
+>    - Đơn giá chênh lệch bất thường (>15–20% so với mặt bằng các báo giá còn lại).
+>    - Sai lệch giữa `Khối lượng × Đơn giá` và `Thành tiền` hoặc tổng cộng (nếu phát hiện).
+>    - Các điều kiện loại trừ dễ gây phát sinh (chưa VAT, chưa bao gồm nhân công, vận chuyển, giàn giáo, xử lý phế thải, bảo hành, tiến độ).
+> 4. Tổng hợp danh sách câu hỏi cụ thể cần gửi từng nhà thầu để làm rõ trước khi thương thảo.
+>
+> Quy tắc bắt buộc: Mọi phát hiện phải ghi rõ trích dẫn từ tài liệu nào, trang/mục nào. Nếu tài liệu mờ hoặc thiếu thông tin, ghi rõ "Chưa thể xác minh từ tài liệu gốc".
+
+**Mẫu 2 – Prompt kiểm soát nội bộ (hợp đồng, báo cáo, đề xuất):**
+
+> Bạn đóng vai trò chuyên viên kiểm soát nội bộ của công ty cho thuê văn phòng.
+>
+> Nhiệm vụ của bạn không phải soạn thảo lại tài liệu mà là kiểm tra, phát hiện sai sót và đánh giá rủi ro.
+>
+> Hãy thực hiện:
+> 1. Kiểm tra tính đầy đủ của thông tin.
+> 2. Phát hiện những nội dung mâu thuẫn.
+> 3. Đối chiếu số liệu với tài liệu nguồn.
+> 4. Xác định các rủi ro tài chính, pháp lý và vận hành.
+> 5. Phát hiện những nhận định không có căn cứ.
+> 6. Đề xuất nội dung cần yêu cầu nhân viên giải trình.
+>
+> Trình bày kết quả theo bảng gồm: `Vị trí sai sót | Nội dung phát hiện | Căn cứ | Mức độ rủi ro | Phương án xử lý`.
+>
+> Không tự suy diễn dữ liệu còn thiếu. Nếu không đủ căn cứ, hãy ghi rõ "Chưa thể xác minh".
+
+**Sản phẩm cuối buổi:** Bộ Prompt và quy trình chuẩn để Giám đốc bóc tách báo giá công trình/hồ sơ thầu, so sánh nhà thầu và kiểm tra hợp đồng, báo cáo, công nợ, đề xuất tài chính.
+
+---
+
+### Buổi 3. AI Analyst – Phân tích dữ liệu và hỗ trợ ra quyết định
+
+- **Phân bổ thời gian:** 25% lý thuyết (45 phút) | 75% thực hành (135 phút)
+- **Tư duy trọng tâm:** AI không chỉ trả lời câu hỏi về những gì đã xảy ra, mà còn hỗ trợ Giám đốc phân tích nguyên nhân, đánh giá phương án kinh doanh/đầu tư và dự báo các tình huống có thể xảy ra.
+
+#### A. Nội dung lý thuyết
+
+| Cấp độ phân tích | Câu hỏi quản trị |
+| :--- | :--- |
+| **Descriptive Analytics** (Mô tả) | Điều gì đã xảy ra? |
+| **Diagnostic Analytics** (Chẩn đoán) | Tại sao điều đó xảy ra? |
+| **Predictive Analytics** (Dự báo) | Điều gì có thể xảy ra tiếp theo? |
+| **Prescriptive Analytics** (Khuyến nghị) | Doanh nghiệp nên làm gì? |
+
+Bên cạnh đó, học viên được giới thiệu về chất lượng dữ liệu, phương pháp xây dựng KPI, phân tích kịch bản (*Scenario Analysis*), nguyên lý Pareto (80/20 trong chi phí), chi phí cơ hội và giới hạn của việc dự báo bằng AI.
+
+#### B. Thực hành phân tích dữ liệu doanh nghiệp
+
+Sử dụng dữ liệu kinh doanh giả lập (hoặc đã ẩn danh) và **bảng báo giá công trình đã bóc tách từ Buổi 2** để phân tích:
+
+- Tỷ lệ lấp đầy văn phòng theo từng tòa nhà, từng tầng.
+- Doanh thu trên mỗi mét vuông cho thuê.
+- Tỷ lệ gia hạn và chấm dứt hợp đồng.
+- Chi phí vận hành, chi phí bảo trì và lợi nhuận từng tòa nhà.
+- **Phân tích cơ cấu chi phí công trình / chọn nhà thầu:** Xác định nhóm hạng mục chiếm 70–80% ngân sách cải tạo/fit-out để tập trung đàm phán; tính thời gian hoàn vốn (ROI) của gói cải tạo so với doanh thu cho thuê kỳ vọng.
+- Tình trạng công nợ và dòng tiền.
+- Hiệu quả hoạt động kinh doanh của từng nhân viên.
+- Ảnh hưởng của việc giảm giá thuê đến doanh thu và lợi nhuận; so sánh các phương án khai thác diện tích trống.
+
+#### C. Minh họa Dashboard quản trị xây dựng bằng AI
+
+Ví dụ cấu trúc báo cáo quản trị tháng 11/2026 mà học viên có thể tạo trong buổi học (số liệu minh họa):
+
+**1. Chỉ số tổng quan (KPI Cards)**
+
+| Chỉ tiêu | Giá trị | Biến động / Trạng thái |
+| :--- | :---: | :--- |
+| **Tổng doanh thu** | **2,48 tỷ đ** | +8,2% so với tháng trước |
+| **Tỷ lệ lấp đầy** | **86,4%** | +2,1 điểm phần trăm |
+| **Công nợ quá hạn** | **185 triệu đ** | Cần kiểm soát |
+| **Hợp đồng sắp hết hạn** | **12 hợp đồng** | Trong vòng 30 ngày |
+
+**2. Xu hướng doanh thu 6 tháng & Tỷ lệ lấp đầy theo tòa nhà**
+
+| Tháng | T6 | T7 | T8 | T9 | T10 | T11 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Doanh thu (tỷ đ)** | 1,95 | 2,05 | 2,12 | 2,20 | 2,29 | 2,48 |
+
+| Tòa nhà | Tòa nhà A | Tòa nhà B | Tòa nhà C | Tòa nhà D |
+| :--- | :---: | :---: | :---: | :---: |
+| **Tỷ lệ lấp đầy** | 95% | 82% | **74%** | 90% |
+
+> **Nhận định gợi ý của AI:** Tòa nhà C có tỷ lệ lấp đầy thấp hơn rõ rệt so với các tòa nhà khác (74%). Cần phân tích thêm mức giá chào thuê, vị trí, tình trạng cơ sở vật chất và hiệu quả tiếp cận khách hàng trước khi quyết định điều chỉnh giá thuê hoặc đầu tư cải tạo.
+
+#### D. Bài thực hành mô phỏng quyết định kinh doanh
+
+Giả sử công ty đang có diện tích văn phòng trống và cân nhắc giảm giá thuê để tăng tỷ lệ lấp đầy. Giám đốc sử dụng AI để xây dựng mô hình phân tích kịch bản trên Excel hoặc công cụ tương tác đơn giản:
+
+| Thông số mô phỏng | Hiện tại | Phương án giảm giá | Chênh lệch / Ghi chú |
+| :--- | :---: | :---: | :--- |
+| Tổng diện tích khai thác | 1.000 m² | 1.000 m² | Giả định minh họa |
+| Đơn giá thuê | 350.000 đ/m²/tháng | 315.000 đ/m²/tháng | Giảm 10% |
+| Tỷ lệ lấp đầy | 75% (750 m²) | 90% (900 m²) | Kỳ vọng tăng 15 điểm % |
+| **Doanh thu / tháng** | **262.500.000 đ** | **283.500.000 đ** | **+21.000.000 đ/tháng** |
+
+- **Điểm hòa vốn doanh thu:** Tỷ lệ lấp đầy tối thiểu để giữ nguyên doanh thu là **83,33%** (75% ÷ 0,9).
+- **Lưu ý phân tích:** Mô hình cơ bản chưa tính chi phí vận hành biến đổi tăng thêm, chi phí môi giới, ưu đãi miễn tiền thuê (*fit-out*) và thuế — học viên sẽ thực hành yêu cầu AI bổ sung các biến số này để đánh giá lợi nhuận ròng thực tế.
+
+Qua bài tập này, học viên hiểu rằng AI có thể tạo công cụ tính toán phục vụ ra quyết định, thay vì chỉ đưa ra lời khuyên chung chung bằng văn bản.
+
+**Sản phẩm cuối buổi:** Dashboard quản trị, bộ KPI, bảng phân tích cơ cấu chi phí công trình/nhà thầu và mô hình mô phỏng các phương án kinh doanh.
+
+---
+
+### Buổi 4. AI Knowledge & Security – Quản trị tri thức và bảo mật dữ liệu doanh nghiệp
+
+- **Phân bổ thời gian:** 45% lý thuyết (81 phút) | 55% thực hành (99 phút)
+- **Tư duy trọng tâm:** Doanh nghiệp không nên sử dụng AI một cách tự phát. AI cần được cung cấp tri thức chuẩn hóa, quản lý quyền truy cập và kiểm soát chặt những dữ liệu được phép đưa vào hệ thống.
+
+#### A. Quản trị tri thức doanh nghiệp
+
+| Khái niệm | Ý nghĩa ứng dụng |
+| :--- | :--- |
+| **Knowledge Base** | Kho tri thức chuẩn hóa của doanh nghiệp |
+| **Context Window** | Phạm vi thông tin AI có thể xử lý trong một lần |
+| **RAG** | Kỹ thuật AI tìm kiếm tài liệu nội bộ trước khi trả lời |
+| **AI Agent** | AI có khả năng sử dụng công cụ để thực hiện nhiệm vụ |
+| **API** | Phương thức kết nối AI với phần mềm khác |
+| **Data Governance** | Quản trị dữ liệu doanh nghiệp |
+| **Prompt Injection** | Nội dung độc hại tìm cách thao túng chỉ dẫn của AI |
+
+#### B. Xây dựng trợ lý AI hiểu doanh nghiệp
+
+```text
+[Nguồn tài liệu chuẩn hóa]
+• Hợp đồng mẫu           • Bảng giá cho thuê        • Quy trình nội bộ
+• Thông tin tòa nhà      • Quy định quản lý         • Chính sách khách thuê
+• Định mức/đơn giá bảo trì tham chiếu
+        │
+        ▼
+[Kho tri thức doanh nghiệp (Knowledge Base)]
+        │
+        ▼
+[Trợ lý AI nội bộ] ──► Trả lời dựa trên tài liệu được cấp quyền & trích dẫn nguồn
+        │
+        ├──► Giám đốc (chính sách, báo cáo, thẩm quyền phê duyệt)
+        ├──► Kinh doanh (bảng giá, khung giảm giá, hợp đồng mẫu)
+        └──► Vận hành / Kỹ thuật (quy trình xử lý sự cố, bảo trì, nhà thầu)
+```
+
+Thực hành xây dựng trợ lý có thể trả lời chính xác các câu hỏi thực tế:
+- Khách thuê muốn chấm dứt hợp đồng trước hạn thì xử lý như thế nào?
+- Chính sách đặt cọc và hoàn trả mặt bằng của công ty là gì?
+- Nhân viên kinh doanh được phép giảm giá trong phạm vi nào?
+- Quy trình xử lý sự cố điện, nước và điều hòa ra sao?
+- Khi khách thuê chậm thanh toán, bộ phận nào chịu trách nhiệm theo từng mốc ngày?
+
+*Yêu cầu bắt buộc:* AI phải dẫn nguồn tài liệu cụ thể và không tự tạo ra quy định chưa tồn tại.
+
+#### C. Bảo mật dữ liệu khi sử dụng AI
+
+Đây là nội dung đặc biệt quan trọng đối với cấp lãnh đạo:
+
+| Phân cấp | Loại dữ liệu | Nguyên tắc sử dụng với AI |
+| :--- | :--- | :--- |
+| **Cấp 1 – Công khai** | Website, brochure, giá niêm yết, thông tin giới thiệu tòa nhà | Có thể sử dụng trên các công cụ AI được doanh nghiệp cho phép. |
+| **Cấp 2 – Nội bộ** | Quy trình, biểu mẫu, báo cáo vận hành, thông tin quản lý thông thường | Chỉ sử dụng trên môi trường/tài khoản AI đã được doanh nghiệp phê duyệt. |
+| **Cấp 3 – Dữ liệu mật** | Hợp đồng khách thuê, **dự toán nội bộ, giá gói thầu, báo giá nhà thầu**, lợi nhuận, bảng lương, thông tin cá nhân (CCCD, thông tin người đại diện) | Yêu cầu phân quyền chặt, ẩn danh thông tin nhạy cảm trước khi xử lý và kiểm soát nơi lưu trữ dữ liệu. |
+| **Cấp 4 – Đặc biệt hạn chế** | Mật khẩu, mã OTP, API Key, khóa bí mật, thông tin truy cập hệ thống | **Tuyệt đối không** đưa trực tiếp vào cuộc trò chuyện với AI. |
+
+Các nội dung quản trị bổ sung:
+- Phân biệt AI cá nhân, AI gói doanh nghiệp (Business/Enterprise) và AI triển khai nội bộ; chính sách lưu trữ và huấn luyện dữ liệu (ví dụ: các gói ChatGPT Business/Enterprise và API mặc định không sử dụng dữ liệu đầu vào để huấn luyện mô hình, nhưng doanh nghiệp vẫn phải kiểm soát phân quyền tài khoản, chính sách lưu giữ dữ liệu và các Add-in của bên thứ ba).
+- **Lưu ý tuân thủ pháp luật tại Việt Nam:** Kiểm soát dữ liệu cá nhân (họ tên, số CCCD, số điện thoại, thông tin người đại diện trên hợp đồng/hồ sơ khách thuê) theo quy định về bảo vệ dữ liệu cá nhân (Nghị định 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân) khi đưa hồ sơ lên công cụ AI.
+
+#### D. Bài thực hành bảo mật
+
+Sử dụng một hợp đồng khách thuê và một bảng báo giá gói thầu có chứa thông tin nhạy cảm để thực hành quy trình: xác định trường cần che → loại bỏ/mã hóa thông tin định danh (tên công ty, CCCD, địa chỉ, tên nhà thầu thành mã giả `NT-A`, `KH-01`) → đưa vào AI kiểm tra/bóc tách → đối chiếu và ráp lại kết quả.
+
+**Sản phẩm cuối buổi:** Một trợ lý AI nội bộ thử nghiệm và bộ quy định sử dụng AI an toàn dành cho doanh nghiệp.
+
+---
+
+### Buổi 5. AI Automation – Tự động hóa quy trình doanh nghiệp
+
+- **Phân bổ thời gian:** 25% lý thuyết (45 phút) | 75% thực hành (135 phút)
+- **Tư duy trọng tâm:** AI chỉ thực sự tạo ra bước nhảy về năng suất khi được tích hợp vào quy trình làm việc hằng ngày, thay vì mỗi lần dùng phải mở ChatGPT và nhập lại câu lệnh thủ công.
+
+#### A. Nội dung lý thuyết
+
+| Khái niệm | Ví dụ thực tế |
+| :--- | :--- |
+| **Trigger** | Nhận được email mới hoặc có file mới tải lên thư mục Drive |
+| **Action** | Lưu tệp đính kèm, ghi dòng mới vào bảng tính |
+| **Condition** | Công nợ vượt quá 15 ngày hoặc đơn giá vượt định mức |
+| **Workflow** | Chuỗi các bước công việc liên kết tự động |
+| **Scheduling** | Tổng hợp báo cáo tự động vào 08:00 mỗi sáng |
+| **AI Classification / Extraction** | Phân loại yêu cầu khách thuê hoặc bóc tách trường dữ liệu từ báo giá PDF |
+| **Human-in-the-loop** | Giám đốc phê duyệt trước khi gửi email/quyết định quan trọng |
+| **Error Handling** | Cơ chế cảnh báo và xử lý khi hệ thống gặp lỗi |
+| **Audit Log** | Nhật ký theo dõi toàn bộ hoạt động của hệ thống |
+
+**Nguyên tắc thiết kế:** Cần phân biệt rõ giữa *tự động hóa theo quy tắc thông thường*, *tự động hóa có tích hợp AI* và *AI Agent*. Những công việc tính toán, đếm ngày hết hạn hay đối chiếu công thức rõ ràng nên xử lý bằng công thức/mã lập trình, không nên dùng AI để tránh tốn chi phí và sai số.
+
+#### B. Giới thiệu công cụ
+
+| Công cụ | Ứng dụng |
+| :--- | :--- |
+| **Power Automate** | Tự động hóa trong hệ sinh thái Microsoft 365 |
+| **n8n** | Xây dựng quy trình tự động linh hoạt, kết nối sâu với AI |
+| **Make** | Tự động hóa bằng giao diện kéo–thả trực quan |
+| **Google Apps Script** | Tự động hóa Gmail, Google Sheets, Google Drive |
+| **OpenAI API / Claude API** | Tích hợp khả năng đọc hiểu, bóc tách của AI vào quy trình |
+| **ChatGPT Agent / Tasks** | Thực hiện các tác vụ định kỳ hoặc nhiều bước có giám sát |
+
+*Nguyên tắc triển khai lớp học:* Không đào tạo dàn trải tất cả công cụ; chọn **01 nền tảng chính** phù hợp hạ tầng thực tế của doanh nghiệp (n8n / Make / Power Automate hoặc Google Apps Script) để học viên trực tiếp xây dựng.
+
+#### C. Thực hành chính tại lớp *(Chọn 01 trong 02 quy trình trọng tâm để hoàn thiện chạy thực tế)*
+
+**Lựa chọn 1 – Tự động cảnh báo hợp đồng và công nợ mỗi sáng**
+
+Hệ thống tự động kiểm tra bảng dữ liệu lúc 08:00 hằng ngày, lọc các hợp đồng sắp hết hạn, khoản công nợ quá hạn và yêu cầu bảo trì tồn đọng; AI tóm tắt thành bản tin quản trị ngắn gửi cho Giám đốc.
+
+> **Minh họa bản tin quản trị tự động (08:00 hằng ngày):**
+> - **03 khách thuê quá hạn thanh toán** — Tổng công nợ: 125 triệu đồng.
+> - **05 hợp đồng sắp hết hạn** — 02 hợp đồng chưa có phương án gia hạn.
+> - **04 yêu cầu bảo trì chưa hoàn tất** — 01 yêu cầu đã vượt thời hạn xử lý.
+> - **Đề xuất ưu tiên hôm nay:** Yêu cầu kế toán xác minh công nợ quá hạn; giao kinh doanh liên hệ 02 khách thuê chưa chốt gia hạn; kiểm tra tiến độ sự cố bảo trì tồn đọng.
+
+**Lựa chọn 2 – Tự động bóc tách báo giá công trình / hóa đơn PDF vào bảng tổng hợp**
+
+```text
+[1] Nhận file báo giá/hóa đơn PDF (qua Email hoặc thả vào thư mục Google Drive)
+        │
+        ▼
+[2] Hệ thống tự động gọi AI bóc tách trường dữ liệu chính
+    (Nhà thầu, Hạng mục, ĐVT, Khối lượng, Đơn giá, Thành tiền, VAT, Thời hạn hiệu lực)
+        │
+        ▼
+[3] Ghi tự động vào Google Sheets tổng hợp & tự chạy công thức kiểm tra phép tính
+        │
+        ▼
+[4] Đánh dấu cảnh báo mục vượt đơn giá định mức & gửi thông báo cho Giám đốc duyệt
+```
+
+#### D. Quy trình mở rộng *(Demo mẫu tại lớp / Bài tập mở rộng sau buổi học)*
+
+- **Quy trình mở rộng 1 – Tự động phân loại và điều phối email khách thuê:**
+  ```text
+  Email khách thuê ──► AI đọc & phân loại ──┬──► Bảo trì    ──► Bộ phận kỹ thuật
+                                            ├──► Thanh toán ──► Bộ phận kế toán
+                                            └──► Hợp đồng   ──► Bộ phận kinh doanh
+                                                    │
+                                                    ▼
+                    Ghi nhận vào bảng theo dõi (Người phụ trách, hạn xử lý, mức ưu tiên)
+                    ──► Thông báo tiến độ ──► Tổng hợp báo cáo cho Giám đốc
+  ```
+- **Quy trình mở rộng 2 – Tự động kiểm tra báo cáo nhân viên định kỳ:** Nhân viên gửi báo cáo → hệ thống tự lưu tệp, chạy bộ tiêu chí kiểm tra từ Buổi 2, tổng hợp điểm bất thường và gửi tóm tắt cho Giám đốc.
+
+**Sản phẩm cuối buổi:** Ít nhất **01 quy trình tự động hóa chạy thực tế**, có nhật ký hoạt động (*Audit Log*), cơ chế xử lý lỗi và bước phê duyệt của con người đối với các hành động quan trọng.
+
+---
+
+### Buổi 6. AI Application – Xây dựng ứng dụng doanh nghiệp bằng AI
+
+- **Phân bổ thời gian:** 15% lý thuyết (27 phút) | 85% thực hành (153 phút)
+- **Tư duy trọng tâm:** Giám đốc không nhất thiết phải trở thành lập trình viên, nhưng cần có khả năng mô tả rõ bài toán nghiệp vụ, thiết kế yêu cầu, dùng AI tạo ứng dụng thử nghiệm, kiểm thử và đánh giá tính khả thi trước khi đưa vào vận hành.
+
+#### A. Nội dung lý thuyết
+
+| Khái niệm | Nội dung cần hiểu |
+| :--- | :--- |
+| **Vibe Coding** | Phát triển phần mềm bằng chỉ dẫn ngôn ngữ tự nhiên với AI |
+| **Frontend** | Giao diện người dùng |
+| **Backend** | Hệ thống xử lý nghiệp vụ |
+| **Database** | Nơi lưu trữ dữ liệu |
+| **API** | Kết nối giữa các hệ thống |
+| **Authentication** | Xác thực danh tính người dùng |
+| **Authorization** | Phân quyền sử dụng theo vai trò |
+| **Deployment** | Triển khai ứng dụng lên môi trường sử dụng |
+| **Testing** | Kiểm thử phần mềm và phát hiện lỗi |
+| **MVP** | Sản phẩm khả dụng tối thiểu có thể đưa vào dùng thử |
+
+#### B. Dự án cuối khóa – Office Management Mini App
+
+Xây dựng một ứng dụng Web App đơn giản quản lý hợp đồng thuê văn phòng và cảnh báo công nợ dành cho Giám đốc.
+
+**Chức năng tối thiểu (MVP):**
+- Thêm mới và chỉnh sửa thông tin hợp đồng.
+- Tra cứu nhanh khách thuê và lọc theo trạng thái (Đang thuê / Sắp hết hạn / Quá hạn thanh toán).
+- Xem chỉ số tổng quan (tổng số hợp đồng, số hợp đồng sắp hết hạn, tình trạng thanh toán).
+
+#### C. Cấu trúc màn hình minh họa ứng dụng cuối khóa
+
+**Thanh điều hướng:** `[ Hợp đồng ]` · `[ Tổng quan ]` · `[ + Thêm mới ]`
+
+**Thẻ thống kê nhanh:** `Tổng hợp đồng: 4` | `Sắp hết hạn: 2` | `Quá hạn TT: 1` | `Bộ lọc: Tất cả trạng thái`
+
+| Mã HĐ | Khách thuê | Phòng | Diện tích | Tiền thuê/tháng | Ngày hết hạn | Trạng thái |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| HD001 | ABC Technology | A-501 | 120 m² | 42 triệu | 20/12/2026 | Sắp hết hạn |
+| HD002 | Minh Anh Group | B-302 | 85 m² | 29,75 triệu | 30/06/2027 | Đang thuê |
+| HD003 | Nova Solutions | A-801 | 150 m² | 52,5 triệu | 15/03/2027 | Quá hạn TT |
+| HD004 | Global Trading | C-201 | 60 m² | 21 triệu | 30/12/2026 | Sắp hết hạn |
+
+*(Trên đây là mô tả cấu trúc giao diện mục tiêu; trong buổi học, học viên sẽ kết nối giao diện này với Google Sheets để lưu trữ và truy xuất dữ liệu thực tế.)*
+
+#### D. Kiến trúc kỹ thuật đề xuất
+
+```text
+[Giao diện Web App (HTML / CSS / JavaScript)]
+        │
+        ▼
+[Google Apps Script]  ──► Xử lý nghiệp vụ, xác thực và phân quyền
+        │
+        ├──► [Google Sheets]  (Lưu trữ dữ liệu hợp đồng, công nợ)
+        ├──► [Google Drive]   (Lưu trữ tài liệu, hợp đồng, báo giá)
+        └──► [AI API]         (Tùy chọn mở rộng: phân tích / tóm tắt)
+```
+
+Google Apps Script phù hợp với mục tiêu đào tạo cho lãnh đạo vì **không cần cài đặt môi trường lập trình phức tạp**, kết nối trực tiếp với Google Sheets, Drive, Gmail và triển khai ứng dụng ngay trên trình duyệt.
+
+AI API là phần mở rộng, không bắt buộc trong phiên bản đầu tiên: ứng dụng có thể được **xây dựng bằng AI** nhưng vận hành ổn định bằng các quy tắc nghiệp vụ thông thường.
+
+#### E. Quy trình phát triển ứng dụng trong buổi học
+
+| Giai đoạn | Thời lượng |
+| :--- | :---: |
+| Giới thiệu kiến trúc ứng dụng | 27 phút |
+| Xác định yêu cầu nghiệp vụ | 15 phút |
+| Thiết kế cấu trúc dữ liệu trên Google Sheets | 15 phút |
+| Sử dụng ChatGPT / Claude tạo mã nguồn | 35 phút |
+| Kết nối dữ liệu và giao diện trên Google Apps Script | 30 phút |
+| Kiểm thử và yêu cầu AI sửa lỗi | 25 phút |
+| Triển khai và đánh giá bảo mật/phân quyền | 33 phút |
+| **Tổng cộng** | **180 phút** |
+
+**Sản phẩm cuối buổi:** Một Web App đơn giản có khả năng lưu trữ và truy xuất dữ liệu thật, được triển khai thử nghiệm với quyền truy cập giới hạn. Để đảm bảo hoàn thành trong 3 giờ, giảng viên sẽ chuẩn bị trước tài khoản, dữ liệu mẫu và bộ mã khung cơ bản.
+
+---
+
+## 4. Bộ công cụ sử dụng trong toàn khóa
+
+Thay vì giới thiệu dàn trải hàng chục phần mềm AI, chương trình lựa chọn một bộ công cụ nhất quán:
+
+| Công cụ | Vai trò | Buổi áp dụng |
+| :--- | :--- | :---: |
+| **ChatGPT** *(kèm tính năng phân tích dữ liệu / Python)* | Bóc tách tài liệu dài, kiểm tra, phân tích dữ liệu, sinh mã | 1–6 |
+| **Claude** | Kiểm tra chéo, bóc tách hợp đồng/hồ sơ thầu, tạo giao diện & lập trình | 1–6 |
+| **Excel và Word** | Chuẩn hóa dữ liệu, đối chiếu công thức BOQ/báo giá, xử lý văn bản | 1–3 |
+| **NotebookLM hoặc trợ lý AI tùy chỉnh** | Quản trị kho tri thức doanh nghiệp | 4 |
+| **Google Drive hoặc SharePoint** | Lưu trữ và phân quyền tài liệu | 4–6 |
+| **n8n / Make / Power Automate** *(chọn 1 nền tảng chính)* | Tự động hóa quy trình vận hành & bóc tách tài liệu | 5 |
+| **Google Sheets** | Cơ sở dữ liệu thử nghiệm | 5–6 |
+| **Google Apps Script** | Xây dựng và triển khai Web App trực tiếp trên trình duyệt | 6 |
+
+- **Lưu ý hạ tầng Microsoft 365:** Nếu doanh nghiệp đang sử dụng Microsoft 365 làm nền tảng chính, chương trình sẽ điều chỉnh từ Google Sheets / Apps Script sang **SharePoint Lists, Power Automate và Power Apps** để tận dụng hạ tầng hiện hữu.
+- **Công cụ tham khảo nâng cao:** Các công cụ lập trình tự động như *Codex* hoặc *Claude Code* có thể được giới thiệu nhanh ở cuối Buổi 6 để Giám đốc nắm xu hướng khi giao việc cho đội ngũ IT, không bắt buộc cài đặt trong lớp.
+
+---
+
+## 5. Dự án xuyên suốt thay vì sáu bài học rời rạc
+
+Mỗi buổi học là một bước phát triển nối tiếp của cùng một hệ thống quản trị doanh nghiệp thu nhỏ:
+
+1. **Buổi 1 – Nền tảng thao tác AI trên văn phòng:** Làm chủ cách tương tác với AI trong Word, Excel để tạo đà chuẩn hóa dữ liệu từ Buổi 2.
+2. **Buổi 2 – Bóc tách và kiểm soát dữ liệu:** Chuẩn hóa bộ dữ liệu hợp đồng, khách thuê, công nợ và **bóc tách báo giá công trình / hồ sơ đấu thầu** kèm bộ tiêu chí phát hiện sai sót.
+3. **Buổi 3 – Phân tích và ra quyết định:** Xây dựng Dashboard quản trị, phân tích cơ cấu chi phí công trình/nhà thầu và mô hình đánh giá hiệu quả cho thuê.
+4. **Buổi 4 – Quản trị tri thức và bảo mật:** Phân quyền truy cập, bảo vệ dữ liệu mật/dữ liệu cá nhân, chuẩn hóa tài liệu và xây dựng trợ lý AI nội bộ.
+5. **Buổi 5 – Tự động hóa vận hành:** Thiết lập hệ thống cảnh báo hợp đồng–công nợ định kỳ hoặc tự động hóa bóc tách báo giá/hóa đơn vào bảng theo dõi.
+6. **Buổi 6 – Phát triển ứng dụng:** Đưa dữ liệu, tiêu chí và quy trình đã xây dựng vào một Web App quản trị thống nhất.
+
+---
+
+## 6. Tiêu chí đánh giá hiệu quả sau đào tạo
+
+| Tiêu chí | Trọng số |
+| :--- | :---: |
+| Hiểu đúng khả năng và giới hạn của AI | 10% |
+| Khả năng bóc tách tài liệu, kiểm tra và phát hiện sai sót | 20% |
+| Khả năng phân tích dữ liệu và hỗ trợ ra quyết định | 20% |
+| Khả năng kiểm soát bảo mật và quản trị tri thức | 15% |
+| Khả năng xây dựng quy trình tự động hóa | 20% |
+| Khả năng định nghĩa bài toán và xây dựng ứng dụng bằng AI | 15% |
+| **Tổng cộng** | **100%** |
+
+Ngoài đánh giá năng lực thực hành, doanh nghiệp nên đo lường các chỉ tiêu vận hành thực tế trước và sau khóa học: thời gian bóc tách và so sánh một bộ báo giá công trình, thời gian rà soát hợp đồng, thời gian tổng hợp báo cáo quản trị, tỷ lệ phát hiện sai sót và số thao tác thủ công được loại bỏ. *(Không đặt cam kết một con số phần trăm tiết kiệm cố định trước khi đo đạc quy trình hiện tại của doanh nghiệp.)*
+
+---
+
+## 7. Thông tin tổng quan chương trình đề xuất
+
+**AI FOR EXECUTIVES – ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG QUẢN TRỊ, KIỂM SOÁT VÀ TỰ ĐỘNG HÓA DOANH NGHIỆP**  
+*Chương trình đào tạo chuyên biệt dành cho lãnh đạo doanh nghiệp kinh doanh và cho thuê văn phòng.*
+
+| Thông số | Nội dung |
+| :--- | :--- |
+| **Đối tượng** | Giám đốc, Ban lãnh đạo doanh nghiệp |
+| **Thời lượng** | 6 buổi – 18 giờ *(có thể mở rộng 7 buổi nếu đi sâu hồ sơ đấu thầu/BOQ)* |
+| **Phương pháp** | 30% lý thuyết, 70% thực hành |
+| **Hình thức** | Đào tạo theo tình huống thực tế và dự án xuyên suốt |
+| **Yêu cầu đầu vào** | Không bắt buộc biết lập trình |
+| **Đầu ra** | Bộ công cụ bóc tách & kiểm soát bằng AI, trợ lý tri thức nội bộ, quy trình tự động hóa và 01 Web App thử nghiệm |
+
+**Lưu ý về phạm vi thiết kế:** Chương trình được thiết kế dựa trên giả định mỗi buổi kéo dài 3 giờ, học viên không có nền tảng lập trình chuyên sâu và doanh nghiệp chưa có hệ thống AI nội bộ hoàn chỉnh. Nền tảng công cụ (Google Workspace hay Microsoft 365), dữ liệu thực hành và phạm vi ứng dụng sẽ được khảo sát và điều chỉnh sát với hạ tầng thực tế của công ty trước khi triển khai Buổi 2.
+
+Điểm quan trọng nhất của chương trình không phải là sau 6 buổi Giám đốc biết dùng thêm bao nhiêu phần mềm AI, mà là hình thành được năng lực **nhận diện bài toán, bóc tách và kiểm soát chất lượng thông tin, tổ chức dữ liệu, thiết kế quy trình tự động hóa và chuyển một yêu cầu quản trị thành giải pháp công nghệ có thể sử dụng được.**

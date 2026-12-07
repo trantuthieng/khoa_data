@@ -1,0 +1,1159 @@
+{
+ "no": 5,
+ "title": "Buổi 5 – Tự động hóa quy trình vận hành",
+ "short": "Tự động hóa quy trình",
+ "sections": [
+  {
+   "title": "Mở đầu & Tư duy Tự động hóa đúng cách",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<strong>Phân bổ thời gian:</strong> 25% lý thuyết (45 phút) | 75% thực hành (135 phút).",
+     "plain": "Phân bổ thời gian: 25% lý thuyết (45 phút) | 75% thực hành (135 phút)."
+    },
+    {
+     "t": "quote",
+     "html": "<strong>Tư duy trọng tâm:</strong> AI chỉ thực sự tạo ra sự thay đổi lớn về năng suất khi được tích hợp vào quy trình vận hành hằng ngày, thay vì mỗi sáng người dùng phải mở ChatGPT và nhập lại câu lệnh thủ công.",
+     "plain": "Tư duy trọng tâm: AI chỉ thực sự tạo ra sự thay đổi lớn về năng suất khi được tích hợp vào quy trình vận hành hằng ngày, thay vì mỗi sáng người dùng phải mở ChatGPT và nhập lại câu lệnh thủ công."
+    },
+    {
+     "t": "activity",
+     "id": "ex05-opening",
+     "title": "Câu hỏi mở đầu buổi học",
+     "inline": true,
+     "questions": [
+      "Công việc nào lặp đi lặp lại hằng ngày hoặc hằng tuần khiến bạn hoặc nhân viên phải mở nhiều file Excel/Email để gom số liệu thủ công?",
+      "Nếu một quy trình tự động chạy vào 08:00 mỗi sáng giúp bạn, bạn muốn nhận thông tin gì đầu tiên trên điện thoại?"
+     ]
+    },
+    {
+     "t": "figure",
+     "html": "<svg class=\"dg\" viewBox=\"0 0 720 186\" role=\"img\" aria-label=\"Phân biệt ba mức độ tự động hóa trong doanh nghiệp\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-auto-3-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-auto-3-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-auto-3-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-auto-3-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-auto-3-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"10\" y=\"10\" width=\"224\" height=\"46\" rx=\"8\" class=\"r-ok\"/><text x=\"122.0\" y=\"29.1\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">1. Quy tắc thuần</text><text x=\"122.0\" y=\"45.6\" font-size=\"11.0\" text-anchor=\"middle\">If–Then / Công thức</text><rect x=\"10\" y=\"64\" width=\"224\" height=\"52\" rx=\"8\" class=\"box\"/><text x=\"122.0\" y=\"86.4\" font-size=\"11.5\" text-anchor=\"middle\">Đếm ngày hết hạn HĐ</text><text x=\"122.0\" y=\"101.6\" font-size=\"10.0\" text-anchor=\"middle\">Cộng tổng công nợ</text><rect x=\"10\" y=\"124\" width=\"224\" height=\"50\" rx=\"8\" class=\"box\"/><text x=\"122.0\" y=\"145.4\" font-size=\"11.5\" text-anchor=\"middle\">Nhanh, chính xác 100%</text><text x=\"122.0\" y=\"160.6\" font-size=\"10.0\" text-anchor=\"middle\">Không cần gọi AI</text><rect x=\"248\" y=\"10\" width=\"224\" height=\"46\" rx=\"8\" class=\"r-brand\"/><text x=\"360.0\" y=\"29.1\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">2. AI Automation</text><text x=\"360.0\" y=\"45.6\" font-size=\"11.0\" text-anchor=\"middle\">Workflow cố định + bước AI</text><rect x=\"248\" y=\"64\" width=\"224\" height=\"52\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"86.4\" font-size=\"11.5\" text-anchor=\"middle\">Nhận PDF báo giá → AI</text><text x=\"360.0\" y=\"101.6\" font-size=\"10.0\" text-anchor=\"middle\">bóc tách → ghi Google Sheets</text><rect x=\"248\" y=\"124\" width=\"224\" height=\"50\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"145.4\" font-size=\"11.5\" text-anchor=\"middle\">Ổn định, có Audit Log</text><text x=\"360.0\" y=\"160.6\" font-size=\"10.0\" text-anchor=\"middle\">Khuyên dùng cho SME</text><rect x=\"486\" y=\"10\" width=\"224\" height=\"46\" rx=\"8\" class=\"r-acc\"/><text x=\"598.0\" y=\"29.1\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">3. AI Agent</text><text x=\"598.0\" y=\"45.6\" font-size=\"11.0\" text-anchor=\"middle\">Tự lập kế hoạch &amp; chọn tool</text><rect x=\"486\" y=\"64\" width=\"224\" height=\"52\" rx=\"8\" class=\"box\"/><text x=\"598.0\" y=\"86.4\" font-size=\"11.5\" text-anchor=\"middle\">Tự tra cứu nhiều nguồn</text><text x=\"598.0\" y=\"101.6\" font-size=\"10.0\" text-anchor=\"middle\">và điều phối tác vụ phức tạp</text><rect x=\"486\" y=\"124\" width=\"224\" height=\"50\" rx=\"8\" class=\"box\"/><text x=\"598.0\" y=\"145.4\" font-size=\"11.5\" text-anchor=\"middle\">Linh hoạt nhưng cần</text><text x=\"598.0\" y=\"160.6\" font-size=\"10.0\" text-anchor=\"middle\">Human-in-the-loop chặt</text></svg>",
+     "caption": "Chọn đúng mức độ tự động hóa: Quy tắc thuần cho tính toán — AI Automation cho đọc hiểu/bóc tách",
+     "plain": "Chọn đúng mức độ tự động hóa: Quy tắc thuần cho tính toán — AI Automation cho đọc hiểu/bóc tách"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Khái niệm",
+        "plain": "Khái niệm"
+       },
+       {
+        "html": "Ví dụ thực tế tại An Phát Office",
+        "plain": "Ví dụ thực tế tại An Phát Office"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Trigger</strong>",
+        "plain": "Trigger"
+       },
+       {
+        "html": "08:00 hằng ngày hoặc khi nhận email đính kèm file báo giá PDF mới.",
+        "plain": "08:00 hằng ngày hoặc khi nhận email đính kèm file báo giá PDF mới."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Action</strong>",
+        "plain": "Action"
+       },
+       {
+        "html": "Lưu tệp đính kèm vào Google Drive, ghi dòng mới vào Google Sheets.",
+        "plain": "Lưu tệp đính kèm vào Google Drive, ghi dòng mới vào Google Sheets."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Condition</strong>",
+        "plain": "Condition"
+       },
+       {
+        "html": "Công nợ quá hạn > 15 ngày hoặc đơn giá vượt định mức > 15%.",
+        "plain": "Công nợ quá hạn > 15 ngày hoặc đơn giá vượt định mức > 15%."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Workflow</strong>",
+        "plain": "Workflow"
+       },
+       {
+        "html": "Chuỗi các bước nối tiếp nhau chạy tự động từ đầu vào đến báo cáo.",
+        "plain": "Chuỗi các bước nối tiếp nhau chạy tự động từ đầu vào đến báo cáo."
+       }
+      ],
+      [
+       {
+        "html": "<strong>AI Classification / Extraction</strong>",
+        "plain": "AI Classification / Extraction"
+       },
+       {
+        "html": "Phân loại email khách thuê (Bảo trì/Thanh toán/Hợp đồng) hoặc bóc tách bảng báo giá PDF.",
+        "plain": "Phân loại email khách thuê (Bảo trì/Thanh toán/Hợp đồng) hoặc bóc tách bảng báo giá PDF."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Human-in-the-loop</strong>",
+        "plain": "Human-in-the-loop"
+       },
+       {
+        "html": "Giám đốc duyệt đề xuất xử lý trước khi gửi ra ngoài.",
+        "plain": "Giám đốc duyệt đề xuất xử lý trước khi gửi ra ngoài."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Error Handling & Audit Log</strong>",
+        "plain": "Error Handling & Audit Log"
+       },
+       {
+        "html": "Cảnh báo ngay khi luồng gặp lỗi và lưu nhật ký toàn bộ lịch sử chạy.",
+        "plain": "Cảnh báo ngay khi luồng gặp lỗi và lưu nhật ký toàn bộ lịch sử chạy."
+       }
+      ]
+     ]
+    },
+    {
+     "t": "activity",
+     "id": "ex05-check",
+     "title": "Kiểm tra nhanh Buổi 5",
+     "inline": false
+    }
+   ],
+   "id": "s0"
+  },
+  {
+   "title": "A. Công cụ & Mô hình Luồng Tự động hóa",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Công cụ",
+        "plain": "Công cụ"
+       },
+       {
+        "html": "Thế mạnh ứng dụng",
+        "plain": "Thế mạnh ứng dụng"
+       },
+       {
+        "html": "Gợi ý lựa chọn",
+        "plain": "Gợi ý lựa chọn"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Power Automate</strong>",
+        "plain": "Power Automate"
+       },
+       {
+        "html": "Tự động hóa trọn bộ trong hệ sinh thái Microsoft 365 (Outlook, SharePoint, Teams)",
+        "plain": "Tự động hóa trọn bộ trong hệ sinh thái Microsoft 365 (Outlook, SharePoint, Teams)"
+       },
+       {
+        "html": "Chọn nếu công ty dùng M365",
+        "plain": "Chọn nếu công ty dùng M365"
+       }
+      ],
+      [
+       {
+        "html": "<strong>n8n</strong>",
+        "plain": "n8n"
+       },
+       {
+        "html": "Xây dựng workflow linh hoạt, tích hợp sâu API AI và kiểm soát dữ liệu tốt",
+        "plain": "Xây dựng workflow linh hoạt, tích hợp sâu API AI và kiểm soát dữ liệu tốt"
+       },
+       {
+        "html": "Chọn nếu muốn mở rộng dài hạn",
+        "plain": "Chọn nếu muốn mở rộng dài hạn"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Make</strong>",
+        "plain": "Make"
+       },
+       {
+        "html": "Giao diện kéo–thả trực quan, dễ học nhanh trong 1 buổi",
+        "plain": "Giao diện kéo–thả trực quan, dễ học nhanh trong 1 buổi"
+       },
+       {
+        "html": "Chọn nếu ưu tiên thao tác trực quan",
+        "plain": "Chọn nếu ưu tiên thao tác trực quan"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Google Apps Script</strong>",
+        "plain": "Google Apps Script"
+       },
+       {
+        "html": "Tự động hóa Gmail, Sheets, Drive hoàn toàn miễn phí không cần bên thứ ba",
+        "plain": "Tự động hóa Gmail, Sheets, Drive hoàn toàn miễn phí không cần bên thứ ba"
+       },
+       {
+        "html": "Chọn nếu công ty dùng Google Workspace",
+        "plain": "Chọn nếu công ty dùng Google Workspace"
+       }
+      ],
+      [
+       {
+        "html": "<strong>OpenAI API / Claude API</strong>",
+        "plain": "OpenAI API / Claude API"
+       },
+       {
+        "html": "Gắn bước đọc hiểu/bóc tách AI vào bất kỳ nền tảng nào ở trên",
+        "plain": "Gắn bước đọc hiểu/bóc tách AI vào bất kỳ nền tảng nào ở trên"
+       },
+       {
+        "html": "Dùng kết hợp",
+        "plain": "Dùng kết hợp"
+       }
+      ],
+      [
+       {
+        "html": "<strong>ChatGPT Agent / Tasks</strong>",
+        "plain": "ChatGPT Agent / Tasks"
+       },
+       {
+        "html": "Chạy tác vụ định kỳ hoặc nhiều bước có giám sát trực tiếp",
+        "plain": "Chạy tác vụ định kỳ hoặc nhiều bước có giám sát trực tiếp"
+       },
+       {
+        "html": "Phù hợp cho tác vụ cá nhân lãnh đạo",
+        "plain": "Phù hợp cho tác vụ cá nhân lãnh đạo"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<strong>Nguyên tắc lớp học:</strong> Không học dàn trải cả 6 công cụ — lớp chốt <strong>01 nền tảng chính</strong> phù hợp hạ tầng doanh nghiệp để dựng hoàn chỉnh ít nhất 1 quy trình chạy thực tế.",
+     "plain": "Nguyên tắc lớp học: Không học dàn trải cả 6 công cụ — lớp chốt 01 nền tảng chính phù hợp hạ tầng doanh nghiệp để dựng hoàn chỉnh ít nhất 1 quy trình chạy thực tế.",
+     "callout": "apply"
+    },
+    {
+     "t": "widget",
+     "name": "flow",
+     "spec": {
+      "label": "Quy trình tự động hóa kết hợp Quy tắc thuần + AI + Human-in-the-loop",
+      "w": 668,
+      "h": 142,
+      "nodes": [
+       {
+        "id": "trig",
+        "x": 10,
+        "y": 34,
+        "w": 128,
+        "h": 68,
+        "t": [
+         "Trigger",
+         "File PDF mới /",
+         "Lịch 08:00 sáng"
+        ],
+        "k": "note"
+       },
+       {
+        "id": "ai",
+        "x": 172,
+        "y": 34,
+        "w": 134,
+        "h": 68,
+        "t": [
+         "AI Extraction",
+         "Bóc tách hoặc",
+         "tóm tắt vấn đề"
+        ],
+        "k": "brand"
+       },
+       {
+        "id": "rule",
+        "x": 340,
+        "y": 34,
+        "w": 134,
+        "h": 68,
+        "t": [
+         "Rule & Sheet",
+         "Ghi Sheets, kiểm",
+         "phép tính & hạn"
+        ],
+        "k": "acc"
+       },
+       {
+        "id": "hitl",
+        "x": 508,
+        "y": 34,
+        "w": 146,
+        "h": 68,
+        "t": [
+         "Human-in-the-loop",
+         "Cảnh báo & chờ",
+         "Giám đốc duyệt"
+        ],
+        "k": "ok"
+       }
+      ],
+      "edges": [
+       {
+        "id": "e1",
+        "a": "trig",
+        "b": "ai"
+       },
+       {
+        "id": "e2",
+        "a": "ai",
+        "b": "rule"
+       },
+       {
+        "id": "e3",
+        "a": "rule",
+        "b": "hitl"
+       }
+      ],
+      "scenarios": [
+       {
+        "name": "Tự động bóc tách báo giá PDF vào Google Sheets",
+        "intro": "Nhà thầu gửi báo giá bảo trì điều hòa qua email → hệ thống tự bóc tách, đối chiếu đơn giá định mức và cảnh báo.",
+        "steps": [
+         {
+          "s": "Trigger",
+          "t": "Nhận email đính kèm báo giá PDF vào thư mục Drive",
+          "on": [
+           "trig"
+          ],
+          "go": [],
+          "x": "Quy trình tự kích hoạt mà nhân viên không phải mở ChatGPT copy–paste."
+         },
+         {
+          "s": "AI bóc tách",
+          "t": "Gọi API trích xuất JSON chuẩn các trường báo giá",
+          "on": [
+           "ai"
+          ],
+          "go": [
+           "e1"
+          ],
+          "x": "Tách: Nhà thầu, Hạng mục, ĐVT, KL, Đơn giá, Thành tiền, VAT, Hiệu lực.",
+          "msg": "JSON chuẩn 8 trường"
+         },
+         {
+          "s": "Kiểm tra bằng công thức",
+          "t": "Ghi dòng mới vào Google Sheets & so với đơn giá định mức",
+          "on": [
+           "rule"
+          ],
+          "go": [
+           "e2"
+          ],
+          "x": "Công thức Sheets tự tính lại Thành tiền và phát hiện đơn giá vệ sinh chiller cao hơn định mức 22%.",
+          "msg": "Cảnh báo +22%",
+          "tag": {
+           "rule": "Vượt định mức!"
+          },
+          "tone": {
+           "rule": "bad"
+          }
+         },
+         {
+          "s": "Trình Giám đốc",
+          "t": "Gửi tin nhắn tóm tắt + link dòng Sheets & Audit Log",
+          "on": [
+           "hitl"
+          ],
+          "go": [
+           "e3"
+          ],
+          "x": "Hệ thống KHÔNG tự duyệt hay tự gửi phản hồi nhà thầu; Giám đốc xem cảnh báo rồi quyết định.",
+          "msg": "Chờ phê duyệt",
+          "tone": {
+           "hitl": "ok"
+          }
+         }
+        ]
+       },
+       {
+        "name": "Bản tin quản trị 08:00 sáng tự động",
+        "intro": "Mỗi sáng 08:00 hệ thống tự quét bảng hợp đồng–công nợ và gửi tóm tắt ưu tiên cho Giám đốc.",
+        "steps": [
+         {
+          "s": "Lịch chạy (Schedule)",
+          "t": "Kích hoạt tự động lúc 08:00 thứ Hai–thứ Bảy",
+          "on": [
+           "trig"
+          ],
+          "go": [],
+          "x": "Đọc file danh_sach_hop_dong_cong_no trên Google Sheets."
+         },
+         {
+          "s": "Lọc bằng quy tắc",
+          "t": "Code/công thức lọc chính xác 03 quá hạn & 05 sắp hết hạn",
+          "on": [
+           "rule"
+          ],
+          "go": [
+           "e1",
+           "e2"
+          ],
+          "x": "Đếm ngày và cộng tổng 125 triệu bằng quy tắc thuần — chính xác 100%, không để AI tự cộng.",
+          "msg": "3 quá hạn · 125 tr",
+          "tone": {
+           "rule": "acc"
+          }
+         },
+         {
+          "s": "AI tóm tắt ưu tiên",
+          "t": "AI tổng hợp 3 đầu việc hành động ngắn gọn trong 5 dòng",
+          "on": [
+           "ai"
+          ],
+          "go": [
+           "e2"
+          ],
+          "x": "Đề xuất: Kế toán xác minh 125 tr; Kinh doanh chốt gia hạn HD001 & HD004; Kỹ thuật xử lý bảo trì quá hạn.",
+          "msg": "Bản tin 5 dòng"
+         },
+         {
+          "s": "Gửi Giám đốc",
+          "t": "Gửi qua Email/Zalo/Slack lúc 08:00 kèm Audit Log",
+          "on": [
+           "hitl"
+          ],
+          "go": [
+           "e3"
+          ],
+          "x": "Nếu lỗi đọc dữ liệu, Error Handling tự gửi cảnh báo kỹ thuật thay vì gửi báo cáo trống.",
+          "msg": "Sẵn sàng lúc 08:00",
+          "tone": {
+           "hitl": "ok"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "caption": "Xem 2 luồng tự động hóa trọng tâm: Tự động bóc tách báo giá PDF và Bản tin cảnh báo 08:00 sáng",
+     "plain": "Xem 2 luồng tự động hóa trọng tâm: Tự động bóc tách báo giá PDF và Bản tin cảnh báo 08:00 sáng"
+    }
+   ],
+   "id": "s1"
+  },
+  {
+   "title": "B. Thực hành chính tại lớp (Chọn 01 trong 02 quy trình trọng tâm)",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Để đảm bảo hoàn thành trọn vẹn một quy trình <strong>thực sự chạy được</strong> trong 135 phút thực hành, học viên chọn 1 trong 2 bài toán cốt lõi dưới đây:",
+     "plain": "Để đảm bảo hoàn thành trọn vẹn một quy trình thực sự chạy được trong 135 phút thực hành, học viên chọn 1 trong 2 bài toán cốt lõi dưới đây:"
+    },
+    {
+     "t": "h3",
+     "text": "🛠 Làm ngay (65 phút) – Lựa chọn 1 – Bản tin quản trị cảnh báo hợp đồng & công nợ lúc 08:00 sáng"
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "html": "<a href=\"/static/labs/exec/danh_sach_hop_dong_cong_no.csv\" download>danh_sach_hop_dong_cong_no.csv</a> – Bảng theo dõi 8 hợp đồng, công nợ quá hạn & lịch hết hạn (khớp bản tin tự động 08:00 Buổi 5)",
+       "level": 0,
+       "plain": "danh_sach_hop_dong_cong_no.csv – Bảng theo dõi 8 hợp đồng, công nợ quá hạn & lịch hết hạn (khớp bản tin tự động 08:00 Buổi 5)"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "ordered": true,
+     "items": [
+      {
+       "html": "Tải file <code>danh_sach_hop_dong_cong_no.csv</code> và nhập lên một trang tính <strong>Google Sheets</strong> (hoặc SharePoint List).",
+       "level": 0,
+       "plain": "Tải file danh_sach_hop_dong_cong_no.csv và nhập lên một trang tính Google Sheets (hoặc SharePoint List)."
+      },
+      {
+       "html": "Thiết lập Trigger chạy theo lịch (Schedule 08:00) → đọc toàn bộ danh sách 8 hợp đồng.",
+       "level": 0,
+       "plain": "Thiết lập Trigger chạy theo lịch (Schedule 08:00) → đọc toàn bộ danh sách 8 hợp đồng."
+      },
+      {
+       "html": "Dùng bước <strong>Quy tắc thuần (Filter / Code)</strong> để lọc ra đúng: các dòng có <code>SoNgayQuaHan &gt; 0</code> (tính tổng tiền) và các dòng <code>TrangThai == 'Sắp hết hạn'</code>.",
+       "level": 0,
+       "plain": "Dùng bước Quy tắc thuần (Filter / Code) để lọc ra đúng: các dòng có SoNgayQuaHan &gt; 0 (tính tổng tiền) và các dòng TrangThai == 'Sắp hết hạn'."
+      },
+      {
+       "html": "Chuyển danh sách đã lọc sang bước <strong>AI tóm tắt</strong> thành bản tin 5 dòng ưu tiên hành động cho Giám đốc, gửi vào Email/Slack/Zalo và ghi 1 dòng vào tab <code>AuditLog</code>.",
+       "level": 0,
+       "plain": "Chuyển danh sách đã lọc sang bước AI tóm tắt thành bản tin 5 dòng ưu tiên hành động cho Giám đốc, gửi vào Email/Slack/Zalo và ghi 1 dòng vào tab AuditLog."
+      }
+     ]
+    },
+    {
+     "t": "code",
+     "text": "Dựa trên danh sách hợp đồng đã được hệ thống lọc sẵn dưới đây (không tự tính lại tổng):\n{{danh_sach_da_loc}}\n\nHãy soạn Bản tin quản trị 08:00 ngắn gọn tối đa 120 từ cho Giám đốc gồm:\n1. Số khách quá hạn thanh toán & tổng công nợ.\n2. Số hợp đồng sắp hết hạn (nêu rõ mã HĐ nào chưa có phương án gia hạn).\n3. Đề xuất 3 đầu việc ưu tiên hôm nay theo từng bộ phận (Kế toán / Kinh doanh)."
+    },
+    {
+     "t": "details",
+     "title": "Kết quả chuẩn cần đạt (làm xong rồi mới mở đối chiếu)",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Hệ thống lọc chính xác 03 khách quá hạn thanh toán (HD003 Nova Solutions 52,5 tr; HD005 Đông Á 45,5 tr; HD006 Việt Nhật 27,0 tr → Tổng = 125,0 triệu đ) và 05 hợp đồng sắp hết hạn (trong đó 02 hợp đồng chưa có phương án gia hạn là HD001 ABC Technology và HD004 Global Trading).",
+       "plain": "Hệ thống lọc chính xác 03 khách quá hạn thanh toán (HD003 Nova Solutions 52,5 tr; HD005 Đông Á 45,5 tr; HD006 Việt Nhật 27,0 tr → Tổng = 125,0 triệu đ) và 05 hợp đồng sắp hết hạn (trong đó 02 hợp đồng chưa có phương án gia hạn là HD001 ABC Technology và HD004 Global Trading)."
+      }
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "🛠 Làm ngay (65 phút) – Lựa chọn 2 – Tự động bóc tách báo giá công trình vào Google Sheets & cảnh báo vượt giá"
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "html": "<a href=\"/static/labs/exec/bao_gia_nha_thau_A_minh_quan.txt\" download>bao_gia_nha_thau_A_minh_quan.txt</a> – Báo giá gói cải tạo Tầng 5 – Nhà thầu Minh Quân (cài lỗi nhân dòng #4, chưa VAT, chưa vận chuyển phế thải)",
+       "level": 0,
+       "plain": "bao_gia_nha_thau_A_minh_quan.txt – Báo giá gói cải tạo Tầng 5 – Nhà thầu Minh Quân (cài lỗi nhân dòng #4, chưa VAT, chưa vận chuyển phế thải)"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "ordered": true,
+     "items": [
+      {
+       "html": "Tạo 1 thư mục Google Drive tên <code>BaoGia_ChoDuyet</code> và 1 Google Sheet có 8 cột BOQ chuẩn + 1 cột công thức <code>=E2*F2-G2</code> kiểm tra lệch tiền.",
+       "level": 0,
+       "plain": "Tạo 1 thư mục Google Drive tên BaoGia_ChoDuyet và 1 Google Sheet có 8 cột BOQ chuẩn + 1 cột công thức =E2*F2-G2 kiểm tra lệch tiền."
+      },
+      {
+       "html": "Thiết lập Trigger: khi có file báo giá mới tải vào thư mục (dùng thử file <code>bao_gia_nha_thau_A_minh_quan.txt</code>).",
+       "level": 0,
+       "plain": "Thiết lập Trigger: khi có file báo giá mới tải vào thư mục (dùng thử file bao_gia_nha_thau_A_minh_quan.txt)."
+      },
+      {
+       "html": "Gọi bước AI (OpenAI/Claude) ép xuất JSON danh sách hạng mục → ghi tự động từng dòng vào Google Sheets.",
+       "level": 0,
+       "plain": "Gọi bước AI (OpenAI/Claude) ép xuất JSON danh sách hạng mục → ghi tự động từng dòng vào Google Sheets."
+      },
+      {
+       "html": "Thiết lập bước Condition: nếu cột lệch phép tính ≠ 0 hoặc tổng giá vượt ngân sách 550 triệu → gửi cảnh báo tới Giám đốc phê duyệt (Human-in-the-loop).",
+       "level": 0,
+       "plain": "Thiết lập bước Condition: nếu cột lệch phép tính ≠ 0 hoặc tổng giá vượt ngân sách 550 triệu → gửi cảnh báo tới Giám đốc phê duyệt (Human-in-the-loop)."
+      }
+     ]
+    },
+    {
+     "t": "details",
+     "title": "Kết quả chuẩn cần đạt (làm xong rồi mới mở đối chiếu)",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Ngay khi thả file báo giá Minh Quân vào thư mục Drive, bảng Google Sheets tự động điền đủ 8 dòng hạng mục và cột công thức lập tức đánh dấu đỏ dòng #4 (Sàn thảm tấm) lệch +10.000.000 đ, gửi cảnh báo cho Giám đốc mà không cần thao tác copy–paste thủ công.",
+       "plain": "Ngay khi thả file báo giá Minh Quân vào thư mục Drive, bảng Google Sheets tự động điền đủ 8 dòng hạng mục và cột công thức lập tức đánh dấu đỏ dòng #4 (Sàn thảm tấm) lệch +10.000.000 đ, gửi cảnh báo cho Giám đốc mà không cần thao tác copy–paste thủ công."
+      }
+     ]
+    }
+   ],
+   "id": "s2"
+  },
+  {
+   "title": "C. Quy trình mở rộng (Demo mẫu / Bài tập sau buổi học)",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Sau khi hoàn thành quy trình chính trên lớp, học viên có thể nhân bản kiến trúc tương tự cho 2 bài toán mở rộng:",
+     "plain": "Sau khi hoàn thành quy trình chính trên lớp, học viên có thể nhân bản kiến trúc tương tự cho 2 bài toán mở rộng:"
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "html": "<strong>Mở rộng 1 – Tự động phân loại & điều phối Email khách thuê:</strong> Nhận email → AI phân loại 3 nhóm (Bảo trì → Kỹ thuật; Thanh toán → Kế toán; Hợp đồng → Kinh doanh), đánh dấu mức ưu tiên khẩn cấp (vd: sự cố thang máy, chảy nước điều hòa) và ghi vào bảng theo dõi. Dùng file <code>email_khach_thue_mau.txt</code> (6 email mẫu) để kiểm thử độ chính xác phân loại.",
+       "level": 0,
+       "plain": "Mở rộng 1 – Tự động phân loại & điều phối Email khách thuê: Nhận email → AI phân loại 3 nhóm (Bảo trì → Kỹ thuật; Thanh toán → Kế toán; Hợp đồng → Kinh doanh), đánh dấu mức ưu tiên khẩn cấp (vd: sự cố thang máy, chảy nước điều hòa) và ghi vào bảng theo dõi. Dùng file email_khach_thue_mau.txt (6 email mẫu) để kiểm thử độ chính xác phân loại."
+      },
+      {
+       "html": "<strong>Mở rộng 2 – Tự động kiểm tra báo cáo nhân viên định kỳ:</strong> Nhân viên gửi báo cáo → hệ thống tự lưu tệp vào Drive, chạy bộ Prompt kiểm soát nội bộ từ Buổi 2 và gửi bảng tóm tắt điểm bất thường cho Giám đốc.",
+       "level": 0,
+       "plain": "Mở rộng 2 – Tự động kiểm tra báo cáo nhân viên định kỳ: Nhân viên gửi báo cáo → hệ thống tự lưu tệp vào Drive, chạy bộ Prompt kiểm soát nội bộ từ Buổi 2 và gửi bảng tóm tắt điểm bất thường cho Giám đốc."
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "html": "<a href=\"/static/labs/exec/email_khach_thue_mau.txt\" download>email_khach_thue_mau.txt</a> – Bộ 06 email khách thuê mẫu (Bảo trì / Thanh toán / Hợp đồng) để kiểm thử phân loại tự động Buổi 5",
+       "level": 0,
+       "plain": "email_khach_thue_mau.txt – Bộ 06 email khách thuê mẫu (Bảo trì / Thanh toán / Hợp đồng) để kiểm thử phân loại tự động Buổi 5"
+      }
+     ]
+    }
+   ],
+   "id": "s3"
+  },
+  {
+   "title": "D. Phiếu Thực hành 5 – Nộp Thiết kế & Kết quả Chạy thử",
+   "kind": "practice",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Hoàn thành sơ đồ tự động hóa (phân tách rõ bước Quy tắc thuần và bước AI), thông số cấu hình và kết quả chạy thử.",
+     "plain": "Hoàn thành sơ đồ tự động hóa (phân tách rõ bước Quy tắc thuần và bước AI), thông số cấu hình và kết quả chạy thử."
+    },
+    {
+     "t": "activity",
+     "id": "ex05-th5",
+     "title": "Phiếu Thực hành 5 – AI Automation",
+     "inline": false
+    },
+    {
+     "t": "h3",
+     "text": "Gợi ý chữa bài Thực hành 5",
+     "reveal": "ex05-th5"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Tiêu chí đạt chuẩn:</strong> (1) Không dùng AI để cộng tổng công nợ hay đếm ngày hết hạn; (2) Có ít nhất 01 lần chạy thử ra đúng con số (125 tr quá hạn / 2 HĐ chưa có phương án gia hạn, hoặc phát hiện dòng #4 lệch 10 tr); (3) Có tab Audit Log và bước Giám đốc duyệt trước khi gửi ra ngoài.",
+     "plain": "Tiêu chí đạt chuẩn: (1) Không dùng AI để cộng tổng công nợ hay đếm ngày hết hạn; (2) Có ít nhất 01 lần chạy thử ra đúng con số (125 tr quá hạn / 2 HĐ chưa có phương án gia hạn, hoặc phát hiện dòng #4 lệch 10 tr); (3) Có tab Audit Log và bước Giám đốc duyệt trước khi gửi ra ngoài.",
+     "reveal": "ex05-th5"
+    }
+   ],
+   "activity": "ex05-th5",
+   "id": "s4"
+  },
+  {
+   "title": "Tổng kết Buổi 5",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Sản phẩm mang về sau Buổi 5: <strong>Ít nhất 01 quy trình tự động hóa chạy thực tế</strong> có Audit Log, Error Handling và chốt duyệt con người, cùng bộ dữ liệu mẫu để nhân rộng thêm các quy trình khác trong công ty.",
+     "plain": "Sản phẩm mang về sau Buổi 5: Ít nhất 01 quy trình tự động hóa chạy thực tế có Audit Log, Error Handling và chốt duyệt con người, cùng bộ dữ liệu mẫu để nhân rộng thêm các quy trình khác trong công ty.",
+     "callout": "apply"
+    },
+    {
+     "t": "activity",
+     "id": "ex05-review",
+     "title": "Câu hỏi ôn tập Buổi 5",
+     "inline": false
+    }
+   ],
+   "id": "s5"
+  },
+  {
+   "title": "Ghi chú cho giảng viên",
+   "kind": "teacher",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Thời lượng",
+        "plain": "Thời lượng"
+       },
+       {
+        "html": "Nhịp triển khai (180 phút)",
+        "plain": "Nhịp triển khai (180 phút)"
+       }
+      ],
+      [
+       {
+        "html": "10 phút",
+        "plain": "10 phút"
+       },
+       {
+        "html": "Câu hỏi mở đầu & chốt 1 nền tảng chính (Make/n8n/Apps Script/Power Automate) theo hạ tầng khách hàng.",
+        "plain": "Câu hỏi mở đầu & chốt 1 nền tảng chính (Make/n8n/Apps Script/Power Automate) theo hạ tầng khách hàng."
+       }
+      ],
+      [
+       {
+        "html": "35 phút",
+        "plain": "35 phút"
+       },
+       {
+        "html": "Lý thuyết 9 khái niệm, Quy tắc thuần vs AI vs Agent, chạy FlowDemo.",
+        "plain": "Lý thuyết 9 khái niệm, Quy tắc thuần vs AI vs Agent, chạy FlowDemo."
+       }
+      ],
+      [
+       {
+        "html": "10 phút",
+        "plain": "10 phút"
+       },
+       {
+        "html": "Kiểm tra nhanh 4 câu.",
+        "plain": "Kiểm tra nhanh 4 câu."
+       }
+      ],
+      [
+       {
+        "html": "85 phút",
+        "plain": "85 phút"
+       },
+       {
+        "html": "Thực hành chính (chọn Lựa chọn 1 hoặc 2) có giảng viên cầm tay chỉ việc kết nối Trigger–Sheet–AI–Thông báo.",
+        "plain": "Thực hành chính (chọn Lựa chọn 1 hoặc 2) có giảng viên cầm tay chỉ việc kết nối Trigger–Sheet–AI–Thông báo."
+       }
+      ],
+      [
+       {
+        "html": "40 phút",
+        "plain": "40 phút"
+       },
+       {
+        "html": "Demo nhanh quy trình mở rộng phân loại 6 email, hoàn thiện Phiếu 5 và công bố gợi ý.",
+        "plain": "Demo nhanh quy trình mở rộng phân loại 6 email, hoàn thiện Phiếu 5 và công bố gợi ý."
+       }
+      ]
+     ]
+    }
+   ],
+   "id": "s6"
+  }
+ ],
+ "activities": [
+  {
+   "id": "ex05-opening",
+   "type": "open",
+   "scope": "student",
+   "title": "Câu hỏi mở đầu buổi học",
+   "intro": "Trả lời dựa trên trải nghiệm điều hành thực tế của bạn trước khi vào bài.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Công việc nào lặp đi lặp lại hằng ngày hoặc hằng tuần khiến bạn hoặc nhân viên phải mở nhiều file Excel/Email để gom số liệu thủ công?"
+    },
+    {
+     "id": "q2",
+     "text": "Nếu một quy trình tự động chạy vào 08:00 mỗi sáng giúp bạn, bạn muốn nhận thông tin gì đầu tiên trên điện thoại?"
+    }
+   ]
+  },
+  {
+   "id": "ex05-check",
+   "type": "mcq",
+   "scope": "student",
+   "title": "Kiểm tra nhanh Buổi 5",
+   "intro": "4 câu về thiết kế quy trình tự động hóa (Automation) an toàn và hiệu quả.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Trong quy trình cảnh báo hợp đồng sắp hết hạn và cộng tổng công nợ quá hạn mỗi sáng, nên dùng công cụ nào cho bước đếm ngày và cộng tiền?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Gửi toàn bộ bảng cho AI để AI tự đếm ngày và cộng nhẩm"
+      },
+      {
+       "key": "B",
+       "text": "Dùng quy tắc thuần (công thức Excel/Sheets hoặc Code) để lọc ngày và cộng tổng chính xác 100%, chỉ dùng AI để tóm tắt bản tin ưu tiên"
+      },
+      {
+       "key": "C",
+       "text": "Làm thủ công hoàn toàn không cần quy trình"
+      },
+      {
+       "key": "D",
+       "text": "Để AI tự động gửi email đòi nợ không cần kiểm tra"
+      }
+     ],
+     "correct": "B",
+     "explain": "Quy tắc rõ ràng và số học luôn thuộc về công thức/Code; AI chỉ nên đảm nhận phần đọc hiểu ngôn ngữ, bóc tách PDF hoặc viết tóm tắt."
+    },
+    {
+     "id": "q2",
+     "text": "Thành phần nào trong quy trình tự động hóa quyết định thời điểm hệ thống bắt đầu chạy (VD: 08:00 hằng ngày hoặc khi nhận email mới)?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Audit Log"
+      },
+      {
+       "key": "B",
+       "text": "Trigger"
+      },
+      {
+       "key": "C",
+       "text": "Error Handling"
+      },
+      {
+       "key": "D",
+       "text": "Prompt Injection"
+      }
+     ],
+     "correct": "B",
+     "explain": "Trigger là điểm kích hoạt quy trình (theo lịch Schedule hoặc theo sự kiện có Email/File mới)."
+    },
+    {
+     "id": "q3",
+     "text": "Trong quy trình tự động bóc tách báo giá PDF từ nhà thầu đẩy vào Google Sheets, vì sao cần giữ bước Human-in-the-loop?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Để làm chậm quy trình lại"
+      },
+      {
+       "key": "B",
+       "text": "Để Giám đốc hoặc cán bộ phụ trách kiểm tra cảnh báo vượt đơn giá/lỗi bóc tách và trực tiếp quyết định trước khi phản hồi nhà thầu hay phê duyệt chi"
+      },
+      {
+       "key": "C",
+       "text": "Vì Google Sheets không lưu được dữ liệu"
+      },
+      {
+       "key": "D",
+       "text": "Vì AI không đọc được tiếng Việt"
+      }
+     ],
+     "correct": "B",
+     "explain": "Các hành động có tác động tài chính hoặc gửi thông tin ra bên ngoài luôn cần con người kiểm duyệt."
+    },
+    {
+     "id": "q4",
+     "text": "Vai trò của Audit Log (nhật ký hoạt động) và Error Handling (xử lý lỗi) trong quy trình tự động hóa là gì?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Chỉ dùng để trang trí cho đẹp"
+      },
+      {
+       "key": "B",
+       "text": "Giúp biết quy trình đã chạy lúc nào, xử lý dữ liệu gì, và tự động báo lỗi ngay khi kết nối/dữ liệu hỏng thay vì âm thầm bỏ sót cảnh báo"
+      },
+      {
+       "key": "C",
+       "text": "Giúp tăng giá gói cước API"
+      },
+      {
+       "key": "D",
+       "text": "Thay thế cho bước Trigger"
+      }
+     ],
+     "correct": "B",
+     "explain": "Không có Error Handling và Audit Log, quy trình có thể chết âm thầm nhiều ngày khiến Giám đốc bỏ lỡ hợp đồng hết hạn hoặc công nợ quá hạn."
+    }
+   ]
+  },
+  {
+   "id": "ex05-th5",
+   "type": "practice",
+   "scope": "student",
+   "title": "Thực hành 5 – Thiết kế & Chạy thử 01 Quy trình Tự động hóa",
+   "section": "s4",
+   "intro": "Chọn 01 trong 02 quy trình trọng tâm (Bản tin cảnh báo 08:00 hoặc Tự động bóc tách báo giá PDF vào Sheets), hoàn thiện bản thiết kế và ghi lại kết quả chạy thử.",
+   "fields": [
+    {
+     "type": "board",
+     "key": "so_do_tu_dong_hoa",
+     "size": [
+      1680,
+      720
+     ],
+     "label": "Bản thiết kế Quy trình Tự động hóa (Trigger → Quy tắc / AI → Phê duyệt & Audit Log)",
+     "hint": "Tách rõ bước nào dùng Quy tắc thuần (tính toán, lọc hạn) và bước nào dùng AI (đọc hiểu, bóc tách, tóm tắt), rồi nối chốt duyệt con người và xử lý lỗi.",
+     "steps": [
+      "Ở cột ①, xác định Trigger kích hoạt (08:00 hằng ngày hoặc Email/Drive có báo giá PDF mới).",
+      "Ở cột ②, gắn đúng nhãn 'Quy tắc thuần' hoặc 'AI' cho từng bước xử lý để tối ưu chi phí và độ chính xác.",
+      "Ở cột ③, điền cơ chế Human-in-the-loop, Error Handling và Audit Log, rồi nối toàn bộ quy trình."
+     ],
+     "zones": [
+      {
+       "x": 20,
+       "y": 20,
+       "w": 420,
+       "h": 680,
+       "label": "① Trigger (Điểm kích hoạt)",
+       "color": "blue",
+       "hint": "Lịch chạy 08:00 hoặc nhận Email/PDF mới"
+      },
+      {
+       "x": 470,
+       "y": 20,
+       "w": 640,
+       "h": 680,
+       "label": "② Xử lý: Quy tắc thuần + AI",
+       "color": "amber",
+       "hint": "Công thức cho tính toán; AI cho đọc hiểu/bóc tách"
+      },
+      {
+       "x": 1140,
+       "y": 20,
+       "w": 520,
+       "h": 680,
+       "label": "③ Giám sát, Duyệt & Audit Log",
+       "color": "green",
+       "hint": "Không để hệ thống tự gửi/duyệt không kiểm soát"
+      }
+     ],
+     "kinds": [
+      {
+       "kind": "trig",
+       "label": "Trigger kích hoạt",
+       "color": "blue",
+       "icon": "⚡",
+       "add": false,
+       "hint": "Sự kiện và tần suất kích hoạt quy trình"
+      },
+      {
+       "kind": "step",
+       "label": "Bước xử lý",
+       "color": "amber",
+       "icon": "⚙️",
+       "add": false,
+       "options": [
+        "Quy tắc thuần (Code / Công thức)",
+        "AI (Bóc tách / Phân loại / Tóm tắt)"
+       ],
+       "optionLabel": "Loại xử lý…",
+       "tones": {
+        "Quy tắc thuần (Code / Công thức)": "ok",
+        "AI (Bóc tách / Phân loại / Tóm tắt)": "info"
+       },
+       "props": [
+        {
+         "key": "cong_cu",
+         "label": "Công cụ",
+         "placeholder": "VD: Google Sheets / n8n / OpenAI API"
+        }
+       ],
+       "hint": "Mô tả dữ liệu vào/ra của bước xử lý"
+      },
+      {
+       "kind": "safe",
+       "label": "An toàn vận hành",
+       "color": "green",
+       "icon": "🛡️",
+       "add": false,
+       "hint": "Ai duyệt, xử lý khi lỗi ra sao, lưu log ở đâu"
+      },
+      {
+       "kind": "note",
+       "label": "Ghi chú",
+       "color": "slate",
+       "icon": "📝",
+       "add": true,
+       "hint": "Ý tưởng hoặc câu hỏi cần trao đổi thêm…"
+      }
+     ],
+     "nodes": [
+      {
+       "id": "tr_main",
+       "kind": "trig",
+       "x": 45,
+       "y": 240,
+       "locked": true,
+       "title": "Trigger kích hoạt quy trình"
+      },
+      {
+       "id": "st_rule",
+       "kind": "step",
+       "x": 495,
+       "y": 110,
+       "locked": true,
+       "title": "Bước lọc hạn, cộng công nợ / kiểm phép tính báo giá"
+      },
+      {
+       "id": "st_ai",
+       "kind": "step",
+       "x": 495,
+       "y": 410,
+       "locked": true,
+       "title": "Bước AI bóc tách PDF / tóm tắt ưu tiên cho Giám đốc"
+      },
+      {
+       "id": "sf_hitl",
+       "kind": "safe",
+       "x": 1165,
+       "y": 110,
+       "locked": true,
+       "title": "Human-in-the-loop (Bước Giám đốc phê duyệt)"
+      },
+      {
+       "id": "sf_log",
+       "kind": "safe",
+       "x": 1165,
+       "y": 410,
+       "locked": true,
+       "title": "Error Handling & Audit Log (Xử lý lỗi & nhật ký)"
+      }
+     ],
+     "links": [
+      {
+       "a": "trig",
+       "b": "step",
+       "fields": [
+        {
+         "key": "du_lieu",
+         "label": "Dữ liệu truyền",
+         "placeholder": "VD: File PDF báo giá hoặc bảng hợp đồng"
+        }
+       ]
+      },
+      {
+       "a": "step",
+       "b": "step",
+       "fields": [
+        {
+         "key": "du_lieu",
+         "label": "Kết quả bước trước",
+         "placeholder": "VD: JSON 8 trường hoặc danh sách quá hạn"
+        }
+       ]
+      },
+      {
+       "a": "step",
+       "b": "safe",
+       "fields": [
+        {
+         "key": "hanh_dong",
+         "label": "Đầu ra kiểm soát",
+         "placeholder": "VD: Gửi bản tin 08:00 / cảnh báo vượt giá"
+        }
+       ]
+      }
+     ],
+     "goals": [
+      {
+       "type": "tagged",
+       "kind": "step",
+       "text": "Phân loại đúng bước dùng Quy tắc thuần và bước dùng AI"
+      },
+      {
+       "type": "filled",
+       "kind": [
+        "trig",
+        "step",
+        "safe"
+       ],
+       "text": "Điền chi tiết cho cả 5 thẻ trên bản thiết kế"
+      },
+      {
+       "type": "props",
+       "kind": "step",
+       "fields": [
+        "cong_cu"
+       ],
+       "text": "Ghi công cụ thực hiện cho các bước xử lý"
+      },
+      {
+       "type": "links",
+       "min": 4,
+       "text": "Nối liền mạch từ Trigger → Xử lý → Human-in-the-loop & Audit Log"
+      }
+     ],
+     "warnings": [
+      {
+       "type": "tag",
+       "node": "st_rule",
+       "value": "AI (Bóc tách / Phân loại / Tóm tắt)",
+       "text": "Lọc ngày hết hạn, cộng công nợ và kiểm phép nhân phải dùng Quy tắc thuần để đạt chính xác 100%."
+      }
+     ],
+     "summary": {
+      "type": "cards",
+      "kind": [
+       "trig",
+       "step",
+       "safe"
+      ],
+      "title": "Bản thiết kế Quy trình Tự động hóa Buổi 5",
+      "cols": [
+       {
+        "key": "title",
+        "label": "Thành phần"
+       },
+       {
+        "key": "tag",
+        "label": "Loại"
+       },
+       {
+        "key": "cong_cu",
+        "label": "Công cụ"
+       },
+       {
+        "key": "text",
+        "label": "Chi tiết"
+       }
+      ]
+     }
+    },
+    {
+     "type": "table",
+     "key": "bang_cau_hinh_auto",
+     "label": "Thông số cấu hình quy trình thực tế đã chọn",
+     "columns": [
+      {
+       "key": "thanh_phan",
+       "label": "Thành phần quy trình"
+      },
+      {
+       "key": "thiet_lap",
+       "label": "Cấu hình cụ thể trên nền tảng (n8n / Make / Power Automate / Apps Script)"
+      }
+     ],
+     "rows": [
+      {
+       "thanh_phan": "1. Quy trình đã chọn (Lựa chọn 1: Cảnh báo 08:00 / Lựa chọn 2: Bóc tách báo giá PDF)"
+      },
+      {
+       "thanh_phan": "2. Trigger (Lịch chạy hoặc sự kiện Email/Drive)"
+      },
+      {
+       "thanh_phan": "3. Bước Quy tắc thuần (Lọc ngày / Cộng tổng / Đối chiếu đơn giá định mức)"
+      },
+      {
+       "thanh_phan": "4. Bước AI (Prompt bóc tách JSON hoặc tóm tắt ưu tiên)"
+      },
+      {
+       "thanh_phan": "5. Kênh thông báo & Chốt duyệt Human-in-the-loop"
+      },
+      {
+       "thanh_phan": "6. Cơ chế Error Handling & Nơi lưu Audit Log"
+      }
+     ],
+     "min_rows": 3
+    },
+    {
+     "type": "textarea",
+     "key": "ket_qua_chay",
+     "label": "Dán bản tin quản trị 08:00 hoặc kết quả bóc tách thực tế từ lần chạy thử thành công",
+     "hint": "Ghi rõ 03 khách quá hạn (tổng 125 tr), 05 HĐ sắp hết hạn (02 chưa có phương án gia hạn) hoặc dòng dữ liệu đã ghi vào Sheets."
+    }
+   ]
+  },
+  {
+   "id": "ex05-review",
+   "type": "open",
+   "scope": "student",
+   "title": "Câu hỏi ôn tập",
+   "intro": "Tự trả lời từng câu bằng ngôn ngữ quản trị của bạn. Gợi ý đáp án hiện ra khi giảng viên công bố.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Phân biệt ngắn gọn giữa Tự động hóa quy tắc thuần, Tự động hóa có AI (AI Automation) và AI Agent.",
+     "answer": "Quy tắc thuần chạy theo điều kiện cứng If–Then (nhanh, chính xác 100% cho tính toán/lọc hạn); AI Automation giữ luồng cố định nhưng chèn bước AI đọc hiểu/bóc tách/tóm tắt; AI Agent tự lập kế hoạch và tự chọn công cụ (linh hoạt nhưng cần kiểm soát chặt hơn)."
+    },
+    {
+     "id": "q2",
+     "text": "Khi xây dựng quy trình tự động hóa cho doanh nghiệp cho thuê văn phòng, 3 yêu cầu an toàn vận hành bắt buộc phải có là gì?",
+     "answer": "(1) Audit Log ghi lại mọi lần chạy và dữ liệu đã xử lý; (2) Error Handling báo lỗi ngay khi thất bại; (3) Human-in-the-loop duyệt các hành động tài chính hoặc gửi email/thông báo ra ngoài khách hàng/nhà thầu."
+    }
+   ]
+  }
+ ]
+}

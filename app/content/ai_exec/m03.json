@@ -1,0 +1,922 @@
+{
+ "no": 3,
+ "title": "Buổi 3 – Phân tích dữ liệu & Hỗ trợ ra quyết định",
+ "short": "Phân tích & Ra quyết định",
+ "sections": [
+  {
+   "title": "Mở đầu & 4 cấp độ phân tích quản trị",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<strong>Phân bổ thời gian:</strong> 25% lý thuyết (45 phút) | 75% thực hành (135 phút).",
+     "plain": "Phân bổ thời gian: 25% lý thuyết (45 phút) | 75% thực hành (135 phút)."
+    },
+    {
+     "t": "quote",
+     "html": "<strong>Tư duy trọng tâm:</strong> AI không chỉ trả lời câu hỏi về những gì đã xảy ra, mà còn hỗ trợ Giám đốc phân tích nguyên nhân, đánh giá phương án chi phí và mô phỏng các kịch bản kinh doanh trước khi ra quyết định.",
+     "plain": "Tư duy trọng tâm: AI không chỉ trả lời câu hỏi về những gì đã xảy ra, mà còn hỗ trợ Giám đốc phân tích nguyên nhân, đánh giá phương án chi phí và mô phỏng các kịch bản kinh doanh trước khi ra quyết định."
+    },
+    {
+     "t": "activity",
+     "id": "ex03-opening",
+     "title": "Câu hỏi mở đầu buổi học",
+     "inline": true,
+     "questions": [
+      "Hiện tại mỗi tháng bạn nhìn bao nhiêu chỉ số (KPI) để biết tình hình kinh doanh các tòa nhà? Chỉ số nào thường phải đợi nhân viên tổng hợp lâu nhất?",
+      "Khi một tòa nhà có tỷ lệ lấp đầy thấp (ví dụ 74%), bạn thường cân nhắc giảm giá thuê hay đầu tư cải tạo trước? Cơ sở nào để quyết định?"
+     ]
+    },
+    {
+     "t": "figure",
+     "html": "<svg class=\"dg\" viewBox=\"0 0 720 152\" role=\"img\" aria-label=\"Bốn cấp độ phân tích dữ liệu quản trị từ mô tả đến khuyến nghị\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-4cap-pt-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-4cap-pt-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-4cap-pt-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-4cap-pt-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-4cap-pt-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><polygon points=\"8,18 168,18 182,61.0 168,104 8,104\" class=\"box\"/><text x=\"88.0\" y=\"49.6\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">1. Descriptive</text><text x=\"88.0\" y=\"65.2\" font-size=\"12\" text-anchor=\"middle\">Điều gì đã xảy ra?</text><text x=\"88.0\" y=\"80.8\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Lấp đầy Tòa C: 74%</text><polygon points=\"184,18 344,18 358,61.0 344,104 184,104 198,61.0\" class=\"r-acc\"/><text x=\"271.0\" y=\"49.6\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">2. Diagnostic</text><text x=\"271.0\" y=\"65.2\" font-size=\"12\" text-anchor=\"middle\">Tại sao xảy ra?</text><text x=\"271.0\" y=\"80.8\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Giá cao &amp; trần cũ</text><polygon points=\"360,18 520,18 534,61.0 520,104 360,104 374,61.0\" class=\"r-brand\"/><text x=\"447.0\" y=\"49.6\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">3. Predictive</text><text x=\"447.0\" y=\"65.2\" font-size=\"12\" text-anchor=\"middle\">Điều gì tiếp theo?</text><text x=\"447.0\" y=\"80.8\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">HĐ hết hạn Q4</text><polygon points=\"536,18 696,18 710,61.0 696,104 536,104 550,61.0\" class=\"r-ok\"/><text x=\"623.0\" y=\"49.6\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">4. Prescriptive</text><text x=\"623.0\" y=\"65.2\" font-size=\"12\" text-anchor=\"middle\">Nên làm gì?</text><text x=\"623.0\" y=\"80.8\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Cải tạo / giảm giá</text><text x=\"360\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" class=\"f-mut\">Từ đọc báo cáo quá khứ sang mô phỏng kịch bản và hỗ trợ Giám đốc ra quyết định</text></svg>",
+     "caption": "Chuyển dịch từ đọc báo cáo quá khứ (Descriptive) sang mô phỏng quyết định (Prescriptive)",
+     "plain": "Chuyển dịch từ đọc báo cáo quá khứ (Descriptive) sang mô phỏng quyết định (Prescriptive)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Cấp độ phân tích",
+        "plain": "Cấp độ phân tích"
+       },
+       {
+        "html": "Câu hỏi quản trị",
+        "plain": "Câu hỏi quản trị"
+       },
+       {
+        "html": "Ví dụ tại An Phát Office",
+        "plain": "Ví dụ tại An Phát Office"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Descriptive Analytics</strong>",
+        "plain": "Descriptive Analytics"
+       },
+       {
+        "html": "Điều gì đã xảy ra?",
+        "plain": "Điều gì đã xảy ra?"
+       },
+       {
+        "html": "Doanh thu T11 đạt 2,48 tỷ (+8,2%), lấp đầy 86,4%, Tòa C thấp nhất 74%.",
+        "plain": "Doanh thu T11 đạt 2,48 tỷ (+8,2%), lấp đầy 86,4%, Tòa C thấp nhất 74%."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Diagnostic Analytics</strong>",
+        "plain": "Diagnostic Analytics"
+       },
+       {
+        "html": "Tại sao điều đó xảy ra?",
+        "plain": "Tại sao điều đó xảy ra?"
+       },
+       {
+        "html": "Tòa C có mặt bằng Tầng 5 xuống cấp, công nợ tập trung 85 tr và tốc độ chốt khách chậm.",
+        "plain": "Tòa C có mặt bằng Tầng 5 xuống cấp, công nợ tập trung 85 tr và tốc độ chốt khách chậm."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Predictive Analytics</strong>",
+        "plain": "Predictive Analytics"
+       },
+       {
+        "html": "Điều gì có thể xảy ra tiếp theo?",
+        "plain": "Điều gì có thể xảy ra tiếp theo?"
+       },
+       {
+        "html": "Tòa C có 5 HĐ sắp hết hạn trong 30 ngày — nếu mất 2 HĐ, lấp đầy tụt về dưới 65%.",
+        "plain": "Tòa C có 5 HĐ sắp hết hạn trong 30 ngày — nếu mất 2 HĐ, lấp đầy tụt về dưới 65%."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Prescriptive Analytics</strong>",
+        "plain": "Prescriptive Analytics"
+       },
+       {
+        "html": "Doanh nghiệp nên làm gì?",
+        "plain": "Doanh nghiệp nên làm gì?"
+       },
+       {
+        "html": "Đầu tư cải tạo Tầng 5 (~590 tr) để giữ giá thuê 350k/m² hay giảm giá 10%?",
+        "plain": "Đầu tư cải tạo Tầng 5 (~590 tr) để giữ giá thuê 350k/m² hay giảm giá 10%?"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "activity",
+     "id": "ex03-check",
+     "title": "Kiểm tra nhanh Buổi 3",
+     "inline": false
+    }
+   ],
+   "id": "s0"
+  },
+  {
+   "title": "A. Dashboard Quản trị Tương tác (4 Tòa nhà An Phát Office)",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Trải nghiệm trực tiếp giao diện báo cáo quản trị mà học viên sẽ yêu cầu AI dựng từ file CSV vận hành 6 tháng. Hãy bấm chọn từng tòa nhà (đặc biệt là <strong>Tòa nhà C</strong>) để xem số liệu và nhận định AI thay đổi:",
+     "plain": "Trải nghiệm trực tiếp giao diện báo cáo quản trị mà học viên sẽ yêu cầu AI dựng từ file CSV vận hành 6 tháng. Hãy bấm chọn từng tòa nhà (đặc biệt là Tòa nhà C) để xem số liệu và nhận định AI thay đổi:"
+    },
+    {
+     "t": "widget",
+     "name": "execlab",
+     "spec": {
+      "mode": "dashboard"
+     },
+     "caption": "Office Management Dashboard tương tác – dữ liệu khớp 100% với file du_lieu_cho_thue_an_phat_2026.csv",
+     "plain": "Office Management Dashboard tương tác – dữ liệu khớp 100% với file du_lieu_cho_thue_an_phat_2026.csv"
+    }
+   ],
+   "id": "s1"
+  },
+  {
+   "title": "B. Mô phỏng Quyết định Giảm giá thuê & Hoàn vốn cải tạo",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Thay vì cảm tính, hãy kéo thanh trượt bên dưới để kiểm tra: <em>nếu giảm giá 10% thì phải lấp đầy tối thiểu bao nhiêu % để không hụt thu? Và nếu đầu tư gói cải tạo Tầng 5 khoảng 600 triệu đ thì bao nhiêu tháng hoàn vốn?</em>",
+     "plain": "Thay vì cảm tính, hãy kéo thanh trượt bên dưới để kiểm tra: nếu giảm giá 10% thì phải lấp đầy tối thiểu bao nhiêu % để không hụt thu? Và nếu đầu tư gói cải tạo Tầng 5 khoảng 600 triệu đ thì bao nhiêu tháng hoàn vốn?"
+    },
+    {
+     "t": "widget",
+     "name": "execlab",
+     "spec": {
+      "mode": "simulator"
+     },
+     "caption": "Mô hình mô phỏng giảm giá thuê & tính thời gian hoàn vốn cải tạo (tự động tính điểm hòa vốn)",
+     "plain": "Mô hình mô phỏng giảm giá thuê & tính thời gian hoàn vốn cải tạo (tự động tính điểm hòa vốn)"
+    }
+   ],
+   "id": "s2"
+  },
+  {
+   "title": "C. Làm ngay – Phân tích Dữ liệu 6 tháng & Cơ cấu Chi phí Công trình",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "h3",
+     "text": "🛠 Làm ngay (45 phút) – Phân tích dữ liệu 4 tòa nhà và nối với bài toán gói cải tạo Tầng 5"
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "html": "<a href=\"/static/labs/exec/du_lieu_cho_thue_an_phat_2026.csv\" download>du_lieu_cho_thue_an_phat_2026.csv</a> – Dữ liệu vận hành 4 tòa nhà (A, B, C, D) 6 tháng T6–T11/2026 — mở trực tiếp bằng Excel hoặc tải lên ChatGPT/Claude",
+       "level": 0,
+       "plain": "du_lieu_cho_thue_an_phat_2026.csv – Dữ liệu vận hành 4 tòa nhà (A, B, C, D) 6 tháng T6–T11/2026 — mở trực tiếp bằng Excel hoặc tải lên ChatGPT/Claude"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/bao_gia_nha_thau_A_minh_quan.txt\" download>bao_gia_nha_thau_A_minh_quan.txt</a> – Báo giá gói cải tạo Tầng 5 – Nhà thầu Minh Quân (cài lỗi nhân dòng #4, chưa VAT, chưa vận chuyển phế thải)",
+       "level": 0,
+       "plain": "bao_gia_nha_thau_A_minh_quan.txt – Báo giá gói cải tạo Tầng 5 – Nhà thầu Minh Quân (cài lỗi nhân dòng #4, chưa VAT, chưa vận chuyển phế thải)"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "ordered": true,
+     "items": [
+      {
+       "html": "Tải file dữ liệu 6 tháng bên dưới và tải lên ChatGPT (bật phân tích dữ liệu) hoặc Claude.",
+       "level": 0,
+       "plain": "Tải file dữ liệu 6 tháng bên dưới và tải lên ChatGPT (bật phân tích dữ liệu) hoặc Claude."
+      },
+      {
+       "html": "Chạy Prompt phân tích 4 cấp độ để tạo bảng tổng hợp KPI tháng 11 (Lợi nhuận gộp vận hành = Tổng doanh thu − Chi phí vận hành) và tìm điểm bất thường của Tòa nhà C.",
+       "level": 0,
+       "plain": "Chạy Prompt phân tích 4 cấp độ để tạo bảng tổng hợp KPI tháng 11 (Lợi nhuận gộp vận hành = Tổng doanh thu − Chi phí vận hành) và tìm điểm bất thường của Tòa nhà C."
+      },
+      {
+       "html": "Dùng lại bảng báo giá Minh Quân (Buổi 2, tổng đúng trước VAT 545,8 triệu) để yêu cầu AI phân tích <strong>Pareto 80/20</strong>: 4 hạng mục nào chiếm gần 70% ngân sách cải tạo?",
+       "level": 0,
+       "plain": "Dùng lại bảng báo giá Minh Quân (Buổi 2, tổng đúng trước VAT 545,8 triệu) để yêu cầu AI phân tích Pareto 80/20: 4 hạng mục nào chiếm gần 70% ngân sách cải tạo?"
+      },
+      {
+       "html": "Kiểm tra bài toán hoàn vốn: nếu đầu tư 600 triệu cải tạo Tầng 5 (300 m²) để cho thuê lại ở mức 350.000 đ/m²/tháng (105 triệu/tháng), thời gian hoàn vốn gộp là khoảng bao nhiêu tháng?",
+       "level": 0,
+       "plain": "Kiểm tra bài toán hoàn vốn: nếu đầu tư 600 triệu cải tạo Tầng 5 (300 m²) để cho thuê lại ở mức 350.000 đ/m²/tháng (105 triệu/tháng), thời gian hoàn vốn gộp là khoảng bao nhiêu tháng?"
+      }
+     ]
+    },
+    {
+     "t": "code",
+     "text": "Bạn là chuyên gia phân tích tài chính bất động sản văn phòng.\nTừ file du_lieu_cho_thue_an_phat_2026.csv đính kèm:\n1. Lập bảng KPI tháng 11/2026 cho 4 tòa nhà: Tỷ lệ lấp đầy, Tổng doanh thu, Chi phí vận hành, Lợi nhuận gộp vận hành, Biên lợi nhuận (%), Công nợ quá hạn và Số HĐ sắp hết hạn.\n2. So sánh tổng doanh thu và tỷ lệ lấp đầy toàn hệ thống giữa T10 và T11/2026.\n3. Chỉ ra vì sao Tòa nhà C là điểm nóng ưu tiên cao nhất và liệt kê 3 hành động cụ thể trong 30 ngày tới.\n4. Viết công thức Excel tương ứng để tôi tự kiểm chứng lại toàn bộ các cột tính toán."
+    },
+    {
+     "t": "details",
+     "title": "Kết quả chuẩn cần đạt (làm xong rồi mới mở đối chiếu)",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "T11/2026: Tòa A (DT 850, CP 302, LN gộp 548 tr, biên 64,5%), Tòa B (DT 590, CP 255, LN gộp 335 tr, biên 56,8%), Tòa C (DT 360, CP 230, LN gộp 130 tr, biên chỉ 36,1% — thấp nhất; công nợ 85 tr chiếm 45,9% toàn công ty; 5 HĐ sắp hết hạn), Tòa D (DT 680, CP 275, LN gộp 405 tr, biên 59,6%). Gói cải tạo Tầng 5 (Minh Quân): 4 hạng mục lớn nhất (Sàn thảm 109,2 tr + Điện 95 tr + Vách thạch cao 86,4 tr + Trần thạch cao 78 tr) = 368,6 tr, chiếm 67,5% ngân sách trước VAT. Nếu cho thuê 300 m² × 350k = 105 tr/tháng, hoàn vốn gộp ~5,7 tháng (chưa tính chi phí vận hành/fit-out).",
+       "plain": "T11/2026: Tòa A (DT 850, CP 302, LN gộp 548 tr, biên 64,5%), Tòa B (DT 590, CP 255, LN gộp 335 tr, biên 56,8%), Tòa C (DT 360, CP 230, LN gộp 130 tr, biên chỉ 36,1% — thấp nhất; công nợ 85 tr chiếm 45,9% toàn công ty; 5 HĐ sắp hết hạn), Tòa D (DT 680, CP 275, LN gộp 405 tr, biên 59,6%). Gói cải tạo Tầng 5 (Minh Quân): 4 hạng mục lớn nhất (Sàn thảm 109,2 tr + Điện 95 tr + Vách thạch cao 86,4 tr + Trần thạch cao 78 tr) = 368,6 tr, chiếm 67,5% ngân sách trước VAT. Nếu cho thuê 300 m² × 350k = 105 tr/tháng, hoàn vốn gộp ~5,7 tháng (chưa tính chi phí vận hành/fit-out)."
+      }
+     ]
+    }
+   ],
+   "id": "s3"
+  },
+  {
+   "title": "D. Phiếu Thực hành 3 – Nộp Phân tích & Khuyến nghị",
+   "kind": "practice",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Hoàn thành bản đồ phân tích 4 cấp độ, bảng KPI 4 tòa nhà và so sánh 3 kịch bản cho Tòa nhà C vào phiếu bên dưới.",
+     "plain": "Hoàn thành bản đồ phân tích 4 cấp độ, bảng KPI 4 tòa nhà và so sánh 3 kịch bản cho Tòa nhà C vào phiếu bên dưới."
+    },
+    {
+     "t": "activity",
+     "id": "ex03-th3",
+     "title": "Phiếu Thực hành 3 – AI Analyst & Mô phỏng Kịch bản",
+     "inline": false
+    },
+    {
+     "t": "h3",
+     "text": "Gợi ý chữa bài Thực hành 3",
+     "reveal": "ex03-th3"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Kịch bản Tòa nhà C (1.000 m²)",
+        "plain": "Kịch bản Tòa nhà C (1.000 m²)"
+       },
+       {
+        "html": "Đơn giá",
+        "plain": "Đơn giá"
+       },
+       {
+        "html": "Lấp đầy KV",
+        "plain": "Lấp đầy KV"
+       },
+       {
+        "html": "DT/tháng",
+        "plain": "DT/tháng"
+       },
+       {
+        "html": "Đánh giá",
+        "plain": "Đánh giá"
+       }
+      ],
+      [
+       {
+        "html": "Hiện trạng",
+        "plain": "Hiện trạng"
+       },
+       {
+        "html": "350.000 đ",
+        "plain": "350.000 đ"
+       },
+       {
+        "html": "75%",
+        "plain": "75%"
+       },
+       {
+        "html": "262,5 tr",
+        "plain": "262,5 tr"
+       },
+       {
+        "html": "Làm mốc so sánh",
+        "plain": "Làm mốc so sánh"
+       }
+      ],
+      [
+       {
+        "html": "Giảm giá 10%",
+        "plain": "Giảm giá 10%"
+       },
+       {
+        "html": "315.000 đ",
+        "plain": "315.000 đ"
+       },
+       {
+        "html": "90%",
+        "plain": "90%"
+       },
+       {
+        "html": "283,5 tr",
+        "plain": "283,5 tr"
+       },
+       {
+        "html": "+21 tr/tháng; hòa vốn ở 83,33% (rủi ro kéo mặt bằng giá toàn tòa nhà xuống)",
+        "plain": "+21 tr/tháng; hòa vốn ở 83,33% (rủi ro kéo mặt bằng giá toàn tòa nhà xuống)"
+       }
+      ],
+      [
+       {
+        "html": "Giảm giá 5%",
+        "plain": "Giảm giá 5%"
+       },
+       {
+        "html": "332.500 đ",
+        "plain": "332.500 đ"
+       },
+       {
+        "html": "85%",
+        "plain": "85%"
+       },
+       {
+        "html": "282,6 tr",
+        "plain": "282,6 tr"
+       },
+       {
+        "html": "+20,1 tr/tháng; hòa vốn ở 78,95% — an toàn hơn giảm sâu 10%",
+        "plain": "+20,1 tr/tháng; hòa vốn ở 78,95% — an toàn hơn giảm sâu 10%"
+       }
+      ],
+      [
+       {
+        "html": "Cải tạo ~600 tr + Giữ giá",
+        "plain": "Cải tạo ~600 tr + Giữ giá"
+       },
+       {
+        "html": "350.000 đ",
+        "plain": "350.000 đ"
+       },
+       {
+        "html": "90%",
+        "plain": "90%"
+       },
+       {
+        "html": "315,0 tr",
+        "plain": "315,0 tr"
+       },
+       {
+        "html": "+52,5 tr/tháng; hoàn vốn gộp ~11,4 tháng và giữ vững định vị giá tòa nhà",
+        "plain": "+52,5 tr/tháng; hoàn vốn gộp ~11,4 tháng và giữ vững định vị giá tòa nhà"
+       }
+      ]
+     ],
+     "reveal": "ex03-th3"
+    }
+   ],
+   "activity": "ex03-th3",
+   "id": "s4"
+  },
+  {
+   "title": "Tổng kết Buổi 3",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Sản phẩm mang về sau Buổi 3: <strong>Dashboard quản trị, bộ KPI chuẩn, phân tích Pareto chi phí công trình và mô hình mô phỏng kịch bản</strong> có thể tái sử dụng cho mọi đợt rà soát giá thuê hoặc đầu tư cải tạo.",
+     "plain": "Sản phẩm mang về sau Buổi 3: Dashboard quản trị, bộ KPI chuẩn, phân tích Pareto chi phí công trình và mô hình mô phỏng kịch bản có thể tái sử dụng cho mọi đợt rà soát giá thuê hoặc đầu tư cải tạo.",
+     "callout": "apply"
+    },
+    {
+     "t": "activity",
+     "id": "ex03-review",
+     "title": "Câu hỏi ôn tập Buổi 3",
+     "inline": false
+    }
+   ],
+   "id": "s5"
+  },
+  {
+   "title": "Ghi chú cho giảng viên",
+   "kind": "teacher",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Thời lượng",
+        "plain": "Thời lượng"
+       },
+       {
+        "html": "Nhịp triển khai (180 phút)",
+        "plain": "Nhịp triển khai (180 phút)"
+       }
+      ],
+      [
+       {
+        "html": "10 phút",
+        "plain": "10 phút"
+       },
+       {
+        "html": "Câu hỏi mở đầu & thảo luận cách ra quyết định giảm giá vs cải tạo.",
+        "plain": "Câu hỏi mở đầu & thảo luận cách ra quyết định giảm giá vs cải tạo."
+       }
+      ],
+      [
+       {
+        "html": "35 phút",
+        "plain": "35 phút"
+       },
+       {
+        "html": "Lý thuyết 4 cấp độ phân tích, chất lượng dữ liệu, Pareto 80/20 và demo trực tiếp Dashboard + Simulator.",
+        "plain": "Lý thuyết 4 cấp độ phân tích, chất lượng dữ liệu, Pareto 80/20 và demo trực tiếp Dashboard + Simulator."
+       }
+      ],
+      [
+       {
+        "html": "10 phút",
+        "plain": "10 phút"
+       },
+       {
+        "html": "Kiểm tra nhanh 4 câu.",
+        "plain": "Kiểm tra nhanh 4 câu."
+       }
+      ],
+      [
+       {
+        "html": "65 phút",
+        "plain": "65 phút"
+       },
+       {
+        "html": "Thực hành phân tích file CSV 4 tòa nhà & bài toán hoàn vốn cải tạo trên ChatGPT/Claude + Excel.",
+        "plain": "Thực hành phân tích file CSV 4 tòa nhà & bài toán hoàn vốn cải tạo trên ChatGPT/Claude + Excel."
+       }
+      ],
+      [
+       {
+        "html": "60 phút",
+        "plain": "60 phút"
+       },
+       {
+        "html": "Hoàn thiện Phiếu Thực hành 3, trình bày kịch bản của học viên, phản biện và công bố gợi ý.",
+        "plain": "Hoàn thiện Phiếu Thực hành 3, trình bày kịch bản của học viên, phản biện và công bố gợi ý."
+       }
+      ]
+     ]
+    }
+   ],
+   "id": "s6"
+  }
+ ],
+ "activities": [
+  {
+   "id": "ex03-opening",
+   "type": "open",
+   "scope": "student",
+   "title": "Câu hỏi mở đầu buổi học",
+   "intro": "Trả lời dựa trên trải nghiệm điều hành thực tế của bạn trước khi vào bài.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Hiện tại mỗi tháng bạn nhìn bao nhiêu chỉ số (KPI) để biết tình hình kinh doanh các tòa nhà? Chỉ số nào thường phải đợi nhân viên tổng hợp lâu nhất?"
+    },
+    {
+     "id": "q2",
+     "text": "Khi một tòa nhà có tỷ lệ lấp đầy thấp (ví dụ 74%), bạn thường cân nhắc giảm giá thuê hay đầu tư cải tạo trước? Cơ sở nào để quyết định?"
+    }
+   ]
+  },
+  {
+   "id": "ex03-check",
+   "type": "mcq",
+   "scope": "student",
+   "title": "Kiểm tra nhanh Buổi 3",
+   "intro": "4 câu về 4 cấp độ phân tích dữ liệu, điểm hòa vốn giảm giá và phân tích chi phí.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Câu hỏi 'Tòa nhà C đang có tỷ lệ lấp đầy 74% trong tháng 11' thuộc cấp độ phân tích nào?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Descriptive Analytics (Mô tả)"
+      },
+      {
+       "key": "B",
+       "text": "Diagnostic Analytics (Chẩn đoán)"
+      },
+      {
+       "key": "C",
+       "text": "Predictive Analytics (Dự báo)"
+      },
+      {
+       "key": "D",
+       "text": "Prescriptive Analytics (Khuyến nghị)"
+      }
+     ],
+     "correct": "A",
+     "explain": "Descriptive Analytics trả lời câu hỏi 'Điều gì đã xảy ra?' dựa trên số liệu thực tế."
+    },
+    {
+     "id": "q2",
+     "text": "Một sàn văn phòng đang lấp đầy 75%. Nếu giảm giá thuê 10%, tỷ lệ lấp đầy tối thiểu cần đạt để KHÔNG bị hụt doanh thu là bao nhiêu?",
+     "options": [
+      {
+       "key": "A",
+       "text": "80,00%"
+      },
+      {
+       "key": "B",
+       "text": "83,33%"
+      },
+      {
+       "key": "C",
+       "text": "85,00%"
+      },
+      {
+       "key": "D",
+       "text": "90,00%"
+      }
+     ],
+     "correct": "B",
+     "explain": "Công thức hòa vốn doanh thu: 75% ÷ (1 − 10%) = 75% ÷ 0,9 = 83,33%. Nếu giảm giá 10% mà chỉ lấp đầy được 81%, doanh thu sẽ giảm so với hiện tại!"
+    },
+    {
+     "id": "q3",
+     "text": "Khi phân tích bảng báo giá cải tạo Tầng 5 (đã bóc tách từ Buổi 2), áp dụng nguyên lý Pareto (80/20) giúp Giám đốc làm gì?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Cắt bỏ 80% hạng mục trong báo giá"
+      },
+      {
+       "key": "B",
+       "text": "Xác định 3–4 hạng mục chiếm 70–80% tổng giá trị gói thầu (như sàn thảm, điện chiếu sáng, vách/trần thạch cao) để tập trung đàm phán đơn giá"
+      },
+      {
+       "key": "C",
+       "text": "Chỉ trả 20% tiền cho nhà thầu"
+      },
+      {
+       "key": "D",
+       "text": "Bỏ qua bước kiểm tra PCCC"
+      }
+     ],
+     "correct": "B",
+     "explain": "Tập trung thương thảo ở 3–4 hạng mục chiếm tỷ trọng ngân sách lớn nhất mang lại hiệu quả tiết kiệm cao hơn nhiều so với mặc cả các mục nhỏ lẻ."
+    },
+    {
+     "id": "q4",
+     "text": "Khi dùng mô hình mô phỏng giảm giá thuê do AI tạo ra, yếu tố nào Giám đốc cần nhắc AI bổ sung để đánh giá LỢI NHUẬN thực thay vì chỉ nhìn DOANH THU?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Màu sắc biểu đồ"
+      },
+      {
+       "key": "B",
+       "text": "Chi phí vận hành biến đổi tăng thêm, hoa hồng môi giới, thời gian miễn tiền thuê (fit-out) và thuế"
+      },
+      {
+       "key": "C",
+       "text": "Tên font chữ trên Dashboard"
+      },
+      {
+       "key": "D",
+       "text": "Số trang của báo cáo"
+      }
+     ],
+     "correct": "B",
+     "explain": "Doanh thu tăng chưa chắc lợi nhuận tăng nếu chi phí cải tạo, miễn tiền thuê 1–2 tháng hoặc hoa hồng môi giới ăn hết phần chênh lệch."
+    }
+   ]
+  },
+  {
+   "id": "ex03-th3",
+   "type": "practice",
+   "scope": "student",
+   "title": "Thực hành 3 – Dashboard Quản trị, Phân tích Chi phí & Mô phỏng Kịch bản",
+   "section": "s4",
+   "intro": "Dùng file dữ liệu 4 tòa nhà An Phát Office (6 tháng) và kết quả báo giá Tầng 5 để phân tích nguyên nhân Tòa nhà C, tính điểm hòa vốn và đề xuất phương án.",
+   "fields": [
+    {
+     "type": "board",
+     "key": "mo_hinh_quyet_dinh",
+     "size": [
+      1620,
+      720
+     ],
+     "label": "Bản đồ Phân tích KPI 4 Cấp độ & Mô phỏng Phương án Kinh doanh (Tòa nhà C)",
+     "hint": "Điền phát hiện ở từng cấp độ phân tích cho Tòa nhà C (lấp đầy 74%, công nợ 85 tr) và nối với kịch bản hành động kèm ngưỡng hòa vốn.",
+     "steps": [
+      "Ở cột ①, ghi chỉ số thực trạng (Descriptive) và nguyên nhân chính (Diagnostic) của Tòa nhà C.",
+      "Ở cột ②, ghi dự báo rủi ro Q4 (Predictive) và so sánh 2 phương án hành động (Prescriptive).",
+      "Kéo dây nối từ dữ liệu thực trạng → nguyên nhân → phương án được Giám đốc lựa chọn."
+     ],
+     "zones": [
+      {
+       "x": 20,
+       "y": 20,
+       "w": 760,
+       "h": 680,
+       "label": "① Chẩn đoán từ dữ liệu 4 tòa nhà",
+       "color": "blue",
+       "hint": "Descriptive (Điều gì) → Diagnostic (Tại sao)"
+      },
+      {
+       "x": 820,
+       "y": 20,
+       "w": 780,
+       "h": 680,
+       "label": "② Dự báo & Kịch bản ra quyết định",
+       "color": "green",
+       "hint": "Predictive (Sắp tới) → Prescriptive (Nên làm gì)"
+      }
+     ],
+     "kinds": [
+      {
+       "kind": "diag",
+       "label": "Phân tích hiện trạng",
+       "color": "blue",
+       "icon": "📊",
+       "add": false,
+       "options": [
+        "Descriptive (Mô tả)",
+        "Diagnostic (Chẩn đoán)"
+       ],
+       "optionLabel": "Cấp độ…",
+       "tones": {
+        "Descriptive (Mô tả)": "info",
+        "Diagnostic (Chẩn đoán)": "warn"
+       },
+       "hint": "Con số KPI cụ thể từ file dữ liệu 6 tháng"
+      },
+      {
+       "kind": "plan",
+       "label": "Dự báo & Phương án",
+       "color": "green",
+       "icon": "🎯",
+       "add": false,
+       "options": [
+        "Predictive (Dự báo)",
+        "Prescriptive (Khuyến nghị)"
+       ],
+       "optionLabel": "Cấp độ…",
+       "tones": {
+        "Predictive (Dự báo)": "warn",
+        "Prescriptive (Khuyến nghị)": "ok"
+       },
+       "props": [
+        {
+         "key": "chi_so",
+         "label": "Ngưỡng định lượng",
+         "placeholder": "VD: Hòa vốn 83,33% / ROI 12 tháng"
+        }
+       ],
+       "hint": "Kịch bản định lượng, điểm hòa vốn & thời gian hoàn vốn"
+      },
+      {
+       "kind": "note",
+       "label": "Ghi chú",
+       "color": "slate",
+       "icon": "📝",
+       "add": true,
+       "hint": "Ý tưởng hoặc câu hỏi cần trao đổi thêm…"
+      }
+     ],
+     "nodes": [
+      {
+       "id": "a_desc",
+       "kind": "diag",
+       "x": 50,
+       "y": 90,
+       "locked": true,
+       "title": "1. Thực trạng Tòa nhà C (T11/2026)"
+      },
+      {
+       "id": "a_diag",
+       "kind": "diag",
+       "x": 50,
+       "y": 390,
+       "locked": true,
+       "title": "2. Nguyên nhân lấp đầy thấp & công nợ cao"
+      },
+      {
+       "id": "a_pred",
+       "kind": "plan",
+       "x": 850,
+       "y": 70,
+       "locked": true,
+       "title": "3. Dự báo rủi ro nếu không can thiệp (30 ngày tới)"
+      },
+      {
+       "id": "a_opt1",
+       "kind": "plan",
+       "x": 850,
+       "y": 285,
+       "locked": true,
+       "title": "4. Phương án A – Giảm giá thuê 10%"
+      },
+      {
+       "id": "a_opt2",
+       "kind": "plan",
+       "x": 850,
+       "y": 500,
+       "locked": true,
+       "title": "5. Phương án B – Cải tạo Tầng 5 + Giữ giá & phân khúc"
+      }
+     ],
+     "links": [
+      {
+       "a": "diag",
+       "b": "diag",
+       "fields": [
+        {
+         "key": "nguyen_nhan",
+         "label": "Mối liên hệ",
+         "placeholder": "VD: Giá cao hơn mặt bằng + trần cũ"
+        }
+       ]
+      },
+      {
+       "a": "diag",
+       "b": "plan",
+       "fields": [
+        {
+         "key": "tac_dong",
+         "label": "Cơ sở quyết định",
+         "placeholder": "VD: 5 HĐ sắp hết hạn tại Tòa C"
+        }
+       ]
+      },
+      {
+       "a": "plan",
+       "b": "plan",
+       "fields": [
+        {
+         "key": "so_sanh",
+         "label": "So sánh kịch bản",
+         "placeholder": "VD: Kết hợp cải tạo + ưu đãi chọn lọc"
+        }
+       ]
+      }
+     ],
+     "goals": [
+      {
+       "type": "tagged",
+       "kind": [
+        "diag",
+        "plan"
+       ],
+       "text": "Gắn đúng cấp độ phân tích cho cả 5 thẻ"
+      },
+      {
+       "type": "filled",
+       "kind": [
+        "diag",
+        "plan"
+       ],
+       "text": "Điền đủ con số và phân tích cho cả 5 thẻ"
+      },
+      {
+       "type": "props",
+       "kind": "plan",
+       "fields": [
+        "chi_so"
+       ],
+       "text": "Điền ngưỡng định lượng cho phần dự báo và 2 phương án"
+      },
+      {
+       "type": "links",
+       "min": 3,
+       "text": "Nối luồng từ Thực trạng → Nguyên nhân → Dự báo/Phương án"
+      }
+     ],
+     "summary": {
+      "type": "cards",
+      "kind": [
+       "diag",
+       "plan"
+      ],
+      "title": "Tổng hợp Phân tích 4 Cấp độ & Kịch bản Tòa nhà C",
+      "cols": [
+       {
+        "key": "title",
+        "label": "Bước"
+       },
+       {
+        "key": "tag",
+        "label": "Cấp độ"
+       },
+       {
+        "key": "chi_so",
+        "label": "Ngưỡng"
+       },
+       {
+        "key": "text",
+        "label": "Phân tích"
+       }
+      ]
+     }
+    },
+    {
+     "type": "table",
+     "key": "bang_kpi_toa_nha",
+     "label": "Tổng hợp KPI tháng 11/2026 theo từng tòa nhà (từ file CSV)",
+     "columns": [
+      {
+       "key": "toa",
+       "label": "Tòa nhà"
+      },
+      {
+       "key": "lap_day",
+       "label": "Tỷ lệ lấp đầy (%)"
+      },
+      {
+       "key": "doanh_thu",
+       "label": "Tổng doanh thu T11 (tr)"
+      },
+      {
+       "key": "loi_nhuan",
+       "label": "Lợi nhuận gộp vận hành (DT − CP, tr)"
+      },
+      {
+       "key": "cong_no",
+       "label": "Công nợ quá hạn (tr)"
+      },
+      {
+       "key": "uu_tien",
+       "label": "Mức ưu tiên xử lý",
+       "options": [
+        "Ưu tiên cao",
+        "Theo dõi",
+        "Ổn định"
+       ]
+      }
+     ],
+     "rows": [
+      {
+       "toa": "Tòa nhà A"
+      },
+      {
+       "toa": "Tòa nhà B"
+      },
+      {
+       "toa": "Tòa nhà C"
+      },
+      {
+       "toa": "Tòa nhà D"
+      }
+     ],
+     "min_rows": 3
+    },
+    {
+     "type": "table",
+     "key": "bang_kich_ban",
+     "label": "So sánh 3 kịch bản khai thác diện tích trống Tòa nhà C (1.000 m², giá 350k/m², lấp đầy hiện tại 75%)",
+     "columns": [
+      {
+       "key": "kich_ban",
+       "label": "Kịch bản"
+      },
+      {
+       "key": "gia_moi",
+       "label": "Đơn giá mới (đ/m²)"
+      },
+      {
+       "key": "lap_day_kv",
+       "label": "Lấp đầy kỳ vọng (%)"
+      },
+      {
+       "key": "dt_moi",
+       "label": "Doanh thu/tháng (tr)"
+      },
+      {
+       "key": "hoa_von",
+       "label": "Lấp đầy hòa vốn / Ghi chú hoàn vốn"
+      }
+     ],
+     "rows": null,
+     "min_rows": 3,
+     "hint": "So sánh: (1) Giảm giá 10% lên 90%; (2) Giảm giá 5% lên 85%; (3) Cải tạo 600 tr giữ nguyên giá 350k kéo lên 90%."
+    },
+    {
+     "type": "textarea",
+     "key": "quyet_dinh_ceo",
+     "label": "Khuyến nghị quyết định cuối cùng của Giám đốc cho Tòa nhà C (tối đa 6 dòng)",
+     "hint": "Nêu rõ chọn phương án nào, điều kiện kiểm soát kèm theo và mốc rà soát sau 60 ngày."
+    }
+   ]
+  },
+  {
+   "id": "ex03-review",
+   "type": "open",
+   "scope": "student",
+   "title": "Câu hỏi ôn tập",
+   "intro": "Tự trả lời từng câu bằng ngôn ngữ quản trị của bạn. Gợi ý đáp án hiện ra khi giảng viên công bố.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Trình bày ngắn gọn 4 cấp độ phân tích dữ liệu và lấy ví dụ cho mỗi cấp độ trong hoạt động cho thuê văn phòng.",
+     "answer": "Descriptive: Tòa C lấp đầy 74%, công nợ 85 tr; Diagnostic: do trần cũ, giá chưa cạnh tranh và 2 khách lớn chậm trả; Predictive: có 5 HĐ sắp hết hạn trong 30 ngày nguy cơ giảm lấp đầy xuống <65%; Prescriptive: ưu tiên cải tạo Tầng 5 + chính sách giữ khách tái ký chọn lọc thay vì giảm giá đại trà."
+    },
+    {
+     "id": "q2",
+     "text": "Vì sao nên yêu cầu AI xây dựng công cụ mô phỏng có biến số (Excel/Web tương tác) thay vì chỉ hỏi AI 'Tôi có nên giảm giá 10% không?'?",
+     "answer": "Vì câu trả lời văn bản chỉ mang tính định tính; mô hình có tham số cho phép Giám đốc tự thay đổi mức giảm giá, tỷ lệ lấp đầy kỳ vọng và chi phí cải tạo để nhìn thấy ngay điểm hòa vốn và rủi ro định lượng."
+    }
+   ]
+  }
+ ]
+}

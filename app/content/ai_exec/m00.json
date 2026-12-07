@@ -1,0 +1,379 @@
+{
+ "no": 0,
+ "title": "AI for Executives – Tổng quan khóa học",
+ "short": "Tổng quan",
+ "sections": [
+  {
+   "title": "Định hướng chương trình đào tạo",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<strong>AI FOR EXECUTIVES – ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG QUẢN TRỊ, KIỂM SOÁT VÀ TỰ ĐỘNG HÓA DOANH NGHIỆP</strong> là chương trình đào tạo thực chiến thiết kế riêng cho Giám đốc và Ban lãnh đạo doanh nghiệp kinh doanh, cho thuê văn phòng.",
+     "plain": "AI FOR EXECUTIVES – ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG QUẢN TRỊ, KIỂM SOÁT VÀ TỰ ĐỘNG HÓA DOANH NGHIỆP là chương trình đào tạo thực chiến thiết kế riêng cho Giám đốc và Ban lãnh đạo doanh nghiệp kinh doanh, cho thuê văn phòng."
+    },
+    {
+     "t": "quote",
+     "html": "Trọng tâm của chương trình là chuyển đổi tư duy từ <strong>AI hỗ trợ thực hiện công việc</strong> sang <strong>AI hỗ trợ bóc tách dữ liệu, kiểm soát chất lượng, quản trị, ra quyết định và tự động hóa hoạt động doanh nghiệp.</strong>",
+     "plain": "Trọng tâm của chương trình là chuyển đổi tư duy từ AI hỗ trợ thực hiện công việc sang AI hỗ trợ bóc tách dữ liệu, kiểm soát chất lượng, quản trị, ra quyết định và tự động hóa hoạt động doanh nghiệp."
+    },
+    {
+     "t": "p",
+     "html": "Thay vì học rời rạc nhiều phần mềm, toàn bộ 6 buổi (18 giờ, 30% lý thuyết – 70% thực hành) đi theo <strong>một dự án xuyên suốt</strong> trên doanh nghiệp mẫu giả lập <strong>An Phát Office</strong> (4 tòa nhà A, B, C, D) với đầy đủ nghiệp vụ thực tế: quản lý hợp đồng thuê, diện tích trống, công nợ, doanh thu, <strong>bóc tách báo giá công trình cải tạo/fit-out, bảo trì MEP, hồ sơ đấu thầu</strong>, chính sách vận hành và báo cáo quản trị.",
+     "plain": "Thay vì học rời rạc nhiều phần mềm, toàn bộ 6 buổi (18 giờ, 30% lý thuyết – 70% thực hành) đi theo một dự án xuyên suốt trên doanh nghiệp mẫu giả lập An Phát Office (4 tòa nhà A, B, C, D) với đầy đủ nghiệp vụ thực tế: quản lý hợp đồng thuê, diện tích trống, công nợ, doanh thu, bóc tách báo giá công trình cải tạo/fit-out, bảo trì MEP, hồ sơ đấu thầu, chính sách vận hành và báo cáo quản trị.",
+     "callout": "example"
+    },
+    {
+     "t": "figure",
+     "html": "<svg class=\"dg\" viewBox=\"0 0 720 240\" role=\"img\" aria-label=\"Sáu cấp độ ứng dụng AI dành cho Giám đốc công ty cho thuê văn phòng\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-6cap-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-6cap-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-6cap-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-6cap-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-6cap-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"8\" y=\"126\" width=\"110\" height=\"68\" rx=\"8\" class=\"box\"/><text x=\"63.0\" y=\"144\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 1</text><text x=\"63.0\" y=\"164\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Assistant</text><text x=\"63.0\" y=\"181\" font-size=\"10.5\" text-anchor=\"middle\">Word, Excel</text><rect x=\"126\" y=\"104\" width=\"110\" height=\"90\" rx=\"8\" class=\"r-brand\"/><text x=\"181.0\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 2</text><text x=\"181.0\" y=\"142\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Extractor</text><text x=\"181.0\" y=\"159\" font-size=\"10.5\" text-anchor=\"middle\">Bóc tách, soát lỗi</text><rect x=\"244\" y=\"82\" width=\"110\" height=\"112\" rx=\"8\" class=\"r-brand\"/><text x=\"299.0\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 3</text><text x=\"299.0\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Analyst</text><text x=\"299.0\" y=\"137\" font-size=\"10.5\" text-anchor=\"middle\">KPI, kịch bản</text><rect x=\"362\" y=\"60\" width=\"110\" height=\"134\" rx=\"8\" class=\"r-acc\"/><text x=\"417.0\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 4</text><text x=\"417.0\" y=\"98\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Knowledge</text><text x=\"417.0\" y=\"115\" font-size=\"10.5\" text-anchor=\"middle\">Tri thức, bảo mật</text><rect x=\"480\" y=\"38\" width=\"110\" height=\"156\" rx=\"8\" class=\"r-brand\"/><text x=\"535.0\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 5</text><text x=\"535.0\" y=\"76\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Automation</text><text x=\"535.0\" y=\"93\" font-size=\"10.5\" text-anchor=\"middle\">Tự động quy trình</text><rect x=\"598\" y=\"16\" width=\"110\" height=\"178\" rx=\"8\" class=\"r-ok\"/><text x=\"653.0\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 6</text><text x=\"653.0\" y=\"54\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Application</text><text x=\"653.0\" y=\"71\" font-size=\"10.5\" text-anchor=\"middle\">Web App nội bộ</text><line x1=\"10\" y1=\"212\" x2=\"708\" y2=\"212\" class=\"l-brand\" marker-end=\"url(#ex-6cap-brand)\"/><text x=\"360\" y=\"230\" font-size=\"11.5\" text-anchor=\"middle\" class=\"f-mut\">Dự án xuyên suốt: Dữ liệu An Phát Office đi qua cả 6 buổi từ bảng Excel đến Web App quản trị</text></svg>",
+     "caption": "Sáu cấp độ ứng dụng AI xuyên suốt 6 buổi dành cho Giám đốc",
+     "plain": "Sáu cấp độ ứng dụng AI xuyên suốt 6 buổi dành cho Giám đốc"
+    }
+   ],
+   "id": "s0"
+  },
+  {
+   "title": "Tổng quan lộ trình 6 buổi",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Buổi",
+        "plain": "Buổi"
+       },
+       {
+        "html": "Cấp độ & Chủ đề",
+        "plain": "Cấp độ & Chủ đề"
+       },
+       {
+        "html": "Sản phẩm đầu ra",
+        "plain": "Sản phẩm đầu ra"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Buổi 1</strong><br><em>(Đã học)</em>",
+        "plain": "Buổi 1(Đã học)"
+       },
+       {
+        "html": "AI Assistant – AI trong Excel, Word",
+        "plain": "AI Assistant – AI trong Excel, Word"
+       },
+       {
+        "html": "Sử dụng AI trực tiếp trong công cụ văn phòng và chuẩn hóa nền tảng prompt",
+        "plain": "Sử dụng AI trực tiếp trong công cụ văn phòng và chuẩn hóa nền tảng prompt"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Buổi 2</strong>",
+        "plain": "Buổi 2"
+       },
+       {
+        "html": "AI Extractor & Reviewer – Bóc tách tài liệu & kiểm soát công việc",
+        "plain": "AI Extractor & Reviewer – Bóc tách tài liệu & kiểm soát công việc"
+       },
+       {
+        "html": "Bộ quy trình & Prompt bóc tách báo giá công trình/hồ sơ thầu, so sánh nhà thầu (Bid Leveling), kiểm tra hợp đồng và công nợ",
+        "plain": "Bộ quy trình & Prompt bóc tách báo giá công trình/hồ sơ thầu, so sánh nhà thầu (Bid Leveling), kiểm tra hợp đồng và công nợ"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Buổi 3</strong>",
+        "plain": "Buổi 3"
+       },
+       {
+        "html": "AI Analyst – Phân tích dữ liệu và hỗ trợ ra quyết định",
+        "plain": "AI Analyst – Phân tích dữ liệu và hỗ trợ ra quyết định"
+       },
+       {
+        "html": "Dashboard quản trị 4 tòa nhà, phân tích cơ cấu chi phí công trình và mô hình mô phỏng giảm giá thuê",
+        "plain": "Dashboard quản trị 4 tòa nhà, phân tích cơ cấu chi phí công trình và mô hình mô phỏng giảm giá thuê"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Buổi 4</strong>",
+        "plain": "Buổi 4"
+       },
+       {
+        "html": "AI Knowledge & Security – Quản trị tri thức và bảo mật dữ liệu",
+        "plain": "AI Knowledge & Security – Quản trị tri thức và bảo mật dữ liệu"
+       },
+       {
+        "html": "Trợ lý AI nội bộ bám Sổ tay chính sách và bộ quy tắc bảo mật 4 cấp độ (gồm dự toán, giá thầu, CCCD)",
+        "plain": "Trợ lý AI nội bộ bám Sổ tay chính sách và bộ quy tắc bảo mật 4 cấp độ (gồm dự toán, giá thầu, CCCD)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Buổi 5</strong>",
+        "plain": "Buổi 5"
+       },
+       {
+        "html": "AI Automation – Tự động hóa quy trình vận hành",
+        "plain": "AI Automation – Tự động hóa quy trình vận hành"
+       },
+       {
+        "html": "Ít nhất 01 quy trình tự động chạy thật (Cảnh báo công nợ 08:00 hoặc Tự động bóc tách báo giá PDF vào Google Sheets)",
+        "plain": "Ít nhất 01 quy trình tự động chạy thật (Cảnh báo công nợ 08:00 hoặc Tự động bóc tách báo giá PDF vào Google Sheets)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Buổi 6</strong>",
+        "plain": "Buổi 6"
+       },
+       {
+        "html": "AI Application – Xây dựng ứng dụng bằng AI",
+        "plain": "AI Application – Xây dựng ứng dụng bằng AI"
+       },
+       {
+        "html": "Web App Office Manager quản lý hợp đồng–công nợ chạy trên Google Apps Script + Google Sheets",
+        "plain": "Web App Office Manager quản lý hợp đồng–công nợ chạy trên Google Apps Script + Google Sheets"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<strong>Tùy chọn mở rộng:</strong> Nếu doanh nghiệp có mảng đầu tư xây dựng/cải tạo/đấu thầu với khối lượng bảng khối lượng (BOQ) dài hàng trăm dòng, Buổi 2 có thể tách thành 2 buổi (tổng 7 buổi) để thực hành sâu trực tiếp trên hồ sơ thật.",
+     "plain": "Tùy chọn mở rộng: Nếu doanh nghiệp có mảng đầu tư xây dựng/cải tạo/đấu thầu với khối lượng bảng khối lượng (BOQ) dài hàng trăm dòng, Buổi 2 có thể tách thành 2 buổi (tổng 7 buổi) để thực hành sâu trực tiếp trên hồ sơ thật.",
+     "callout": "apply"
+    }
+   ],
+   "id": "s1"
+  },
+  {
+   "title": "Thư viện Prompt mẫu dành cho Giám đốc",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Dưới đây là 3 mẫu câu lệnh cốt lõi dùng xuyên suốt khóa học. Bạn có thể bấm <strong>Sao chép</strong> để dùng ngay trên ChatGPT hoặc Claude.",
+     "plain": "Dưới đây là 3 mẫu câu lệnh cốt lõi dùng xuyên suốt khóa học. Bạn có thể bấm Sao chép để dùng ngay trên ChatGPT hoặc Claude."
+    },
+    {
+     "t": "h3",
+     "text": "1. Prompt bóc tách & so sánh chéo báo giá công trình / hồ sơ đấu thầu"
+    },
+    {
+     "t": "code",
+     "text": "Bạn đóng vai trò kỹ sư kinh tế xây dựng kiêm chuyên viên thẩm định đấu thầu của công ty quản lý và cho thuê văn phòng.\nNhiệm vụ của bạn là bóc tách dữ liệu từ các file báo giá công trình / bảng khối lượng (BOQ) đính kèm và lập bảng so sánh các nhà thầu một cách trung thực, không tự suy diễn.\n\nHãy thực hiện:\n1. Bóc tách đầy đủ từng hạng mục ra bảng chuẩn: STT | Hạng mục | Quy cách / Vật tư / Xuất xứ | ĐVT | Khối lượng | Đơn giá | Thành tiền | Ghi chú & Trang/Dòng nguồn. Tuyệt đối không gộp dòng hoặc bỏ sót dòng.\n2. Chuẩn hóa và đối chiếu ngang các hạng mục tương ứng giữa các nhà thầu (kể cả khi đặt tên hoặc dùng ĐVT khác nhau).\n3. Chỉ rõ các rủi ro: hạng mục báo thiếu, đơn giá chênh >15-20%, lỗi phép nhân Khối lượng × Đơn giá, và các điều kiện loại trừ (chưa VAT, chưa nhân công, vận chuyển phế thải, thi công ngoài giờ, nghiệm thu PCCC, bảo hành, tiến độ).\n4. Lập danh sách câu hỏi cụ thể cần gửi từng nhà thầu để làm rõ trước khi thương thảo.\n\nQuy tắc bắt buộc: Mọi phát hiện phải ghi rõ trích dẫn tài liệu nào, trang/mục nào. Nếu tài liệu mờ hoặc thiếu thông tin, ghi rõ \"Chưa thể xác minh từ tài liệu gốc\"."
+    },
+    {
+     "t": "h3",
+     "text": "2. Prompt kiểm soát nội bộ (Hợp đồng, Báo cáo, Đề xuất chi phí)"
+    },
+    {
+     "t": "code",
+     "text": "Bạn đóng vai trò chuyên viên kiểm soát nội bộ của công ty cho thuê văn phòng.\nNhiệm vụ của bạn không phải soạn thảo lại tài liệu mà là kiểm tra, phát hiện sai sót và đánh giá rủi ro.\n\nHãy thực hiện:\n1. Kiểm tra tính đầy đủ của thông tin.\n2. Phát hiện những nội dung mâu thuẫn hoặc bất lợi cho bên cho thuê.\n3. Đối chiếu số liệu với tài liệu nguồn.\n4. Xác định rủi ro tài chính, pháp lý và vận hành.\n5. Phát hiện những nhận định không có căn cứ và đề xuất nội dung yêu cầu nhân viên giải trình.\n\nTrình bày theo bảng: Vị trí sai sót | Nội dung phát hiện | Căn cứ | Mức độ rủi ro | Phương án xử lý.\nKhông tự suy diễn dữ liệu còn thiếu. Nếu không đủ căn cứ, ghi rõ \"Chưa thể xác minh\"."
+    },
+    {
+     "t": "h3",
+     "text": "3. Prompt phân tích kịch bản ra quyết định kinh doanh"
+    },
+    {
+     "t": "code",
+     "text": "Bạn đóng vai trò chuyên gia phân tích tài chính bất động sản thương mại.\nDựa trên bảng dữ liệu vận hành 4 tòa nhà đính kèm:\n1. Chỉ ra tòa nhà có hiệu quả thấp nhất về tỷ lệ lấp đầy, doanh thu/m² và công nợ quá hạn.\n2. Phân tích 3 giả thuyết nguyên nhân cần kiểm tra trước khi quyết định giảm giá thuê.\n3. Lập bảng so sánh 3 kịch bản (Giữ nguyên giá + Cải tạo / Giảm giá 5% / Giảm giá 10%) kèm tỷ lệ lấp đầy hòa vốn và rủi ro đi kèm.\nMọi con số tính toán phải trình bày rõ công thức để tôi kiểm chứng lại trên Excel."
+    }
+   ],
+   "id": "s2"
+  },
+  {
+   "title": "Bộ công cụ & Kho tài liệu luyện tập toàn khóa",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Công cụ",
+        "plain": "Công cụ"
+       },
+       {
+        "html": "Vai trò trong khóa",
+        "plain": "Vai trò trong khóa"
+       },
+       {
+        "html": "Buổi",
+        "plain": "Buổi"
+       }
+      ],
+      [
+       {
+        "html": "<strong>ChatGPT</strong> (kèm phân tích dữ liệu / Python)",
+        "plain": "ChatGPT (kèm phân tích dữ liệu / Python)"
+       },
+       {
+        "html": "Bóc tách tài liệu dài, kiểm tra, phân tích dữ liệu, sinh mã",
+        "plain": "Bóc tách tài liệu dài, kiểm tra, phân tích dữ liệu, sinh mã"
+       },
+       {
+        "html": "1–6",
+        "plain": "1–6"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Claude</strong>",
+        "plain": "Claude"
+       },
+       {
+        "html": "Kiểm tra chéo, bóc tách hợp đồng/hồ sơ thầu, dựng giao diện & lập trình",
+        "plain": "Kiểm tra chéo, bóc tách hợp đồng/hồ sơ thầu, dựng giao diện & lập trình"
+       },
+       {
+        "html": "1–6",
+        "plain": "1–6"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Excel & Word</strong>",
+        "plain": "Excel & Word"
+       },
+       {
+        "html": "Chuẩn hóa dữ liệu, kiểm chứng phép tính BOQ/báo giá, tài liệu nghiệp vụ",
+        "plain": "Chuẩn hóa dữ liệu, kiểm chứng phép tính BOQ/báo giá, tài liệu nghiệp vụ"
+       },
+       {
+        "html": "1–3",
+        "plain": "1–3"
+       }
+      ],
+      [
+       {
+        "html": "<strong>NotebookLM / Trợ lý AI tùy chỉnh</strong>",
+        "plain": "NotebookLM / Trợ lý AI tùy chỉnh"
+       },
+       {
+        "html": "Quản trị kho tri thức nội bộ có trích dẫn nguồn",
+        "plain": "Quản trị kho tri thức nội bộ có trích dẫn nguồn"
+       },
+       {
+        "html": "4",
+        "plain": "4"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Google Drive / SharePoint</strong>",
+        "plain": "Google Drive / SharePoint"
+       },
+       {
+        "html": "Lưu trữ và phân quyền tài liệu doanh nghiệp",
+        "plain": "Lưu trữ và phân quyền tài liệu doanh nghiệp"
+       },
+       {
+        "html": "4–6",
+        "plain": "4–6"
+       }
+      ],
+      [
+       {
+        "html": "<strong>n8n / Make / Power Automate</strong> (chọn 1)",
+        "plain": "n8n / Make / Power Automate (chọn 1)"
+       },
+       {
+        "html": "Tự động hóa quy trình cảnh báo & bóc tách tài liệu",
+        "plain": "Tự động hóa quy trình cảnh báo & bóc tách tài liệu"
+       },
+       {
+        "html": "5",
+        "plain": "5"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Google Sheets & Apps Script</strong>",
+        "plain": "Google Sheets & Apps Script"
+       },
+       {
+        "html": "CSDL thử nghiệm & xây dựng Web App chạy ngay trên trình duyệt",
+        "plain": "CSDL thử nghiệm & xây dựng Web App chạy ngay trên trình duyệt"
+       },
+       {
+        "html": "5–6",
+        "plain": "5–6"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<strong>Kho file luyện tập giả lập (An Phát Office):</strong> Mọi số liệu hoàn toàn giả lập để học viên thực hành an toàn mà không lộ dữ liệu thật của công ty.",
+     "plain": "Kho file luyện tập giả lập (An Phát Office): Mọi số liệu hoàn toàn giả lập để học viên thực hành an toàn mà không lộ dữ liệu thật của công ty."
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "html": "<a href=\"/static/labs/exec/bao_gia_nha_thau_A_minh_quan.txt\" download>bao_gia_nha_thau_A_minh_quan.txt</a> – Báo giá gói cải tạo Tầng 5 – Nhà thầu Minh Quân (cài lỗi nhân dòng #4, chưa VAT, chưa vận chuyển phế thải)",
+       "level": 0,
+       "plain": "bao_gia_nha_thau_A_minh_quan.txt – Báo giá gói cải tạo Tầng 5 – Nhà thầu Minh Quân (cài lỗi nhân dòng #4, chưa VAT, chưa vận chuyển phế thải)"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/bao_gia_nha_thau_B_hung_thinh.txt\" download>bao_gia_nha_thau_B_hung_thinh.txt</a> – Báo giá gói cải tạo Tầng 5 – Nhà thầu Hưng Thịnh (tổng rẻ hơn nhưng thiếu trần thạch cao, thiếu nghiệm thu PCCC, bảo hành 6 tháng)",
+       "level": 0,
+       "plain": "bao_gia_nha_thau_B_hung_thinh.txt – Báo giá gói cải tạo Tầng 5 – Nhà thầu Hưng Thịnh (tổng rẻ hơn nhưng thiếu trần thạch cao, thiếu nghiệm thu PCCC, bảo hành 6 tháng)"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/ho_so_moi_thau_fitout_tang5.md\" download>ho_so_moi_thau_fitout_tang5.md</a> – Hồ sơ mời thầu rút gọn gói cải tạo Tầng 5 Tòa C (8 hạng mục bắt buộc và điều kiện tiên quyết)",
+       "level": 0,
+       "plain": "ho_so_moi_thau_fitout_tang5.md – Hồ sơ mời thầu rút gọn gói cải tạo Tầng 5 Tòa C (8 hạng mục bắt buộc và điều kiện tiên quyết)"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/hop_dong_thue_v1.md\" download>hop_dong_thue_v1.md</a> – Hợp đồng thuê văn phòng phòng C-501 – Bản chuẩn công ty (V1)",
+       "level": 0,
+       "plain": "hop_dong_thue_v1.md – Hợp đồng thuê văn phòng phòng C-501 – Bản chuẩn công ty (V1)"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/hop_dong_thue_v2.md\" download>hop_dong_thue_v2.md</a> – Hợp đồng thuê văn phòng phòng C-501 – Bản khách hàng đề xuất sửa (V2, cài 5 thay đổi rủi ro)",
+       "level": 0,
+       "plain": "hop_dong_thue_v2.md – Hợp đồng thuê văn phòng phòng C-501 – Bản khách hàng đề xuất sửa (V2, cài 5 thay đổi rủi ro)"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/du_lieu_cho_thue_an_phat_2026.csv\" download>du_lieu_cho_thue_an_phat_2026.csv</a> – Dữ liệu vận hành 4 tòa nhà (A, B, C, D) 6 tháng T6–T11/2026 — mở trực tiếp bằng Excel hoặc tải lên ChatGPT/Claude",
+       "level": 0,
+       "plain": "du_lieu_cho_thue_an_phat_2026.csv – Dữ liệu vận hành 4 tòa nhà (A, B, C, D) 6 tháng T6–T11/2026 — mở trực tiếp bằng Excel hoặc tải lên ChatGPT/Claude"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/so_tay_chinh_sach_cho_thue_an_phat.md\" download>so_tay_chinh_sach_cho_thue_an_phat.md</a> – Sổ tay chính sách cho thuê & vận hành An Phát Office (5 mục chuẩn hóa để dựng trợ lý AI nội bộ Buổi 4)",
+       "level": 0,
+       "plain": "so_tay_chinh_sach_cho_thue_an_phat.md – Sổ tay chính sách cho thuê & vận hành An Phát Office (5 mục chuẩn hóa để dựng trợ lý AI nội bộ Buổi 4)"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/hop_dong_chua_du_lieu_nhay_cam.txt\" download>hop_dong_chua_du_lieu_nhay_cam.txt</a> – Hợp đồng mẫu chứa CCCD, số tài khoản, giá sàn nội bộ (giả lập) để thực hành ẩn danh hóa Buổi 4",
+       "level": 0,
+       "plain": "hop_dong_chua_du_lieu_nhay_cam.txt – Hợp đồng mẫu chứa CCCD, số tài khoản, giá sàn nội bộ (giả lập) để thực hành ẩn danh hóa Buổi 4"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/danh_sach_hop_dong_cong_no.csv\" download>danh_sach_hop_dong_cong_no.csv</a> – Bảng theo dõi 8 hợp đồng, công nợ quá hạn & lịch hết hạn (khớp bản tin tự động 08:00 Buổi 5)",
+       "level": 0,
+       "plain": "danh_sach_hop_dong_cong_no.csv – Bảng theo dõi 8 hợp đồng, công nợ quá hạn & lịch hết hạn (khớp bản tin tự động 08:00 Buổi 5)"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/email_khach_thue_mau.txt\" download>email_khach_thue_mau.txt</a> – Bộ 06 email khách thuê mẫu (Bảo trì / Thanh toán / Hợp đồng) để kiểm thử phân loại tự động Buổi 5",
+       "level": 0,
+       "plain": "email_khach_thue_mau.txt – Bộ 06 email khách thuê mẫu (Bảo trì / Thanh toán / Hợp đồng) để kiểm thử phân loại tự động Buổi 5"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/khung_google_apps_script_office_manager.txt\" download>khung_google_apps_script_office_manager.txt</a> – Mã khung Google Apps Script (Code.gs + Index.html) dựng Office Manager Mini App trong Buổi 6",
+       "level": 0,
+       "plain": "khung_google_apps_script_office_manager.txt – Mã khung Google Apps Script (Code.gs + Index.html) dựng Office Manager Mini App trong Buổi 6"
+      }
+     ]
+    }
+   ],
+   "id": "s3"
+  }
+ ],
+ "activities": []
+}

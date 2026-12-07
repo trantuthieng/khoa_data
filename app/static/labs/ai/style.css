@@ -1,42 +1,44 @@
 :root {
-  --bg: #f4f7f8;
+  --bg: #f5f5f7;
   --panel: #ffffff;
-  --ink: #142d45;
-  --muted: #5d7080;
-  --line: #dce6ea;
-  --brand: #087e8b;
+  --ink: #1d1d1f;
+  --muted: #7a7a7a;
+  --line: #e0e0e0;
+  --brand: #0066cc;
   --brand-ink: #ffffff;
-  --brand-soft: #e4f4f5;
-  --ok: #1f7a4c;
-  --ok-soft: #e6f6ed;
-  --warn: #a86400;
-  --warn-soft: #fff4db;
-  --bad: #b8291f;
-  --bad-soft: #fdebe9;
-  --code-bg: #eef3f6;
-  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --brand-soft: #e8f2fc;
+  --ok: #1d7a46;
+  --ok-soft: #eaf6ef;
+  --warn: #9a6700;
+  --warn-soft: #fdf5e4;
+  --bad: #c9302c;
+  --bad-soft: #fdecea;
+  --code-bg: #f5f5f7;
+  font-family: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: var(--ink);
   background: var(--bg);
-  font-size: 15px;
-  line-height: 1.55;
+  font-size: 16px;
+  line-height: 1.47;
+  letter-spacing: -0.02em;
+  -webkit-font-smoothing: antialiased;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #101b24;
-    --panel: #172634;
-    --ink: #e6f0f5;
-    --muted: #9eb3c2;
-    --line: #2a3e4f;
-    --brand: #63d2d6;
-    --brand-ink: #0b2228;
-    --brand-soft: #1d3b44;
-    --ok: #7be0ab;
-    --ok-soft: #1a382c;
-    --warn: #f5c05b;
-    --warn-soft: #3c321e;
-    --bad: #f48c84;
-    --bad-soft: #3d1f1e;
-    --code-bg: #0f1c27;
+    --bg: #161617;
+    --panel: #272729;
+    --ink: #ffffff;
+    --muted: #cccccc;
+    --line: #3a3a3d;
+    --brand: #2997ff;
+    --brand-ink: #ffffff;
+    --brand-soft: rgba(41, 151, 255, .16);
+    --ok: #5cc98a;
+    --ok-soft: rgba(92, 201, 138, .15);
+    --warn: #f0b44c;
+    --warn-soft: rgba(240, 180, 76, .16);
+    --bad: #ff6961;
+    --bad-soft: rgba(255, 105, 97, .16);
+    --code-bg: #1d1d1f;
   }
 }
 * { box-sizing: border-box; }
@@ -45,16 +47,16 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .92em; backgro
 
 /* ---------- khung trang ---------- */
 header {
-  background: #142d45; color: #fff;
-  padding: 16px max(20px, calc((100vw - 1280px) / 2));
+  background: #272729; color: #ffffff;
+  padding: 20px max(24px, calc((100vw - 1280px) / 2));
   display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
 }
-header h1 { font-size: 22px; margin: 0; letter-spacing: -.01em; }
-header p { margin: 2px 0 0; color: #a9c1d1; font-size: 13.5px; }
+header h1 { font-family: "SF Pro Display", system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 600; margin: 0; letter-spacing: -0.28px; }
+header p { margin: 4px 0 0; color: #cccccc; font-size: 14px; }
 .header-links { display: flex; gap: 8px; }
 .header-links a {
-  color: #fff; text-decoration: none; border: 1px solid #3c5b74; padding: 6px 12px;
-  border-radius: 8px; font-size: 13.5px; font-weight: 600;
+  color: #ffffff; text-decoration: none; border: 1px solid rgba(255,255,255,.22); padding: 7px 14px;
+  border-radius: 9999px; font-size: 13.5px; font-weight: 400;
 }
 .header-links a:hover { background: rgba(255,255,255,.12); }
 main { max-width: 1280px; padding: 20px 20px 64px; margin: auto; }
@@ -98,8 +100,8 @@ h3 { font-size: 15.5px; margin: 0 0 14px; display: flex; align-items: center; ga
 .grid-2 + .grid-2 { margin-top: 18px; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .stack { display: grid; gap: 18px; }
-.card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
-.card.result { border-top: 3px solid var(--brand); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; }
+.card.result { border-color: var(--brand); }
 .sticky { position: sticky; top: 12px; }
 .foot { display: flex; gap: 10px; align-items: center; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
 
@@ -119,13 +121,15 @@ textarea { resize: vertical; font-family: ui-monospace, Consolas, monospace; fon
 .row { display: flex; gap: 8px; align-items: center; margin-top: 12px; }
 .row input { flex: 1; }
 .btn {
-  display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; white-space: nowrap;
-  border-radius: 8px; border: 1px solid var(--line); background: var(--panel);
-  color: var(--ink); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; white-space: nowrap;
+  border-radius: 11px; border: 1px solid var(--line); background: var(--panel);
+  color: var(--ink); font: inherit; font-size: 14px; font-weight: 400; cursor: pointer;
+  transition: transform .12s ease, border-color .15s ease;
 }
-.btn:hover { border-color: var(--brand); }
-.btn.primary { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); padding: 8px 18px; }
-.btn.primary:hover { filter: brightness(1.06); }
+.btn:active { transform: scale(0.95); }
+.btn:hover { border-color: var(--brand); color: var(--brand); }
+.btn.primary { background: #0066cc; color: #ffffff; border-color: #0066cc; border-radius: 9999px; padding: 9px 20px; }
+.btn.primary:hover { background: #0071e3; border-color: #0071e3; color: #ffffff; }
 .btn.sm { padding: 3px 9px; font-size: 12.5px; }
 .check-row { display: flex; align-items: flex-start; gap: 10px; font-weight: 500; font-size: 14px; color: var(--ink); margin: 10px 0; cursor: pointer; }
 .check-row input { width: 17px; height: 17px; margin: 2px 0 0; accent-color: var(--brand); flex: none; }
@@ -151,7 +155,7 @@ details.fold summary { cursor: pointer; font-size: 13.5px; font-weight: 600; col
 
 .subtabs { display: inline-flex; gap: 2px; padding: 3px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); margin-bottom: 14px; }
 .subtabs button { border: 0; background: none; color: var(--muted); font: inherit; font-size: 13.5px; font-weight: 600; padding: 5px 12px; border-radius: 7px; cursor: pointer; }
-.subtabs button.on { background: var(--panel); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.subtabs button.on { background: var(--panel); color: var(--ink); border: 1px solid var(--line); }
 .subtabs.big { margin: 0; }
 .subtabs.big button { font-size: 14.5px; padding: 7px 16px; }
 .count { display: inline-block; min-width: 20px; padding: 0 6px; border-radius: 99px; background: var(--brand-soft); color: var(--brand); font-size: 12px; text-align: center; }

@@ -1,0 +1,1570 @@
+{
+ "no": 6,
+ "title": "Buổi 6 – Xây dựng ứng dụng doanh nghiệp bằng AI",
+ "short": "Xây dựng ứng dụng bằng AI",
+ "sections": [
+  {
+   "title": "Mở đầu & 10 khái niệm Xây dựng Ứng dụng bằng AI",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<strong>Phân bổ thời gian:</strong> 15% lý thuyết (27 phút) | 85% thực hành (153 phút).",
+     "plain": "Phân bổ thời gian: 15% lý thuyết (27 phút) | 85% thực hành (153 phút)."
+    },
+    {
+     "t": "quote",
+     "html": "<strong>Tư duy trọng tâm:</strong> Giám đốc không nhất thiết phải trở thành lập trình viên, nhưng cần có khả năng mô tả rõ bài toán nghiệp vụ, thiết kế yêu cầu, dùng AI tạo ứng dụng thử nghiệm, kiểm thử và đánh giá khả năng đưa vào thực tế.",
+     "plain": "Tư duy trọng tâm: Giám đốc không nhất thiết phải trở thành lập trình viên, nhưng cần có khả năng mô tả rõ bài toán nghiệp vụ, thiết kế yêu cầu, dùng AI tạo ứng dụng thử nghiệm, kiểm thử và đánh giá khả năng đưa vào thực tế."
+    },
+    {
+     "t": "activity",
+     "id": "ex06-opening",
+     "title": "Câu hỏi mở đầu buổi học",
+     "inline": true,
+     "questions": [
+      "Nếu có thể sở hữu một ứng dụng nội bộ nhỏ chạy trên trình duyệt/điện thoại trong vòng 3 giờ để phục vụ riêng việc điều hành của bạn, bạn muốn màn hình đầu tiên hiển thị gì?",
+      "Khi giao cho AI hoặc đội ngũ IT xây dựng một phần mềm nội bộ, bạn lo ngại rủi ro nào nhất lúc đưa vào dùng thật?"
+     ]
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Khái niệm",
+        "plain": "Khái niệm"
+       },
+       {
+        "html": "Nội dung Giám đốc cần nắm",
+        "plain": "Nội dung Giám đốc cần nắm"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Vibe Coding</strong>",
+        "plain": "Vibe Coding"
+       },
+       {
+        "html": "Phát triển phần mềm bằng chỉ dẫn ngôn ngữ tự nhiên với AI.",
+        "plain": "Phát triển phần mềm bằng chỉ dẫn ngôn ngữ tự nhiên với AI."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Frontend</strong>",
+        "plain": "Frontend"
+       },
+       {
+        "html": "Giao diện người dùng nhìn thấy và thao tác trên trình duyệt.",
+        "plain": "Giao diện người dùng nhìn thấy và thao tác trên trình duyệt."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Backend</strong>",
+        "plain": "Backend"
+       },
+       {
+        "html": "Hệ thống xử lý logic nghiệp vụ phía sau giao diện.",
+        "plain": "Hệ thống xử lý logic nghiệp vụ phía sau giao diện."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Database</strong>",
+        "plain": "Database"
+       },
+       {
+        "html": "Nơi lưu trữ dữ liệu bền vững (Google Sheets / SharePoint / SQL).",
+        "plain": "Nơi lưu trữ dữ liệu bền vững (Google Sheets / SharePoint / SQL)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>API</strong>",
+        "plain": "API"
+       },
+       {
+        "html": "Cổng kết nối trao đổi dữ liệu giữa các phần mềm.",
+        "plain": "Cổng kết nối trao đổi dữ liệu giữa các phần mềm."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Authentication</strong>",
+        "plain": "Authentication"
+       },
+       {
+        "html": "Xác thực danh tính người dùng (bạn là ai).",
+        "plain": "Xác thực danh tính người dùng (bạn là ai)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Authorization</strong>",
+        "plain": "Authorization"
+       },
+       {
+        "html": "Phân quyền sử dụng theo vai trò (bạn được xem/sửa gì).",
+        "plain": "Phân quyền sử dụng theo vai trò (bạn được xem/sửa gì)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Deployment</strong>",
+        "plain": "Deployment"
+       },
+       {
+        "html": "Triển khai ứng dụng lên đường dẫn sử dụng thật.",
+        "plain": "Triển khai ứng dụng lên đường dẫn sử dụng thật."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Testing</strong>",
+        "plain": "Testing"
+       },
+       {
+        "html": "Kiểm thử chức năng, dữ liệu và lỗi bảo mật trước khi dùng.",
+        "plain": "Kiểm thử chức năng, dữ liệu và lỗi bảo mật trước khi dùng."
+       }
+      ],
+      [
+       {
+        "html": "<strong>MVP</strong>",
+        "plain": "MVP"
+       },
+       {
+        "html": "Sản phẩm khả dụng tối thiểu giải quyết đúng bài toán lõi.",
+        "plain": "Sản phẩm khả dụng tối thiểu giải quyết đúng bài toán lõi."
+       }
+      ]
+     ]
+    },
+    {
+     "t": "activity",
+     "id": "ex06-check",
+     "title": "Kiểm tra nhanh Buổi 6",
+     "inline": false
+    }
+   ],
+   "id": "s0"
+  },
+  {
+   "title": "A. Dự án cuối khóa – Mô hình tương tác Office Manager Mini App",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Dưới đây là mô hình tương tác chạy ngay trên trang để bạn hình dung chính xác sản phẩm sẽ xây dựng trong buổi học. Hãy thử <strong>tìm kiếm</strong>, <strong>lọc trạng thái</strong>, xem tab <strong>Tổng quan</strong> và bấm <strong>+ Thêm mới</strong>:",
+     "plain": "Dưới đây là mô hình tương tác chạy ngay trên trang để bạn hình dung chính xác sản phẩm sẽ xây dựng trong buổi học. Hãy thử tìm kiếm, lọc trạng thái, xem tab Tổng quan và bấm + Thêm mới:"
+    },
+    {
+     "t": "widget",
+     "name": "execlab",
+     "spec": {
+      "mode": "miniapp"
+     },
+     "caption": "Mô hình tương tác Office Manager Mini App (tìm kiếm, lọc trạng thái, xem tổng quan và thêm hợp đồng thử nghiệm)",
+     "plain": "Mô hình tương tác Office Manager Mini App (tìm kiếm, lọc trạng thái, xem tổng quan và thêm hợp đồng thử nghiệm)"
+    }
+   ],
+   "id": "s1"
+  },
+  {
+   "title": "B. Kiến trúc Kỹ thuật & Quy trình 7 bước trong 180 phút",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "figure",
+     "html": "<svg class=\"dg\" viewBox=\"0 0 720 204\" role=\"img\" aria-label=\"Kiến trúc Office Manager Mini App không cần cài môi trường lập trình\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-webapp-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-webapp-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-webapp-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-webapp-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-webapp-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"16\" y=\"56\" width=\"175\" height=\"76\" rx=\"8\" class=\"r-brand\"/><text x=\"103.5\" y=\"82.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Giao diện Web App</text><text x=\"103.5\" y=\"98.2\" font-size=\"10.5\" text-anchor=\"middle\">HTML · CSS · JavaScript</text><text x=\"103.5\" y=\"114.0\" font-size=\"10.5\" text-anchor=\"middle\">Chạy trên trình duyệt</text><line x1=\"191\" y1=\"94\" x2=\"242\" y2=\"94\" class=\"l-brand\" marker-end=\"url(#ex-webapp-brand)\"/><text x=\"216.5\" y=\"86.0\" font-size=\"12\" text-anchor=\"middle\" class=\"f-mut\">Gọi hàm</text><rect x=\"246\" y=\"46\" width=\"196\" height=\"96\" rx=\"8\" class=\"r-ok\"/><text x=\"344.0\" y=\"74.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Google Apps Script</text><text x=\"344.0\" y=\"90.3\" font-size=\"10.5\" text-anchor=\"middle\">Xử lý nghiệp vụ</text><text x=\"344.0\" y=\"106.1\" font-size=\"10.5\" text-anchor=\"middle\">Xác thực &amp; Phân quyền</text><text x=\"344.0\" y=\"122.0\" font-size=\"10.5\" text-anchor=\"middle\">Triển khai 1 cú bấm</text><line x1=\"442\" y1=\"68\" x2=\"504\" y2=\"40\" class=\"l-brand\" marker-end=\"url(#ex-webapp-brand)\"/><line x1=\"442\" y1=\"94\" x2=\"504\" y2=\"94\" class=\"l-brand\" marker-end=\"url(#ex-webapp-brand)\"/><line x1=\"442\" y1=\"120\" x2=\"504\" y2=\"148\" class=\"l-acc dash\" marker-end=\"url(#ex-webapp-acc)\"/><rect x=\"508\" y=\"16\" width=\"196\" height=\"48\" rx=\"8\" class=\"box\"/><text x=\"606.0\" y=\"36.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Google Sheets</text><text x=\"606.0\" y=\"52.1\" font-size=\"10.5\" text-anchor=\"middle\">CSDL hợp đồng, công nợ</text><rect x=\"508\" y=\"70\" width=\"196\" height=\"48\" rx=\"8\" class=\"box\"/><text x=\"606.0\" y=\"90.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Google Drive</text><text x=\"606.0\" y=\"106.1\" font-size=\"10.5\" text-anchor=\"middle\">Lưu PDF hợp đồng, báo giá</text><rect x=\"508\" y=\"124\" width=\"196\" height=\"48\" rx=\"8\" class=\"r-acc dash\"/><text x=\"606.0\" y=\"144.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">AI API (Mở rộng)</text><text x=\"606.0\" y=\"160.1\" font-size=\"10.5\" text-anchor=\"middle\">Tóm tắt &amp; phân tích tự động</text><text x=\"360\" y=\"194\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Phiên bản đầu tiên (MVP) chỉ cần Web App + Apps Script + Sheets; doanh nghiệp M365 thay bằng Power Apps + SharePoint</text></svg>",
+     "caption": "Kiến trúc Google Apps Script + Sheets + Drive không cần cài môi trường lập trình",
+     "plain": "Kiến trúc Google Apps Script + Sheets + Drive không cần cài môi trường lập trình"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Lưu ý quan trọng:</strong> AI API là phần mở rộng không bắt buộc ở phiên bản đầu tiên; ứng dụng có thể được <strong>tạo mã bằng AI</strong> nhưng vận hành ổn định bằng quy tắc nghiệp vụ thông thường. Nếu doanh nghiệp dùng Microsoft 365, có thể áp dụng tư duy tương tự trên <strong>SharePoint Lists + Power Apps</strong>.",
+     "plain": "Lưu ý quan trọng: AI API là phần mở rộng không bắt buộc ở phiên bản đầu tiên; ứng dụng có thể được tạo mã bằng AI nhưng vận hành ổn định bằng quy tắc nghiệp vụ thông thường. Nếu doanh nghiệp dùng Microsoft 365, có thể áp dụng tư duy tương tự trên SharePoint Lists + Power Apps."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Giai đoạn thực hiện tại lớp",
+        "plain": "Giai đoạn thực hiện tại lớp"
+       },
+       {
+        "html": "Thời lượng",
+        "plain": "Thời lượng"
+       }
+      ],
+      [
+       {
+        "html": "1. Giới thiệu kiến trúc ứng dụng (Frontend – Backend – DB – Auth)",
+        "plain": "1. Giới thiệu kiến trúc ứng dụng (Frontend – Backend – DB – Auth)"
+       },
+       {
+        "html": "27 phút",
+        "plain": "27 phút"
+       }
+      ],
+      [
+       {
+        "html": "2. Xác định yêu cầu nghiệp vụ & phạm vi MVP",
+        "plain": "2. Xác định yêu cầu nghiệp vụ & phạm vi MVP"
+       },
+       {
+        "html": "15 phút",
+        "plain": "15 phút"
+       }
+      ],
+      [
+       {
+        "html": "3. Thiết kế cấu trúc bảng dữ liệu trên Google Sheets",
+        "plain": "3. Thiết kế cấu trúc bảng dữ liệu trên Google Sheets"
+       },
+       {
+        "html": "15 phút",
+        "plain": "15 phút"
+       }
+      ],
+      [
+       {
+        "html": "4. Sử dụng ChatGPT / Claude tạo & tùy biến mã nguồn từ mã khung",
+        "plain": "4. Sử dụng ChatGPT / Claude tạo & tùy biến mã nguồn từ mã khung"
+       },
+       {
+        "html": "35 phút",
+        "plain": "35 phút"
+       }
+      ],
+      [
+       {
+        "html": "5. Kết nối dữ liệu Sheets và giao diện trên Google Apps Script",
+        "plain": "5. Kết nối dữ liệu Sheets và giao diện trên Google Apps Script"
+       },
+       {
+        "html": "30 phút",
+        "plain": "30 phút"
+       }
+      ],
+      [
+       {
+        "html": "6. Kiểm thử (Testing) và yêu cầu AI sửa lỗi",
+        "plain": "6. Kiểm thử (Testing) và yêu cầu AI sửa lỗi"
+       },
+       {
+        "html": "25 phút",
+        "plain": "25 phút"
+       }
+      ],
+      [
+       {
+        "html": "7. Triển khai (Deploy) và đánh giá bảo mật/phân quyền",
+        "plain": "7. Triển khai (Deploy) và đánh giá bảo mật/phân quyền"
+       },
+       {
+        "html": "33 phút",
+        "plain": "33 phút"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tổng cộng</strong>",
+        "plain": "Tổng cộng"
+       },
+       {
+        "html": "<strong>180 phút</strong>",
+        "plain": "180 phút"
+       }
+      ]
+     ]
+    }
+   ],
+   "id": "s2"
+  },
+  {
+   "title": "C. Làm ngay – Triển khai Office Manager Mini App trên Google Apps Script",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "h3",
+     "text": "🛠 Làm ngay (60 phút) – Dựng Web App lưu trữ dữ liệu thật trên Google Sheets trong 60 phút"
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "html": "<a href=\"/static/labs/exec/khung_google_apps_script_office_manager.txt\" download>khung_google_apps_script_office_manager.txt</a> – Mã khung Google Apps Script (Code.gs + Index.html) dựng Office Manager Mini App trong Buổi 6",
+       "level": 0,
+       "plain": "khung_google_apps_script_office_manager.txt – Mã khung Google Apps Script (Code.gs + Index.html) dựng Office Manager Mini App trong Buổi 6"
+      },
+      {
+       "html": "<a href=\"/static/labs/exec/danh_sach_hop_dong_cong_no.csv\" download>danh_sach_hop_dong_cong_no.csv</a> – Bảng theo dõi 8 hợp đồng, công nợ quá hạn & lịch hết hạn (khớp bản tin tự động 08:00 Buổi 5)",
+       "level": 0,
+       "plain": "danh_sach_hop_dong_cong_no.csv – Bảng theo dõi 8 hợp đồng, công nợ quá hạn & lịch hết hạn (khớp bản tin tự động 08:00 Buổi 5)"
+      }
+     ]
+    },
+    {
+     "t": "list",
+     "ordered": true,
+     "items": [
+      {
+       "html": "Tải file mã khung <code>khung_google_apps_script_office_manager.txt</code> và file dữ liệu <code>danh_sach_hop_dong_cong_no.csv</code> bên dưới.",
+       "level": 0,
+       "plain": "Tải file mã khung khung_google_apps_script_office_manager.txt và file dữ liệu danh_sach_hop_dong_cong_no.csv bên dưới."
+      },
+      {
+       "html": "Tạo 1 Google Sheet tên <code>AnPhat_Office_Manager</code>, đổi tên sheet 1 thành <code>HopDong</code> với 7 cột: <code>MaHD | KhachThue | Phong | DienTich | TienThue | NgayHetHan | TrangThai</code> và dán 4 dòng mẫu (HD001–HD004).",
+       "level": 0,
+       "plain": "Tạo 1 Google Sheet tên AnPhat_Office_Manager, đổi tên sheet 1 thành HopDong với 7 cột: MaHD | KhachThue | Phong | DienTich | TienThue | NgayHetHan | TrangThai và dán 4 dòng mẫu (HD001–HD004)."
+      },
+      {
+       "html": "Vào <strong>Tiện ích mở rộng → Apps Script</strong>: dán <code>Code.gs</code> và tạo tệp <code>Index.html</code> từ file mã khung.",
+       "level": 0,
+       "plain": "Vào Tiện ích mở rộng → Apps Script: dán Code.gs và tạo tệp Index.html từ file mã khung."
+      },
+      {
+       "html": "Dùng ChatGPT/Claude để yêu cầu AI nâng cấp thêm 01 tính năng riêng (VD: hiển thị tổng tiền thuê/tháng, hoặc tô màu đỏ nổi bật dòng 'Quá hạn TT').",
+       "level": 0,
+       "plain": "Dùng ChatGPT/Claude để yêu cầu AI nâng cấp thêm 01 tính năng riêng (VD: hiển thị tổng tiền thuê/tháng, hoặc tô màu đỏ nổi bật dòng 'Quá hạn TT')."
+      },
+      {
+       "html": "Bấm <strong>Triển khai → Tùy chọn triển khai mới → Ứng dụng web</strong>, chọn quyền truy cập <strong>Chỉ mình tôi / Người trong tổ chức</strong> (tuyệt đối không để công khai). Chạy đủ 4 ca kiểm thử và ghi vào Phiếu Thực hành 6.",
+       "level": 0,
+       "plain": "Bấm Triển khai → Tùy chọn triển khai mới → Ứng dụng web, chọn quyền truy cập Chỉ mình tôi / Người trong tổ chức (tuyệt đối không để công khai). Chạy đủ 4 ca kiểm thử và ghi vào Phiếu Thực hành 6."
+      }
+     ]
+    },
+    {
+     "t": "code",
+     "text": "Đây là mã Index.html của ứng dụng Office Manager chạy trên Google Apps Script của tôi:\n[Dán đoạn Index.html vào đây]\n\nHãy nâng cấp giúp tôi 2 điểm nhỏ mà vẫn giữ nguyên hàm google.script.run.getContracts() và addContract():\n1. Thêm thẻ KPI thứ 4 hiển thị \"Tổng tiền thuê/tháng (triệu đ)\" tự tính từ danh sách hợp đồng.\n2. Đánh dấu nổi bật nền đỏ nhạt cho các dòng có trạng thái \"Quá hạn TT\" và nền vàng nhạt cho \"Sắp hết hạn\".\nTrả lại trọn vẹn file Index.html sạch sẽ để tôi dán chạy ngay."
+    },
+    {
+     "t": "details",
+     "title": "Kết quả chuẩn cần đạt (làm xong rồi mới mở đối chiếu)",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Web App mở được qua đường dẫn triển khai nội bộ, tải đúng 4 hợp đồng từ Google Sheets; thêm HD005 xong bấm F5 dữ liệu vẫn còn trong bảng và hiện ngay dòng mới trong Google Sheets; mở bằng tab ẩn danh bị yêu cầu đăng nhập tài khoản được cấp quyền.",
+       "plain": "Web App mở được qua đường dẫn triển khai nội bộ, tải đúng 4 hợp đồng từ Google Sheets; thêm HD005 xong bấm F5 dữ liệu vẫn còn trong bảng và hiện ngay dòng mới trong Google Sheets; mở bằng tab ẩn danh bị yêu cầu đăng nhập tài khoản được cấp quyền."
+      }
+     ]
+    }
+   ],
+   "id": "s3"
+  },
+  {
+   "title": "D. Phiếu Thực hành 6 – Nộp Kiến trúc & Nhật ký Kiểm thử",
+   "kind": "practice",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Hoàn thành bản thiết kế kiến trúc MVP, nhật ký kiểm thử 4 ca và đề xuất lộ trình nâng cấp V2 cho doanh nghiệp.",
+     "plain": "Hoàn thành bản thiết kế kiến trúc MVP, nhật ký kiểm thử 4 ca và đề xuất lộ trình nâng cấp V2 cho doanh nghiệp."
+    },
+    {
+     "t": "activity",
+     "id": "ex06-th6",
+     "title": "Phiếu Thực hành 6 – Office Manager Mini App",
+     "inline": false
+    },
+    {
+     "t": "h3",
+     "text": "Gợi ý chữa bài Thực hành 6",
+     "reveal": "ex06-th6"
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "html": "<strong>Điểm bắt buộc đạt:</strong> Ứng dụng lưu dữ liệu thật vào Sheets (F5 không mất), có bước xác thực đầu vào tối thiểu (không cho lưu dòng rỗng) và khóa quyền truy cập nội bộ (mở tab ẩn danh không xem được dữ liệu).",
+       "level": 0,
+       "plain": "Điểm bắt buộc đạt: Ứng dụng lưu dữ liệu thật vào Sheets (F5 không mất), có bước xác thực đầu vào tối thiểu (không cho lưu dòng rỗng) và khóa quyền truy cập nội bộ (mở tab ẩn danh không xem được dữ liệu)."
+      },
+      {
+       "html": "<strong>Lỗi hay gặp:</strong> Đặt sai tên tab <code>HopDong</code> trong Sheets khiến hàm trả về rỗng; quên tạo bản triển khai mới sau khi sửa code; để nhầm quyền 'Bất kỳ ai (Anyone)'.",
+       "level": 0,
+       "plain": "Lỗi hay gặp: Đặt sai tên tab HopDong trong Sheets khiến hàm trả về rỗng; quên tạo bản triển khai mới sau khi sửa code; để nhầm quyền 'Bất kỳ ai (Anyone)'."
+      }
+     ],
+     "reveal": "ex06-th6"
+    }
+   ],
+   "activity": "ex06-th6",
+   "id": "s4"
+  },
+  {
+   "title": "Tổng kết toàn khóa & Tiêu chí đánh giá hiệu quả",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Buổi",
+        "plain": "Buổi"
+       },
+       {
+        "html": "Năng lực lãnh đạo đã hình thành",
+        "plain": "Năng lực lãnh đạo đã hình thành"
+       },
+       {
+        "html": "Sản phẩm của hệ thống xuyên suốt",
+        "plain": "Sản phẩm của hệ thống xuyên suốt"
+       }
+      ],
+      [
+       {
+        "html": "1",
+        "plain": "1"
+       },
+       {
+        "html": "AI Assistant – Tương tác chuẩn trên Word/Excel",
+        "plain": "AI Assistant – Tương tác chuẩn trên Word/Excel"
+       },
+       {
+        "html": "Khung Prompt 5 thành phần & danh mục đầu việc ưu tiên",
+        "plain": "Khung Prompt 5 thành phần & danh mục đầu việc ưu tiên"
+       }
+      ],
+      [
+       {
+        "html": "2",
+        "plain": "2"
+       },
+       {
+        "html": "AI Extractor & Reviewer – Bóc tách & Kiểm soát",
+        "plain": "AI Extractor & Reviewer – Bóc tách & Kiểm soát"
+       },
+       {
+        "html": "Quy trình 2 lớp bóc tách BOQ/HSMT, Bid Leveling & soát hợp đồng",
+        "plain": "Quy trình 2 lớp bóc tách BOQ/HSMT, Bid Leveling & soát hợp đồng"
+       }
+      ],
+      [
+       {
+        "html": "3",
+        "plain": "3"
+       },
+       {
+        "html": "AI Analyst – Phân tích & Ra quyết định",
+        "plain": "AI Analyst – Phân tích & Ra quyết định"
+       },
+       {
+        "html": "Dashboard 4 tòa nhà, Pareto chi phí & mô hình mô phỏng giảm giá/ROI",
+        "plain": "Dashboard 4 tòa nhà, Pareto chi phí & mô hình mô phỏng giảm giá/ROI"
+       }
+      ],
+      [
+       {
+        "html": "4",
+        "plain": "4"
+       },
+       {
+        "html": "AI Knowledge & Security – Tri thức & Bảo mật",
+        "plain": "AI Knowledge & Security – Tri thức & Bảo mật"
+       },
+       {
+        "html": "Trợ lý Sổ tay chính sách có dẫn nguồn & quy chế bảo mật 4 cấp",
+        "plain": "Trợ lý Sổ tay chính sách có dẫn nguồn & quy chế bảo mật 4 cấp"
+       }
+      ],
+      [
+       {
+        "html": "5",
+        "plain": "5"
+       },
+       {
+        "html": "AI Automation – Tự động hóa quy trình",
+        "plain": "AI Automation – Tự động hóa quy trình"
+       },
+       {
+        "html": "Quy trình cảnh báo 08:00 hoặc tự động bóc tách báo giá vào Sheets",
+        "plain": "Quy trình cảnh báo 08:00 hoặc tự động bóc tách báo giá vào Sheets"
+       }
+      ],
+      [
+       {
+        "html": "6",
+        "plain": "6"
+       },
+       {
+        "html": "AI Application – Xây dựng Mini App",
+        "plain": "AI Application – Xây dựng Mini App"
+       },
+       {
+        "html": "Web App Office Manager lưu dữ liệu thật & kiểm thử phân quyền",
+        "plain": "Web App Office Manager lưu dữ liệu thật & kiểm thử phân quyền"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Khung tiêu chí đánh giá sau đào tạo"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Tiêu chí",
+        "plain": "Tiêu chí"
+       },
+       {
+        "html": "Trọng số",
+        "plain": "Trọng số"
+       }
+      ],
+      [
+       {
+        "html": "Hiểu đúng khả năng và giới hạn của AI",
+        "plain": "Hiểu đúng khả năng và giới hạn của AI"
+       },
+       {
+        "html": "10%",
+        "plain": "10%"
+       }
+      ],
+      [
+       {
+        "html": "Khả năng bóc tách tài liệu, kiểm tra và phát hiện sai sót",
+        "plain": "Khả năng bóc tách tài liệu, kiểm tra và phát hiện sai sót"
+       },
+       {
+        "html": "20%",
+        "plain": "20%"
+       }
+      ],
+      [
+       {
+        "html": "Khả năng phân tích dữ liệu và hỗ trợ ra quyết định",
+        "plain": "Khả năng phân tích dữ liệu và hỗ trợ ra quyết định"
+       },
+       {
+        "html": "20%",
+        "plain": "20%"
+       }
+      ],
+      [
+       {
+        "html": "Khả năng kiểm soát bảo mật và quản trị tri thức",
+        "plain": "Khả năng kiểm soát bảo mật và quản trị tri thức"
+       },
+       {
+        "html": "15%",
+        "plain": "15%"
+       }
+      ],
+      [
+       {
+        "html": "Khả năng xây dựng quy trình tự động hóa",
+        "plain": "Khả năng xây dựng quy trình tự động hóa"
+       },
+       {
+        "html": "20%",
+        "plain": "20%"
+       }
+      ],
+      [
+       {
+        "html": "Khả năng định nghĩa bài toán và xây dựng ứng dụng bằng AI",
+        "plain": "Khả năng định nghĩa bài toán và xây dựng ứng dụng bằng AI"
+       },
+       {
+        "html": "15%",
+        "plain": "15%"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tổng cộng</strong>",
+        "plain": "Tổng cộng"
+       },
+       {
+        "html": "<strong>100%</strong>",
+        "plain": "100%"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Điểm quan trọng nhất sau 6 buổi không phải là biết thêm bao nhiêu phần mềm AI, mà là hình thành năng lực <strong>nhận diện bài toán, bóc tách và kiểm soát chất lượng thông tin, tổ chức dữ liệu, thiết kế quy trình tự động hóa và chuyển một yêu cầu quản trị thành giải pháp công nghệ có thể sử dụng được.</strong>",
+     "plain": "Điểm quan trọng nhất sau 6 buổi không phải là biết thêm bao nhiêu phần mềm AI, mà là hình thành năng lực nhận diện bài toán, bóc tách và kiểm soát chất lượng thông tin, tổ chức dữ liệu, thiết kế quy trình tự động hóa và chuyển một yêu cầu quản trị thành giải pháp công nghệ có thể sử dụng được.",
+     "callout": "apply"
+    },
+    {
+     "t": "activity",
+     "id": "ex06-review",
+     "title": "Câu hỏi ôn tập Buổi 6",
+     "inline": false
+    },
+    {
+     "t": "activity",
+     "id": "ex06-exam",
+     "title": "Bài kiểm tra cuối khóa (18 câu)",
+     "inline": false
+    }
+   ],
+   "id": "s5"
+  },
+  {
+   "title": "Ghi chú cho giảng viên",
+   "kind": "teacher",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Thời lượng",
+        "plain": "Thời lượng"
+       },
+       {
+        "html": "Nhịp triển khai (180 phút)",
+        "plain": "Nhịp triển khai (180 phút)"
+       }
+      ],
+      [
+       {
+        "html": "27 phút",
+        "plain": "27 phút"
+       },
+       {
+        "html": "Lý thuyết 10 khái niệm, kiến trúc Apps Script và trải nghiệm widget Office Manager Mini App.",
+        "plain": "Lý thuyết 10 khái niệm, kiến trúc Apps Script và trải nghiệm widget Office Manager Mini App."
+       }
+      ],
+      [
+       {
+        "html": "10 phút",
+        "plain": "10 phút"
+       },
+       {
+        "html": "Kiểm tra nhanh 4 câu.",
+        "plain": "Kiểm tra nhanh 4 câu."
+       }
+      ],
+      [
+       {
+        "html": "95 phút",
+        "plain": "95 phút"
+       },
+       {
+        "html": "Thực hành dựng Mini App từ mã khung + yêu cầu AI tùy biến 2 tính năng + triển khai & test 4 ca.",
+        "plain": "Thực hành dựng Mini App từ mã khung + yêu cầu AI tùy biến 2 tính năng + triển khai & test 4 ca."
+       }
+      ],
+      [
+       {
+        "html": "28 phút",
+        "plain": "28 phút"
+       },
+       {
+        "html": "Chấm/chữa Phiếu Thực hành 6, nhấn mạnh bài học bảo mật quyền truy cập.",
+        "plain": "Chấm/chữa Phiếu Thực hành 6, nhấn mạnh bài học bảo mật quyền truy cập."
+       }
+      ],
+      [
+       {
+        "html": "20 phút",
+        "plain": "20 phút"
+       },
+       {
+        "html": "Mở Bài kiểm tra cuối khóa 18 câu, đóng bài, công bố điểm và tổng kết chương trình.",
+        "plain": "Mở Bài kiểm tra cuối khóa 18 câu, đóng bài, công bố điểm và tổng kết chương trình."
+       }
+      ]
+     ]
+    }
+   ],
+   "id": "s6"
+  }
+ ],
+ "activities": [
+  {
+   "id": "ex06-opening",
+   "type": "open",
+   "scope": "student",
+   "title": "Câu hỏi mở đầu buổi học",
+   "intro": "Trả lời dựa trên trải nghiệm điều hành thực tế của bạn trước khi vào bài.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Nếu có thể sở hữu một ứng dụng nội bộ nhỏ chạy trên trình duyệt/điện thoại trong vòng 3 giờ để phục vụ riêng việc điều hành của bạn, bạn muốn màn hình đầu tiên hiển thị gì?"
+    },
+    {
+     "id": "q2",
+     "text": "Khi giao cho AI hoặc đội ngũ IT xây dựng một phần mềm nội bộ, bạn lo ngại rủi ro nào nhất lúc đưa vào dùng thật?"
+    }
+   ]
+  },
+  {
+   "id": "ex06-check",
+   "type": "mcq",
+   "scope": "student",
+   "title": "Kiểm tra nhanh Buổi 6",
+   "intro": "4 câu về tư duy xây dựng ứng dụng bằng AI (Vibe Coding), kiến trúc MVP và bảo mật triển khai.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Trong khái niệm MVP (Minimum Viable Product), nguyên tắc đúng khi xây dựng Office Manager Mini App trong Buổi 6 là gì?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Làm ngay đầy đủ kế toán, nhân sự, ERP, chấm công và quản lý tòa nhà trong 1 buổi"
+      },
+      {
+       "key": "B",
+       "text": "Chỉ tập trung 4–5 chức năng cốt lõi giải quyết đúng nỗi đau (xem/lọc hợp đồng, cảnh báo sắp hết hạn & quá hạn, thêm/sửa HĐ) để chạy thử được ngay rồi nâng cấp dần"
+      },
+      {
+       "key": "C",
+       "text": "Chỉ vẽ giao diện đẹp, không cần lưu dữ liệu thật"
+      },
+      {
+       "key": "D",
+       "text": "Bắt buộc phải tích hợp 5 AI API khác nhau ngay từ phiên bản đầu"
+      }
+     ],
+     "correct": "B",
+     "explain": "MVP giúp ra sản phẩm chạy thật nhanh nhất, kiểm chứng nhu cầu sử dụng thực tế rồi mới mở rộng chức năng."
+    },
+    {
+     "id": "q2",
+     "text": "Vì sao Google Apps Script + Google Sheets là lựa chọn phù hợp cho lãnh đạo không chuyên lập trình xây dựng bản thử nghiệm?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Vì không cần cài môi trường lập trình phức tạp, tận dụng ngay dữ liệu Sheets/Drive và triển khai thành Web App trực tiếp trên trình duyệt"
+      },
+      {
+       "key": "B",
+       "text": "Vì Google Apps Script có thể thay thế toàn bộ hệ thống ngân hàng lõi"
+      },
+      {
+       "key": "C",
+       "text": "Vì không cần kiểm thử phần mềm"
+      },
+      {
+       "key": "D",
+       "text": "Vì ai trên internet cũng xem được dữ liệu mà không cần phân quyền"
+      }
+     ],
+     "correct": "A",
+     "explain": "Giảm tối đa rào cản kỹ thuật cài đặt để Giám đốc tập trung vào thiết kế nghiệp vụ, dữ liệu, kiểm thử và đánh giá bảo mật."
+    },
+    {
+     "id": "q3",
+     "text": "Phân biệt giữa Authentication (Xác thực) và Authorization (Phân quyền) khi triển khai Web App nội bộ?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Hai khái niệm hoàn toàn giống nhau"
+      },
+      {
+       "key": "B",
+       "text": "Authentication kiểm tra 'bạn là ai' (đăng nhập tài khoản); Authorization quyết định 'bạn được xem/sửa gì' (Giám đốc vs nhân viên kinh doanh)"
+      },
+      {
+       "key": "C",
+       "text": "Authentication là giao diện đẹp, Authorization là cơ sở dữ liệu"
+      },
+      {
+       "key": "D",
+       "text": "Chỉ cần Authorization, không cần Authentication"
+      }
+     ],
+     "correct": "B",
+     "explain": "Triển khai Web App phải kiểm soát cả hai: không bật chế độ 'Bất kỳ ai có liên kết đều truy cập được' cho dữ liệu hợp đồng thật."
+    },
+    {
+     "id": "q4",
+     "text": "Một ứng dụng được tạo mã nguồn bằng AI (Vibe Coding) có nhất thiết phải gọi AI API trong lúc vận hành hằng ngày không?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Bắt buộc phải gọi AI API ở mọi nút bấm"
+      },
+      {
+       "key": "B",
+       "text": "Không bắt buộc — ứng dụng có thể được AI viết code nhưng vận hành bằng quy tắc nghiệp vụ thông thường (nhanh, ổn định, 0 đồng chi phí API); AI API chỉ là phần mở rộng"
+      },
+      {
+       "key": "C",
+       "text": "Không bao giờ được dùng AI để viết code"
+      },
+      {
+       "key": "D",
+       "text": "Chỉ chạy được khi mở song song cửa sổ ChatGPT"
+      }
+     ],
+     "correct": "B",
+     "explain": "Tách biệt rõ 'dùng AI để xây dựng phần mềm' và 'nhúng AI vào phần mềm': phần lớn thao tác CRUD hợp đồng chạy bằng quy tắc thuần ổn định và rẻ hơn nhiều."
+    }
+   ]
+  },
+  {
+   "id": "ex06-th6",
+   "type": "practice",
+   "scope": "student",
+   "title": "Thực hành 6 – Xây dựng & Kiểm thử Office Manager Mini App",
+   "section": "s4",
+   "intro": "Thiết kế kiến trúc, triển khai Office Manager Mini App trên Google Apps Script + Google Sheets (từ mã khung + tùy biến bằng AI), kiểm thử và đánh giá bảo mật.",
+   "fields": [
+    {
+     "type": "board",
+     "key": "kien_truc_miniapp",
+     "size": [
+      1680,
+      720
+     ],
+     "label": "Bản thiết kế Kiến trúc & Phạm vi MVP cho Office Manager Mini App",
+     "hint": "Hoàn thiện đặc tả 4 tầng ứng dụng (Giao diện, Backend Apps Script, CSDL Sheets/Drive, Phân quyền & Kiểm thử) và nối luồng dữ liệu.",
+     "steps": [
+      "Ở cột ①, liệt kê các màn hình/tính năng tối thiểu (MVP) Giám đốc cần dùng hằng ngày.",
+      "Ở cột ②, mô tả xử lý trên Google Apps Script và cấu trúc cột của Google Sheets.",
+      "Ở cột ③, xác định cơ chế phân quyền truy cập và 3 ca kiểm thử bắt buộc trước khi dùng thử."
+     ],
+     "zones": [
+      {
+       "x": 20,
+       "y": 20,
+       "w": 480,
+       "h": 680,
+       "label": "① Giao diện người dùng (Frontend MVP)",
+       "color": "blue",
+       "hint": "Danh sách HĐ, lọc trạng thái, tổng quan, thêm mới"
+      },
+      {
+       "x": 530,
+       "y": 20,
+       "w": 560,
+       "h": 680,
+       "label": "② Xử lý & Lưu trữ (Backend + Database)",
+       "color": "teal",
+       "hint": "Google Apps Script + Google Sheets + Drive"
+      },
+      {
+       "x": 1120,
+       "y": 20,
+       "w": 540,
+       "h": 680,
+       "label": "③ Bảo mật, Kiểm thử & Triển khai",
+       "color": "green",
+       "hint": "Authentication, Authorization, Testing"
+      }
+     ],
+     "kinds": [
+      {
+       "kind": "fe",
+       "label": "Giao diện (Frontend)",
+       "color": "blue",
+       "icon": "🖥️",
+       "add": false,
+       "hint": "Các thao tác Giám đốc thực hiện trên trình duyệt"
+      },
+      {
+       "kind": "be",
+       "label": "Backend / Database",
+       "color": "teal",
+       "icon": "🗄️",
+       "add": false,
+       "props": [
+        {
+         "key": "cau_truc",
+         "label": "Cấu trúc / Hàm chính",
+         "placeholder": "VD: getContracts(), addContract(), 7 cột Sheets"
+        }
+       ],
+       "hint": "Hàm xử lý và cấu trúc cột lưu trữ"
+      },
+      {
+       "kind": "ops",
+       "label": "Bảo mật & Kiểm thử",
+       "color": "green",
+       "icon": "🔒",
+       "add": false,
+       "hint": "Quyền truy cập, ca kiểm thử và tiêu chí nghiệm thu"
+      },
+      {
+       "kind": "note",
+       "label": "Ghi chú",
+       "color": "slate",
+       "icon": "📝",
+       "add": true,
+       "hint": "Ý tưởng hoặc câu hỏi cần trao đổi thêm…"
+      }
+     ],
+     "nodes": [
+      {
+       "id": "f_list",
+       "kind": "fe",
+       "x": 45,
+       "y": 110,
+       "locked": true,
+       "title": "Màn hình Danh sách, Tìm kiếm & Lọc trạng thái HĐ"
+      },
+      {
+       "id": "f_form",
+       "kind": "fe",
+       "x": 45,
+       "y": 410,
+       "locked": true,
+       "title": "Màn hình Tổng quan KPI & Form Thêm/Sửa HĐ"
+      },
+      {
+       "id": "b_gas",
+       "kind": "be",
+       "x": 555,
+       "y": 110,
+       "locked": true,
+       "title": "Google Apps Script (Xử lý nghiệp vụ & Validate)"
+      },
+      {
+       "id": "b_db",
+       "kind": "be",
+       "x": 555,
+       "y": 410,
+       "locked": true,
+       "title": "Google Sheets (Bảng HopDong) & Google Drive"
+      },
+      {
+       "id": "o_auth",
+       "kind": "ops",
+       "x": 1145,
+       "y": 110,
+       "locked": true,
+       "title": "Xác thực & Phân quyền (Chỉ tài khoản nội bộ)"
+      },
+      {
+       "id": "o_test",
+       "kind": "ops",
+       "x": 1145,
+       "y": 410,
+       "locked": true,
+       "title": "Kịch bản Kiểm thử (Testing trước khi đưa vào dùng)"
+      }
+     ],
+     "links": [
+      {
+       "a": "fe",
+       "b": "be",
+       "fields": [
+        {
+         "key": "goi_ham",
+         "label": "Gọi hàm",
+         "placeholder": "VD: google.script.run.addContract()"
+        }
+       ]
+      },
+      {
+       "a": "be",
+       "b": "be",
+       "fields": [
+        {
+         "key": "luu_tru",
+         "label": "Đọc / Ghi",
+         "placeholder": "VD: appendRow vào tab HopDong"
+        }
+       ]
+      },
+      {
+       "a": "be",
+       "b": "ops",
+       "fields": [
+        {
+         "key": "kiem_soat",
+         "label": "Kiểm soát",
+         "placeholder": "VD: Chặn nhập thiếu mã HĐ, khóa quyền công khai"
+        }
+       ]
+      }
+     ],
+     "goals": [
+      {
+       "type": "filled",
+       "kind": [
+        "fe",
+        "be",
+        "ops"
+       ],
+       "text": "Điền đầy đủ mô tả cho cả 6 thành phần kiến trúc"
+      },
+      {
+       "type": "props",
+       "kind": "be",
+       "fields": [
+        "cau_truc"
+       ],
+       "text": "Ghi tên hàm/cột dữ liệu cho Backend và Database"
+      },
+      {
+       "type": "links",
+       "min": 4,
+       "text": "Nối luồng từ Frontend → Apps Script → Sheets/Drive → Bảo mật & Kiểm thử"
+      }
+     ],
+     "summary": {
+      "type": "cards",
+      "kind": [
+       "fe",
+       "be",
+       "ops"
+      ],
+      "title": "Đặc tả Kiến trúc Office Manager Mini App",
+      "cols": [
+       {
+        "key": "title",
+        "label": "Thành phần"
+       },
+       {
+        "key": "cau_truc",
+        "label": "Hàm / Cột"
+       },
+       {
+        "key": "text",
+        "label": "Mô tả"
+       }
+      ]
+     }
+    },
+    {
+     "type": "table",
+     "key": "bang_kiem_thu_app",
+     "label": "Nhật ký kiểm thử (Testing) 4 tình huống trên Web App vừa triển khai",
+     "columns": [
+      {
+       "key": "ca_test",
+       "label": "Tình huống kiểm thử"
+      },
+      {
+       "key": "mong_doi",
+       "label": "Kết quả mong đợi"
+      },
+      {
+       "key": "thuc_te",
+       "label": "Kết quả chạy thực tế"
+      },
+      {
+       "key": "trang_thai",
+       "label": "Đạt / Sửa lỗi",
+       "options": [
+        "Đạt",
+        "Lỗi – đã yêu cầu AI sửa",
+        "Chưa chạy"
+       ]
+      }
+     ],
+     "rows": [
+      {
+       "ca_test": "1. Mở Web App và kiểm tra tải đủ 4 hợp đồng mẫu từ Google Sheets"
+      },
+      {
+       "ca_test": "2. Lọc trạng thái 'Sắp hết hạn' và tìm kiếm theo mã HĐ / tên khách"
+      },
+      {
+       "ca_test": "3. Thêm hợp đồng mới HD005 và tải lại trang (F5) để kiểm tra dữ liệu đã lưu bền vững vào Sheets"
+      },
+      {
+       "ca_test": "4. Mở link Web App bằng trình duyệt ẩn danh (chưa đăng nhập) để kiểm tra chốt bảo mật phân quyền"
+      }
+     ],
+     "min_rows": 3
+    },
+    {
+     "type": "textarea",
+     "key": "de_xuat_mo_rong",
+     "label": "Lộ trình nâng cấp V2 cho doanh nghiệp của bạn sau khóa học (3 ưu tiên hàng đầu)",
+     "hint": "VD: thêm cảnh báo quá hạn tự động, gắn link file PDF hợp đồng trên Drive, phân quyền kế toán/kinh doanh, hoặc chuyển sang Power Apps nếu dùng M365."
+    }
+   ]
+  },
+  {
+   "id": "ex06-review",
+   "type": "open",
+   "scope": "student",
+   "title": "Câu hỏi ôn tập",
+   "intro": "Tự trả lời từng câu bằng ngôn ngữ quản trị của bạn. Gợi ý đáp án hiện ra khi giảng viên công bố.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Vai trò thực sự của Giám đốc khi áp dụng Vibe Coding là gì, nếu không cần trở thành lập trình viên chuyên nghiệp?",
+     "answer": "Biết mô tả bài toán nghiệp vụ rõ ràng, xác định phạm vi MVP, thiết kế cấu trúc dữ liệu (cột/bảng), viết kịch bản kiểm thử, phát hiện lỗ hổng phân quyền và đánh giá khả năng đưa vào vận hành hoặc bàn giao đội ngũ IT hoàn thiện."
+    },
+    {
+     "id": "q2",
+     "text": "Trước khi đưa một Web App thử nghiệm bằng Google Apps Script vào sử dụng với dữ liệu thật của công ty, cần kiểm tra 3 điểm bảo mật nào?",
+     "answer": "(1) Chế độ triển khai chỉ giới hạn cho tài khoản nội bộ/người được cấp quyền (không để Anyone/Công khai); (2) Kiểm soát quyền đọc/ghi trên file Google Sheets nguồn; (3) Kiểm tra đầu vào (validate) và có cơ chế sao lưu định kỳ dữ liệu."
+    }
+   ]
+  },
+  {
+   "id": "ex06-exam",
+   "type": "mcq",
+   "scope": "student",
+   "title": "Bài kiểm tra cuối khóa (18 câu – Toàn bộ 6 buổi)",
+   "intro": "Đánh giá tổng hợp năng lực ứng dụng AI ở cả 6 cấp độ (mỗi buổi 3 câu). Điểm tự động chấm ngay sau khi công bố.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Định hướng cốt lõi của chương trình AI for Executives dành cho Giám đốc là gì?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Học thuộc thật nhiều câu lệnh viết bài mạng xã hội"
+      },
+      {
+       "key": "B",
+       "text": "Chuyển từ dùng AI soạn văn bản đơn thuần sang AI bóc tách dữ liệu, kiểm soát chất lượng, phân tích ra quyết định và tự động hóa"
+      },
+      {
+       "key": "C",
+       "text": "Biến Giám đốc thành lập trình viên chuyên sâu"
+      },
+      {
+       "key": "D",
+       "text": "Thay thế hoàn toàn toàn bộ nhân sự bằng chatbot"
+      }
+     ],
+     "correct": "B",
+     "explain": "Giá trị cao nhất của AI với lãnh đạo nằm ở quản trị rủi ro, kiểm soát và đòn bẩy ra quyết định.",
+     "module": 1
+    },
+    {
+     "id": "q2",
+     "text": "Khi giao việc cho AI qua câu lệnh (Prompt), bộ 5 yếu tố nào giúp kiểm soát chất lượng đầu ra tốt nhất?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Chỉ cần nêu mục tiêu thật ngắn"
+      },
+      {
+       "key": "B",
+       "text": "Vai trò, Ngữ cảnh, Nhiệm vụ cụ thể, Định dạng đầu ra và Ràng buộc chống suy diễn"
+      },
+      {
+       "key": "C",
+       "text": "Tên phần mềm, cấu hình máy tính, độ dài bài viết"
+      },
+      {
+       "key": "D",
+       "text": "Yêu cầu AI viết bằng tiếng Anh rồi dịch lại"
+      }
+     ],
+     "correct": "B",
+     "explain": "Đủ 5 thành phần giúp AI đi trúng trọng tâm và dễ kiểm chứng.",
+     "module": 1
+    },
+    {
+     "id": "q3",
+     "text": "Khi sử dụng AI tạo công thức Excel hoặc tổng hợp bảng dữ liệu, thao tác nào là bắt buộc?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Dùng ngay không cần kiểm tra vì AI không bao giờ sai"
+      },
+      {
+       "key": "B",
+       "text": "Kiểm tra chéo trên vài dòng mẫu và đối chiếu tổng cộng với bảng gốc"
+      },
+      {
+       "key": "C",
+       "text": "Xóa file dữ liệu gốc ngay sau khi chạy xong"
+      },
+      {
+       "key": "D",
+       "text": "Không bao giờ dùng công thức Excel nữa"
+      }
+     ],
+     "correct": "B",
+     "explain": "Luôn kiểm thử kết quả của AI trên các dòng mẫu trước khi áp dụng diện rộng.",
+     "module": 1
+    },
+    {
+     "id": "q4",
+     "text": "Khi bóc tách báo giá công trình (BOQ) dài từ PDF, vai trò của AI và Excel/Python nên được phân chia thế nào?",
+     "options": [
+      {
+       "key": "A",
+       "text": "AI vừa bóc tách vừa cộng nhẩm toàn bộ số tiền"
+      },
+      {
+       "key": "B",
+       "text": "AI bóc tách trường dữ liệu ra bảng chuẩn có STT & trang nguồn; Excel/Python kiểm tra chéo phép nhân và cộng tổng"
+      },
+      {
+       "key": "C",
+       "text": "Nhập tay toàn bộ, chỉ dùng AI để đổi màu tiêu đề"
+      },
+      {
+       "key": "D",
+       "text": "Chỉ đọc dòng tổng cộng cuối trang"
+      }
+     ],
+     "correct": "B",
+     "explain": "Kết hợp AI bóc tách + Excel/Code tính toán khắc phục triệt để điểm yếu số học của LLM.",
+     "module": 2
+    },
+    {
+     "id": "q5",
+     "text": "Báo giá của nhà thầu B ghi tổng thấp hơn nhà thầu A 20%, nhưng bỏ sót 1 hạng mục bắt buộc và không gồm thủ tục nghiệm thu PCCC. Đây là bẫy gì và xử lý ra sao?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Cơ hội tiết kiệm lớn, ký ngay"
+      },
+      {
+       "key": "B",
+       "text": "Bẫy 'rẻ ảo' do lệch phạm vi — phải quy đổi về cùng mặt bằng (Bid Leveling) và đối chiếu điều kiện tiên quyết HSMT"
+      },
+      {
+       "key": "C",
+       "text": "Lỗi định dạng phông chữ"
+      },
+      {
+       "key": "D",
+       "text": "Bỏ qua nghiệm thu PCCC cho đỡ tốn tiền"
+      }
+     ],
+     "correct": "B",
+     "explain": "Bid Leveling đưa mọi nhà thầu về cùng phạm vi HSMT và cùng mặt bằng thuế/phát sinh.",
+     "module": 2
+    },
+    {
+     "id": "q6",
+     "text": "Trong quy trình kiểm tra 2 lớp (AI 1 + AI 2) khi soát hợp đồng thuê văn phòng, bước cuối cùng trước khi phê duyệt là gì?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Gửi thẳng bản nhận xét của AI cho khách hàng"
+      },
+      {
+       "key": "B",
+       "text": "Giám đốc đối chiếu trực tiếp những phát hiện của hai AI tại đúng điều khoản/trang gốc rồi quyết định phương án đàm phán"
+      },
+      {
+       "key": "C",
+       "text": "Xóa bản hợp đồng V1"
+      },
+      {
+       "key": "D",
+       "text": "Để AI tự ký hợp đồng"
+      }
+     ],
+     "correct": "B",
+     "explain": "Human-in-the-loop: con người luôn đối chiếu tài liệu gốc và chịu trách nhiệm phê duyệt.",
+     "module": 2
+    },
+    {
+     "id": "q7",
+     "text": "Câu hỏi 'Doanh nghiệp nên giảm giá thuê 10% hay đầu tư cải tạo Tầng 5 để tối ưu lợi nhuận?' thuộc cấp độ phân tích nào?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Descriptive Analytics"
+      },
+      {
+       "key": "B",
+       "text": "Diagnostic Analytics"
+      },
+      {
+       "key": "C",
+       "text": "Predictive Analytics"
+      },
+      {
+       "key": "D",
+       "text": "Prescriptive Analytics"
+      }
+     ],
+     "correct": "D",
+     "explain": "Prescriptive Analytics hỗ trợ so sánh phương án và khuyến nghị hành động tối ưu.",
+     "module": 3
+    },
+    {
+     "id": "q8",
+     "text": "Tòa nhà đang lấp đầy 75%. Nếu giảm đơn giá thuê 10%, tỷ lệ lấp đầy tối thiểu để giữ nguyên doanh thu là:",
+     "options": [
+      {
+       "key": "A",
+       "text": "78,5%"
+      },
+      {
+       "key": "B",
+       "text": "83,33%"
+      },
+      {
+       "key": "C",
+       "text": "85,0%"
+      },
+      {
+       "key": "D",
+       "text": "90,0%"
+      }
+     ],
+     "correct": "B",
+     "explain": "75% ÷ 0,9 = 83,33%.",
+     "module": 3
+    },
+    {
+     "id": "q9",
+     "text": "Khi dùng AI xây dựng mô hình quyết định đầu tư cải tạo văn phòng, chỉ số nào giúp Giám đốc đánh giá tốc độ thu hồi ngân sách?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Số dòng trong bảng báo giá"
+      },
+      {
+       "key": "B",
+       "text": "Thời gian hoàn vốn (Payback Period) tính từ chi phí cải tạo chia cho dòng tiền/doanh thu tăng thêm hằng tháng"
+      },
+      {
+       "key": "C",
+       "text": "Độ dài câu prompt đã viết"
+      },
+      {
+       "key": "D",
+       "text": "Số lượng biểu đồ trên slide"
+      }
+     ],
+     "correct": "B",
+     "explain": "Thời gian hoàn vốn gắn chặt chi phí đầu tư cải tạo với hiệu quả khai thác cho thuê thực tế.",
+     "module": 3
+    },
+    {
+     "id": "q10",
+     "text": "Yêu cầu bắt buộc đối với Trợ lý AI nội bộ (dùng kỹ thuật RAG) khi câu hỏi của nhân viên nằm ngoài Sổ tay chính sách là gì?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Tự sáng tạo câu trả lời hợp lý nhất theo kinh nghiệm chung"
+      },
+      {
+       "key": "B",
+       "text": "Báo rõ tài liệu hiện có chưa quy định nội dung này và hướng dẫn liên hệ đầu mối xác nhận"
+      },
+      {
+       "key": "C",
+       "text": "Trả lời đại một con số tham khảo"
+      },
+      {
+       "key": "D",
+       "text": "Tự tìm trên mạng và áp dụng thành quy định công ty"
+      }
+     ],
+     "correct": "B",
+     "explain": "Không bịa quy định mới là nguyên tắc sống còn của trợ lý tri thức doanh nghiệp.",
+     "module": 4
+    },
+    {
+     "id": "q11",
+     "text": "Thông tin nào dưới đây thuộc Cấp 4 – Đặc biệt hạn chế, tuyệt đối không đưa vào cuộc trò chuyện với AI?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Giá thuê niêm yết trên website"
+      },
+      {
+       "key": "B",
+       "text": "Quy trình xử lý sự cố điều hòa"
+      },
+      {
+       "key": "C",
+       "text": "Mật khẩu quản trị hệ thống, mã OTP ngân hàng và API Key"
+      },
+      {
+       "key": "D",
+       "text": "Bản mô tả tổng quan 4 tòa nhà"
+      }
+     ],
+     "correct": "C",
+     "explain": "Thông tin xác thực và khóa bí mật luôn thuộc Cấp 4 – vùng cấm tuyệt đối.",
+     "module": 4
+    },
+    {
+     "id": "q12",
+     "text": "Khi cần dùng AI rà soát điều khoản pháp lý của một hợp đồng có chứa CCCD khách hàng và ghi chú giá sàn mật, cần làm gì trước?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Gửi nguyên file để AI hiểu đầy đủ ngữ cảnh"
+      },
+      {
+       "key": "B",
+       "text": "Loại bỏ ghi chú giá sàn mật và thay thế CCCD, SĐT, tài khoản, tên công ty bằng mã giả (ẩn danh hóa) trước khi gửi lên tài khoản AI được phê duyệt"
+      },
+      {
+       "key": "C",
+       "text": "Đổi tên file thành 'khong_mat.docx' rồi gửi"
+      },
+      {
+       "key": "D",
+       "text": "Chụp ảnh hợp đồng rồi gửi lên nhóm chat công khai"
+      }
+     ],
+     "correct": "B",
+     "explain": "Ẩn danh hóa bảo vệ cả bí mật thương mại lẫn dữ liệu cá nhân theo quy định pháp luật mà vẫn giữ nguyên cấu trúc điều khoản cần soát.",
+     "module": 4
+    },
+    {
+     "id": "q13",
+     "text": "Trong một quy trình tự động gửi báo cáo công nợ 08:00 hằng ngày, bước nào NÊN xử lý bằng quy tắc thuần (Code/Công thức) thay vì AI?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Đếm số ngày quá hạn, lọc hợp đồng sắp hết hạn và cộng tổng công nợ"
+      },
+      {
+       "key": "B",
+       "text": "Viết đoạn tóm tắt đề xuất ưu tiên ngắn gọn bằng tiếng Việt tự nhiên"
+      },
+      {
+       "key": "C",
+       "text": "Đọc nội dung email tự do của khách hàng để phân loại chủ đề"
+      },
+      {
+       "key": "D",
+       "text": "Trích xuất thông tin từ văn bản không theo mẫu cố định"
+      }
+     ],
+     "correct": "A",
+     "explain": "Phép tính, đếm ngày và lọc điều kiện rõ ràng phải dùng quy tắc thuần để đạt chính xác 100%.",
+     "module": 5
+    },
+    {
+     "id": "q14",
+     "text": "Cơ chế nào giúp doanh nghiệp phát hiện kịp thời khi quy trình tự động bóc tách báo giá bị lỗi kết nối thay vì ngừng chạy âm thầm?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Context Window"
+      },
+      {
+       "key": "B",
+       "text": "Error Handling & Audit Log"
+      },
+      {
+       "key": "C",
+       "text": "Vibe Coding"
+      },
+      {
+       "key": "D",
+       "text": "Hallucination"
+      }
+     ],
+     "correct": "B",
+     "explain": "Error Handling cảnh báo lỗi ngay lập tức và Audit Log giúp truy vết lịch sử chạy.",
+     "module": 5
+    },
+    {
+     "id": "q15",
+     "text": "Khi thiết kế quy trình tự động phân loại email khách thuê và nhắc công nợ, vì sao cần chốt Human-in-the-loop?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Để đảm bảo con người kiểm duyệt các hành động nhạy cảm (nhắc nợ gắt, phản hồi tranh chấp, phê duyệt chi) trước khi gửi ra ngoài"
+      },
+      {
+       "key": "B",
+       "text": "Vì hệ thống không thể gửi email được"
+      },
+      {
+       "key": "C",
+       "text": "Để nhân viên phải gõ lại toàn bộ báo cáo bằng tay"
+      },
+      {
+       "key": "D",
+       "text": "Vì quy trình chỉ chạy được 1 lần duy nhất"
+      }
+     ],
+     "correct": "A",
+     "explain": "Giữ quyền kiểm soát cuối cùng ở con người đối với các quyết định ảnh hưởng khách hàng và tài chính.",
+     "module": 5
+    },
+    {
+     "id": "q16",
+     "text": "Mục tiêu chính của việc học xây dựng Mini App bằng AI (Vibe Coding) đối với Giám đốc là gì?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Tự viết toàn bộ hệ thống ERP thay cho công ty phần mềm"
+      },
+      {
+       "key": "B",
+       "text": "Có năng lực chuyển yêu cầu quản trị thành bản mẫu thử nghiệm (MVP), biết kiểm thử và đánh giá bảo mật/khả thi trước khi đầu tư triển khai"
+      },
+      {
+       "key": "C",
+       "text": "Ghi nhớ cú pháp mọi ngôn ngữ lập trình"
+      },
+      {
+       "key": "D",
+       "text": "Bỏ hoàn toàn bảng tính Excel trong công ty"
+      }
+     ],
+     "correct": "B",
+     "explain": "Lãnh đạo nắm quy trình thiết kế yêu cầu, kiểm thử và đánh giá công nghệ thay vì bị động khi làm việc với nhà cung cấp/IT.",
+     "module": 6
+    },
+    {
+     "id": "q17",
+     "text": "Khi triển khai Web App thử nghiệm trên Google Apps Script kết nối dữ liệu hợp đồng thật, cài đặt nào sau đây gây rủi ro lộ dữ liệu nghiêm trọng nhất?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Chỉ cho phép chính tài khoản quản trị hoặc người trong tổ chức truy cập"
+      },
+      {
+       "key": "B",
+       "text": "Bật chế độ công khai 'Bất kỳ ai (Anyone)' đều truy cập được mà không cần đăng nhập"
+      },
+      {
+       "key": "C",
+       "text": "Kiểm thử chức năng thêm/sửa hợp đồng trước khi dùng"
+      },
+      {
+       "key": "D",
+       "text": "Sao lưu định kỳ trang tính Google Sheets"
+      }
+     ],
+     "correct": "B",
+     "explain": "Chế độ công khai cho phép bất kỳ ai có đường link đọc/ghi trực tiếp vào dữ liệu hợp đồng công ty.",
+     "module": 6
+    },
+    {
+     "id": "q18",
+     "text": "Cách đánh giá hiệu quả thực tế hợp lý nhất sau khóa đào tạo 6 buổi là gì?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Đếm xem Giám đốc cài thêm được bao nhiêu phần mềm AI mới"
+      },
+      {
+       "key": "B",
+       "text": "Đo lường trước–sau trên quy trình thật: thời gian bóc tách báo giá, soát hợp đồng, lập báo cáo, số sai sót phát hiện được và số quy trình tự động chạy ổn định"
+      },
+      {
+       "key": "C",
+       "text": "Cam kết cứng tiết kiệm 90% thời gian ngay từ ngày đầu chưa đo đạc"
+      },
+      {
+       "key": "D",
+       "text": "Chỉ xem điểm bài trắc nghiệm lý thuyết"
+      }
+     ],
+     "correct": "B",
+     "explain": "Hiệu quả đào tạo lãnh đạo được đo bằng năng lực kiểm soát và cải thiện thực tế trên các chỉ tiêu vận hành của chính doanh nghiệp.",
+     "module": 6
+    }
+   ]
+  }
+ ]
+}

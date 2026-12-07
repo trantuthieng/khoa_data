@@ -1,44 +1,66 @@
 :root {
-  --bg: #f5f6f8;
+  --bg: #f5f5f7;
   --panel: #ffffff;
-  --ink: #1d2433;
-  --muted: #5d6677;
-  --line: #dfe3ea;
-  --brand: #1f4fa3;
+  --ink: #1d1d1f;
+  --ink-80: #333333;
+  --muted: #7a7a7a;
+  --line: #e0e0e0;
+  --divider-soft: #f0f0f0;
+  --pearl: #fafafc;
+  --brand: #0066cc;
+  --brand-focus: #0071e3;
+  --brand-on-dark: #2997ff;
   --brand-ink: #ffffff;
-  --brand-soft: #e8eefb;
-  --accent: #c98a00;
+  --brand-soft: #e8f2fc;
+  --accent: #9a6700;
   --ok: #1d7a46;
-  --ok-soft: #e3f4ea;
-  --bad: #b3261e;
-  --bad-soft: #fbe9e7;
-  --warn-soft: #fff5d9;
-  --note-soft: #eef2f7;
-  --code-bg: #f0f2f5;
-  --shadow: 0 1px 2px rgba(20, 30, 50, .06), 0 2px 8px rgba(20, 30, 50, .05);
-  --radius: 10px;
+  --ok-soft: #eaf6ef;
+  --bad: #c9302c;
+  --bad-soft: #fdecea;
+  --warn-soft: #fdf5e4;
+  --note-soft: #f5f5f7;
+  --code-bg: #f5f5f7;
+  --tile-1: #272729;
+  --tile-2: #2a2a2c;
+  --tile-3: #252527;
+  --surface-black: #000000;
+  --shadow: none;
+  --radius: 18px;
+  --rounded-xs: 5px;
+  --rounded-sm: 8px;
+  --rounded-md: 11px;
+  --rounded-lg: 18px;
+  --rounded-pill: 9999px;
+  --font-display: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-text: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #12151b; --panel: #1b2029; --ink: #e6e9ef; --muted: #9aa3b2; --line: #2d3442;
-    --brand: #6f9cf0; --brand-ink: #0d1320; --brand-soft: #1f2a40; --accent: #e5b04a;
-    --ok: #5cc98a; --ok-soft: #173326; --bad: #f08a80; --bad-soft: #3a1d1b; --warn-soft: #3a3016;
-    --note-soft: #222a36; --code-bg: #232a35; --shadow: none; color-scheme: dark;
+    --bg: #161617; --panel: #272729; --ink: #ffffff; --ink-80: #e5e5e7; --muted: #cccccc; --line: #3a3a3d;
+    --divider-soft: #323236; --pearl: #2a2a2c;
+    --brand: #2997ff; --brand-focus: #2997ff; --brand-ink: #ffffff; --brand-soft: rgba(41, 151, 255, .16);
+    --accent: #f0b44c; --ok: #5cc98a; --ok-soft: rgba(92, 201, 138, .15);
+    --bad: #ff6961; --bad-soft: rgba(255, 105, 97, .16); --warn-soft: rgba(240, 180, 76, .16);
+    --note-soft: #2a2a2c; --code-bg: #1d1d1f; --shadow: none; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #12151b; --panel: #1b2029; --ink: #e6e9ef; --muted: #9aa3b2; --line: #2d3442;
-  --brand: #6f9cf0; --brand-ink: #0d1320; --brand-soft: #1f2a40; --accent: #e5b04a;
-  --ok: #5cc98a; --ok-soft: #173326; --bad: #f08a80; --bad-soft: #3a1d1b; --warn-soft: #3a3016;
-  --note-soft: #222a36; --code-bg: #232a35; --shadow: none; color-scheme: dark;
+  --bg: #161617; --panel: #272729; --ink: #ffffff; --ink-80: #e5e5e7; --muted: #cccccc; --line: #3a3a3d;
+  --divider-soft: #323236; --pearl: #2a2a2c;
+  --brand: #2997ff; --brand-focus: #2997ff; --brand-ink: #ffffff; --brand-soft: rgba(41, 151, 255, .16);
+  --accent: #f0b44c; --ok: #5cc98a; --ok-soft: rgba(92, 201, 138, .15);
+  --bad: #ff6961; --bad-soft: rgba(255, 105, 97, .16); --warn-soft: rgba(240, 180, 76, .16);
+  --note-soft: #2a2a2c; --code-bg: #1d1d1f; --shadow: none; color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body {
   background: var(--bg); color: var(--ink);
-  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-text);
+  font-size: 17px; font-weight: 400; line-height: 1.47; letter-spacing: -0.022em;
+  -webkit-font-smoothing: antialiased;
 }
 [v-cloak] { display: none; }
 a { color: var(--brand); }
@@ -111,7 +133,8 @@ label.check { display: flex; gap: 8px; align-items: center; font-size: 14px; cur
 }
 .toast {
   position: fixed; bottom: 18px; right: 18px; left: auto; z-index: 50; max-width: min(420px, calc(100vw - 32px));
-  background: var(--panel); border: 1px solid var(--brand); border-radius: var(--radius); padding: 14px 16px; box-shadow: 0 8px 30px rgba(0,0,0,.18);
+  background: rgba(245, 245, 247, .88); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border: 1px solid var(--line); border-radius: var(--rounded-lg); padding: 16px 20px; box-shadow: none;
 }
 .mobile-only { display: none; }
 
@@ -264,9 +287,9 @@ svg.dg .l-acc { stroke: var(--accent); } svg.dg .m-acc { fill: var(--accent); }
 .hint-details > summary { cursor: pointer; font-weight: 600; color: var(--brand); padding: 4px 2px; user-select: none; }
 .hint-details[open] > summary { margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 .toc-badge { display: inline-block; margin-left: 6px; padding: 1px 6px; font-size: 11px; font-weight: 600; border-radius: 999px; background: var(--note-soft); color: var(--muted); border: 1px solid var(--line); vertical-align: middle; }
-.course-switch { display: inline-flex; gap: 6px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); margin-bottom: 14px; flex-wrap: wrap; }
-.course-switch button { border: 0; border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; background: transparent; color: var(--muted); cursor: pointer; }
-.course-switch button.active { background: var(--brand); color: #fff; }
+.course-switch { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 9999px; background: var(--panel); margin-bottom: 14px; flex-wrap: wrap; }
+.course-switch button { border: 0; border-radius: 9999px; padding: 6px 14px; font-size: 14px; font-weight: 400; letter-spacing: -0.224px; background: transparent; color: var(--muted); cursor: pointer; }
+.course-switch button.active { background: #0066cc; color: #ffffff; font-weight: 600; }
 
 
 /* Mô hình động Vector Database (static/vectordb.js) */

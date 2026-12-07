@@ -68,7 +68,8 @@ function initPayload(act, existing) {
 const ContentBlocks = {
   name: 'ContentBlocks',
   components: Object.assign({}, typeof VectorDbDemo === 'undefined' ? {} : { VectorDbDemo },
-    typeof FlowDemo === 'undefined' ? {} : { FlowDemo }, typeof DifyLab === 'undefined' ? {} : { DifyLab }, typeof AgentLab === 'undefined' ? {} : { AgentLab }),
+    typeof FlowDemo === 'undefined' ? {} : { FlowDemo }, typeof DifyLab === 'undefined' ? {} : { DifyLab },
+    typeof AgentLab === 'undefined' ? {} : { AgentLab }, typeof ExecLab === 'undefined' ? {} : { ExecLab }),
   props: { blocks: Array, teacher: Boolean, revealed: Array, stage: Number },
   data() { return { copied: null }; },
   methods: {
@@ -124,6 +125,7 @@ const ContentBlocks = {
       <vector-db-demo v-else-if="b.t === 'widget' && b.name === 'vectordb'" :caption="b.caption" :dataset="b.dataset"></vector-db-demo>
       <dify-lab v-else-if="b.t === 'widget' && b.name === 'difylab'" :spec="b.spec" :caption="b.caption"></dify-lab>
       <agent-lab v-else-if="b.t === 'widget' && b.name === 'agentlab'" :spec="b.spec" :caption="b.caption"></agent-lab>
+      <exec-lab v-else-if="b.t === 'widget' && b.name === 'execlab'" :spec="b.spec" :caption="b.caption"></exec-lab>
       <flow-demo v-else-if="b.t === 'widget' && b.name === 'flow'" :spec="b.spec" :caption="b.caption"></flow-demo>
       <details v-else-if="b.t === 'details'" class="card hint-details">
         <summary>{{ b.title || '💡 Xem gợi ý & lời giải mẫu' }}</summary>

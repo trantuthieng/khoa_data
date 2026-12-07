@@ -3,7 +3,8 @@ Vue.createApp({
     const params = new URLSearchParams(location.search);
     let saved = null;
     try { saved = JSON.parse(store.get('session') || 'null'); } catch (e) { saved = null; }
-    const initCourse = params.get('course') === 'ai-agent' ? 'ai-agent' : 'atdl';
+    const pCourse = params.get('course');
+    const initCourse = (pCourse === 'ai-agent' || pCourse === 'ai-exec') ? pCourse : 'atdl';
     return {
       logo: LOGO,
       storyCourse: initCourse,
@@ -23,7 +24,9 @@ Vue.createApp({
       this.storyCourse = c;
       document.title = c === 'ai-agent'
         ? 'Vào lớp | AI Agent – Xây dựng đội ngũ nhân sự ảo'
-        : 'Vào lớp | An toàn ứng dụng & Dữ liệu dành cho cán bộ vận hành';
+        : c === 'ai-exec'
+          ? 'Vào lớp | AI for Executives – Quản trị cho thuê văn phòng'
+          : 'Vào lớp | An toàn ứng dụng & Dữ liệu dành cho cán bộ vận hành';
     },
     async join() {
       this.err = ''; this.busy = true;

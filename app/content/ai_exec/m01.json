@@ -1,0 +1,599 @@
+{
+ "no": 1,
+ "title": "Buổi 1 – AI Assistant trong Excel, Word",
+ "short": "AI Assistant (Excel, Word)",
+ "sections": [
+  {
+   "title": "Ôn lại nền tảng Buổi 1 (Đã hoàn thành)",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Buổi 1 giúp học viên làm quen trực tiếp với ChatGPT và Claude trong môi trường <strong>Word và Excel</strong>, nắm vững nguyên lý hoạt động của AI tạo sinh và kỹ thuật đặt câu lệnh chuẩn.",
+     "plain": "Buổi 1 giúp học viên làm quen trực tiếp với ChatGPT và Claude trong môi trường Word và Excel, nắm vững nguyên lý hoạt động của AI tạo sinh và kỹ thuật đặt câu lệnh chuẩn."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "html": "Lý thuyết nền tảng",
+        "plain": "Lý thuyết nền tảng"
+       },
+       {
+        "html": "Thực hành đã triển khai",
+        "plain": "Thực hành đã triển khai"
+       }
+      ],
+      [
+       {
+        "html": "Nguyên lý hoạt động của AI tạo sinh (LLM)",
+        "plain": "Nguyên lý hoạt động của AI tạo sinh (LLM)"
+       },
+       {
+        "html": "Sử dụng Add-in AI trực tiếp trong Word và Excel",
+        "plain": "Sử dụng Add-in AI trực tiếp trong Word và Excel"
+       }
+      ],
+      [
+       {
+        "html": "Khả năng và giới hạn của AI (chống phụ thuộc mù quáng)",
+        "plain": "Khả năng và giới hạn của AI (chống phụ thuộc mù quáng)"
+       },
+       {
+        "html": "Soạn thảo, chuẩn hóa và rút gọn văn bản hành chính",
+        "plain": "Soạn thảo, chuẩn hóa và rút gọn văn bản hành chính"
+       }
+      ],
+      [
+       {
+        "html": "Kỹ thuật đặt câu lệnh – Prompt Engineering",
+        "plain": "Kỹ thuật đặt câu lệnh – Prompt Engineering"
+       },
+       {
+        "html": "Làm sạch, tách cột và chuẩn hóa bảng dữ liệu",
+        "plain": "Làm sạch, tách cột và chuẩn hóa bảng dữ liệu"
+       }
+      ],
+      [
+       {
+        "html": "Cung cấp ngữ cảnh (Context) cho AI",
+        "plain": "Cung cấp ngữ cảnh (Context) cho AI"
+       },
+       {
+        "html": "Tạo và giải thích công thức Excel tự động",
+        "plain": "Tạo và giải thích công thức Excel tự động"
+       }
+      ],
+      [
+       {
+        "html": "Kiểm soát và xác minh kết quả đầu ra",
+        "plain": "Kiểm soát và xác minh kết quả đầu ra"
+       },
+       {
+        "html": "Tổng hợp và trích xuất thông tin cơ bản",
+        "plain": "Tổng hợp và trích xuất thông tin cơ bản"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "figure",
+     "html": "<svg class=\"dg\" viewBox=\"0 0 720 240\" role=\"img\" aria-label=\"Sáu cấp độ ứng dụng AI dành cho Giám đốc công ty cho thuê văn phòng\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-6cap-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-6cap-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-6cap-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-6cap-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-6cap-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"8\" y=\"126\" width=\"110\" height=\"68\" rx=\"8\" class=\"box\"/><text x=\"63.0\" y=\"144\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 1</text><text x=\"63.0\" y=\"164\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Assistant</text><text x=\"63.0\" y=\"181\" font-size=\"10.5\" text-anchor=\"middle\">Word, Excel</text><rect x=\"126\" y=\"104\" width=\"110\" height=\"90\" rx=\"8\" class=\"r-brand\"/><text x=\"181.0\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 2</text><text x=\"181.0\" y=\"142\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Extractor</text><text x=\"181.0\" y=\"159\" font-size=\"10.5\" text-anchor=\"middle\">Bóc tách, soát lỗi</text><rect x=\"244\" y=\"82\" width=\"110\" height=\"112\" rx=\"8\" class=\"r-brand\"/><text x=\"299.0\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 3</text><text x=\"299.0\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Analyst</text><text x=\"299.0\" y=\"137\" font-size=\"10.5\" text-anchor=\"middle\">KPI, kịch bản</text><rect x=\"362\" y=\"60\" width=\"110\" height=\"134\" rx=\"8\" class=\"r-acc\"/><text x=\"417.0\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 4</text><text x=\"417.0\" y=\"98\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Knowledge</text><text x=\"417.0\" y=\"115\" font-size=\"10.5\" text-anchor=\"middle\">Tri thức, bảo mật</text><rect x=\"480\" y=\"38\" width=\"110\" height=\"156\" rx=\"8\" class=\"r-brand\"/><text x=\"535.0\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 5</text><text x=\"535.0\" y=\"76\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Automation</text><text x=\"535.0\" y=\"93\" font-size=\"10.5\" text-anchor=\"middle\">Tự động quy trình</text><rect x=\"598\" y=\"16\" width=\"110\" height=\"178\" rx=\"8\" class=\"r-ok\"/><text x=\"653.0\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Buổi 6</text><text x=\"653.0\" y=\"54\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">Application</text><text x=\"653.0\" y=\"71\" font-size=\"10.5\" text-anchor=\"middle\">Web App nội bộ</text><line x1=\"10\" y1=\"212\" x2=\"708\" y2=\"212\" class=\"l-brand\" marker-end=\"url(#ex-6cap-brand)\"/><text x=\"360\" y=\"230\" font-size=\"11.5\" text-anchor=\"middle\" class=\"f-mut\">Dự án xuyên suốt: Dữ liệu An Phát Office đi qua cả 6 buổi từ bảng Excel đến Web App quản trị</text></svg>",
+     "caption": "Buổi 1 là bước đệm AI Assistant để chuyển lên 5 cấp độ quản trị cao hơn từ Buổi 2–6",
+     "plain": "Buổi 1 là bước đệm AI Assistant để chuyển lên 5 cấp độ quản trị cao hơn từ Buổi 2–6"
+    }
+   ],
+   "id": "s0"
+  },
+  {
+   "title": "Chuẩn hóa Prompt 5 thành phần cho lãnh đạo",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Để AI trả kết quả sắc nét ngay từ lần đầu mà không cần nhắc lại nhiều lần, mỗi câu lệnh quản trị nên đủ 5 phần:",
+     "plain": "Để AI trả kết quả sắc nét ngay từ lần đầu mà không cần nhắc lại nhiều lần, mỗi câu lệnh quản trị nên đủ 5 phần:"
+    },
+    {
+     "t": "list",
+     "ordered": true,
+     "items": [
+      {
+       "html": "<strong>Vai trò (Role):</strong> Giao đúng góc nhìn chuyên môn (VD: <em>chuyên viên kiểm soát nội bộ</em>, <em>kỹ sư kinh tế xây dựng</em>).",
+       "level": 0,
+       "plain": "Vai trò (Role): Giao đúng góc nhìn chuyên môn (VD: chuyên viên kiểm soát nội bộ, kỹ sư kinh tế xây dựng)."
+      },
+      {
+       "html": "<strong>Ngữ cảnh (Context):</strong> Đặc thù công ty cho thuê văn phòng, diện tích, quy định nội bộ hoặc mục tiêu đàm phán.",
+       "level": 0,
+       "plain": "Ngữ cảnh (Context): Đặc thù công ty cho thuê văn phòng, diện tích, quy định nội bộ hoặc mục tiêu đàm phán."
+      },
+      {
+       "html": "<strong>Nhiệm vụ từng bước (Task):</strong> Tách thành 3–5 gạch đầu dòng rõ ràng thay vì một câu mơ hồ.",
+       "level": 0,
+       "plain": "Nhiệm vụ từng bước (Task): Tách thành 3–5 gạch đầu dòng rõ ràng thay vì một câu mơ hồ."
+      },
+      {
+       "html": "<strong>Định dạng đầu ra (Output Format):</strong> Ép xuất thành bảng gồm đúng các cột cần đọc nhanh.",
+       "level": 0,
+       "plain": "Định dạng đầu ra (Output Format): Ép xuất thành bảng gồm đúng các cột cần đọc nhanh."
+      },
+      {
+       "html": "<strong>Ràng buộc chống bịa (Guardrail):</strong> Bắt buộc trích dẫn trang/dòng gốc; thiếu thông tin thì ghi rõ <em>Chưa thể xác minh</em>.",
+       "level": 0,
+       "plain": "Ràng buộc chống bịa (Guardrail): Bắt buộc trích dẫn trang/dòng gốc; thiếu thông tin thì ghi rõ Chưa thể xác minh."
+      }
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Tự kiểm tra nhanh"
+    },
+    {
+     "t": "list",
+     "ordered": true,
+     "items": [
+      {
+       "html": "Vì sao phải tách rõ yêu cầu 'Định dạng đầu ra' trong prompt cho Giám đốc?",
+       "level": 0,
+       "plain": "Vì sao phải tách rõ yêu cầu 'Định dạng đầu ra' trong prompt cho Giám đốc?"
+      },
+      {
+       "html": "Câu ràng buộc nào giúp hạn chế AI tự đoán số liệu còn thiếu?",
+       "level": 0,
+       "plain": "Câu ràng buộc nào giúp hạn chế AI tự đoán số liệu còn thiếu?"
+      }
+     ]
+    },
+    {
+     "t": "details",
+     "title": "Xem đáp án (tự trả lời trước rồi mới mở)",
+     "blocks": [
+      {
+       "t": "list",
+       "ordered": true,
+       "items": [
+        {
+         "html": "Giúp lãnh đạo đọc quét được ngay rủi ro và con số trong 30 giây dạng bảng thay vì phải đọc 2 trang chữ dài dòng.",
+         "level": 0,
+         "plain": "Giúp lãnh đạo đọc quét được ngay rủi ro và con số trong 30 giây dạng bảng thay vì phải đọc 2 trang chữ dài dòng."
+        },
+        {
+         "html": "\"Không tự suy diễn dữ liệu còn thiếu. Mọi phát hiện phải ghi rõ vị trí nguồn; nếu không đủ căn cứ, ghi rõ 'Chưa thể xác minh'.\"",
+         "level": 0,
+         "plain": "\"Không tự suy diễn dữ liệu còn thiếu. Mọi phát hiện phải ghi rõ vị trí nguồn; nếu không đủ căn cứ, ghi rõ 'Chưa thể xác minh'.\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "activity",
+     "id": "ex01-check",
+     "title": "Kiểm tra nhanh Buổi 1",
+     "inline": false
+    }
+   ],
+   "id": "s1"
+  },
+  {
+   "title": "Thực hành 1 – Chốt danh mục đầu việc xuyên suốt",
+   "kind": "practice",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Hoàn thành phiếu dưới đây để hệ thống hóa nền tảng Buổi 1 và xác định 3 bài toán thực tế nhất của doanh nghiệp sẽ theo sát xuyên suốt Buổi 2–6.",
+     "plain": "Hoàn thành phiếu dưới đây để hệ thống hóa nền tảng Buổi 1 và xác định 3 bài toán thực tế nhất của doanh nghiệp sẽ theo sát xuyên suốt Buổi 2–6."
+    },
+    {
+     "t": "activity",
+     "id": "ex01-th1",
+     "title": "Phiếu Thực hành 1 – Chuẩn hóa nền tảng",
+     "inline": false
+    },
+    {
+     "t": "h3",
+     "text": "Gợi ý chữa bài Thực hành 1",
+     "reveal": "ex01-th1"
+    },
+    {
+     "t": "p",
+     "html": "3 nhóm đầu việc thường mang lại hiệu quả rõ rệt nhất ngay từ Buổi 2 ở công ty cho thuê văn phòng: (1) Bóc tách & so sánh báo giá cải tạo/bảo trì tòa nhà; (2) Rà soát hợp đồng thuê bản khách sửa; (3) Tổng hợp & đối chiếu công nợ định kỳ.",
+     "plain": "3 nhóm đầu việc thường mang lại hiệu quả rõ rệt nhất ngay từ Buổi 2 ở công ty cho thuê văn phòng: (1) Bóc tách & so sánh báo giá cải tạo/bảo trì tòa nhà; (2) Rà soát hợp đồng thuê bản khách sửa; (3) Tổng hợp & đối chiếu công nợ định kỳ.",
+     "reveal": "ex01-th1"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Lưu ý:</strong> Prompt mẫu tốt phải có đủ 5 thành phần và có cột đầu ra cụ thể; tránh viết chung chung như 'kiểm tra giúp tôi file này'.",
+     "plain": "Lưu ý: Prompt mẫu tốt phải có đủ 5 thành phần và có cột đầu ra cụ thể; tránh viết chung chung như 'kiểm tra giúp tôi file này'.",
+     "reveal": "ex01-th1"
+    }
+   ],
+   "activity": "ex01-th1",
+   "id": "s2"
+  },
+  {
+   "title": "Tổng kết Buổi 1",
+   "kind": "content",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Từ Buổi 2 trở đi, lớp sẽ không dừng ở soạn thảo văn bản mà bước ngay vào bài toán giá trị nhất với Giám đốc: <strong>bóc tách tài liệu phức tạp (báo giá công trình, hồ sơ thầu) và kiểm soát chất lượng công việc.</strong>",
+     "plain": "Từ Buổi 2 trở đi, lớp sẽ không dừng ở soạn thảo văn bản mà bước ngay vào bài toán giá trị nhất với Giám đốc: bóc tách tài liệu phức tạp (báo giá công trình, hồ sơ thầu) và kiểm soát chất lượng công việc.",
+     "callout": "apply"
+    },
+    {
+     "t": "activity",
+     "id": "ex01-review",
+     "title": "Câu hỏi ôn tập Buổi 1",
+     "inline": false
+    }
+   ],
+   "id": "s3"
+  },
+  {
+   "title": "Ghi chú cho giảng viên",
+   "kind": "teacher",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Buổi 1 đã hoàn thành với học viên. Đầu Buổi 2 chỉ cần dành 5–7 phút điểm nhanh lại bảng nền tảng này và cho học viên chốt 3 đầu việc ưu tiên.",
+     "plain": "Buổi 1 đã hoàn thành với học viên. Đầu Buổi 2 chỉ cần dành 5–7 phút điểm nhanh lại bảng nền tảng này và cho học viên chốt 3 đầu việc ưu tiên."
+    }
+   ],
+   "id": "s4"
+  }
+ ],
+ "activities": [
+  {
+   "id": "ex01-check",
+   "type": "mcq",
+   "scope": "student",
+   "title": "Kiểm tra nhanh Buổi 1",
+   "intro": "4 câu ngắn ôn lại nguyên tắc dùng AI nền tảng trên Word và Excel.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Khi yêu cầu AI tạo công thức Excel tính công nợ quá hạn, bước nào quan trọng nhất để tránh sai sót?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Chỉ mô tả chung chung 'tính công nợ giúp tôi'"
+      },
+      {
+       "key": "B",
+       "text": "Nêu rõ tên cột, kiểu dữ liệu ngày/số, điều kiện quá hạn và kiểm tra thử trên 2–3 dòng mẫu"
+      },
+      {
+       "key": "C",
+       "text": "Chấp nhận ngay công thức đầu tiên AI đưa ra mà không cần thử lại"
+      },
+      {
+       "key": "D",
+       "text": "Gửi toàn bộ file lương nhân viên lên bản chat miễn phí để AI tự xem"
+      }
+     ],
+     "correct": "B",
+     "explain": "Cung cấp đúng cấu trúc cột, quy tắc nghiệp vụ và kiểm chứng trên vài dòng mẫu giúp công thức chạy đúng ngay và không bị sai logic."
+    },
+    {
+     "id": "q2",
+     "text": "Yếu tố nào giúp câu lệnh (Prompt) cho Giám đốc tạo ra kết quả sát thực tế nhất?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Đặt câu hỏi càng ngắn càng tốt, tối đa 5 chữ"
+      },
+      {
+       "key": "B",
+       "text": "Chỉ rõ Vai trò + Ngữ cảnh doanh nghiệp + Nhiệm vụ cụ thể + Định dạng đầu ra + Ràng buộc chống bịa"
+      },
+      {
+       "key": "C",
+       "text": "Yêu cầu AI viết càng dài càng tốt"
+      },
+      {
+       "key": "D",
+       "text": "Dùng nhiều thuật ngữ tiếng Anh khó hiểu"
+      }
+     ],
+     "correct": "B",
+     "explain": "Cấu trúc Prompt đủ 5 thành phần giúp AI đi thẳng vào bài toán quản trị và trình bày đúng bảng biểu lãnh đạo cần."
+    },
+    {
+     "id": "q3",
+     "text": "Vì sao khóa học không dừng lại ở việc dùng AI để soạn email và văn bản?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Vì AI không viết được tiếng Việt"
+      },
+      {
+       "key": "B",
+       "text": "Vì soạn văn bản chỉ là cấp độ khởi đầu (AI Assistant); giá trị lớn hơn cho Giám đốc nằm ở bóc tách, kiểm soát, phân tích và tự động hóa"
+      },
+      {
+       "key": "C",
+       "text": "Vì Giám đốc không bao giờ cần gửi email"
+      },
+      {
+       "key": "D",
+       "text": "Vì Word không cài được Add-in AI"
+      }
+     ],
+     "correct": "B",
+     "explain": "Soạn thảo văn bản chỉ giải phóng một phần nhỏ thời gian; quản trị rủi ro, kiểm soát báo giá/hợp đồng và tự động hóa mới tạo đòn bẩy lãnh đạo."
+    },
+    {
+     "id": "q4",
+     "text": "Khi AI tổng hợp một biên bản họp hoặc bảng số liệu trên Word/Excel, ai chịu trách nhiệm cuối cùng về tính chính xác?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Nhà cung cấp công cụ AI"
+      },
+      {
+       "key": "B",
+       "text": "Trợ lý AI"
+      },
+      {
+       "key": "C",
+       "text": "Người sử dụng / người phê duyệt tài liệu"
+      },
+      {
+       "key": "D",
+       "text": "Không ai chịu trách nhiệm vì là bản nháp"
+      }
+     ],
+     "correct": "C",
+     "explain": "Nguyên tắc Human-in-the-loop: AI hỗ trợ xử lý nhanh, con người luôn kiểm chứng và chịu trách nhiệm phê duyệt cuối cùng."
+    }
+   ]
+  },
+  {
+   "id": "ex01-th1",
+   "type": "practice",
+   "scope": "student",
+   "title": "Thực hành 1 – Chuẩn hóa nền tảng công việc & dữ liệu",
+   "section": "s2",
+   "intro": "Tổng hợp lại nền tảng đã học ở Buổi 1 và chốt 3 đầu việc văn phòng sẽ đưa vào chuỗi dự án xuyên suốt từ Buổi 2.",
+   "fields": [
+    {
+     "type": "board",
+     "key": "ban_do_nen_tang",
+     "size": [
+      1560,
+      680
+     ],
+     "label": "Bản đồ chuẩn hóa đầu việc & bảng dữ liệu nền tảng (Word/Excel + AI)",
+     "hint": "Điền ngữ cảnh nghiệp vụ, công cụ ưu tiên và cách kiểm chứng kết quả cho 3 nhóm việc văn phòng nền tảng, rồi nối sang nguyên tắc kiểm soát.",
+     "steps": [
+      "Ở cột ①, mô tả 3 đầu việc nền tảng cần chuẩn hóa trên Word/Excel.",
+      "Ở cột ②, chọn cấp độ phù hợp và nêu định dạng đầu ra chuẩn mong muốn.",
+      "Kéo dây nối từ từng đầu việc sang chốt kiểm soát ở cột ② để tránh lệ thuộc vào kết quả AI."
+     ],
+     "zones": [
+      {
+       "x": 20,
+       "y": 20,
+       "w": 720,
+       "h": 640,
+       "label": "① Đầu việc văn phòng cần AI hỗ trợ",
+       "color": "blue",
+       "hint": "Chuẩn hóa dữ liệu hợp đồng, bảng tính, văn bản"
+      },
+      {
+       "x": 780,
+       "y": 20,
+       "w": 760,
+       "h": 640,
+       "label": "② Nguyên tắc Prompt & Kiểm soát kết quả",
+       "color": "teal",
+       "hint": "Cung cấp ngữ cảnh, quy định đầu ra, kiểm tra lại"
+      }
+     ],
+     "kinds": [
+      {
+       "kind": "task",
+       "label": "Đầu việc văn phòng",
+       "color": "blue",
+       "icon": "📄",
+       "add": false,
+       "options": [
+        "Excel / Bảng dữ liệu",
+        "Word / Văn bản",
+        "Tổng hợp nhanh"
+       ],
+       "optionLabel": "Nhóm công cụ…",
+       "tones": {
+        "Excel / Bảng dữ liệu": "ok",
+        "Word / Văn bản": "info",
+        "Tổng hợp nhanh": "warn"
+       },
+       "hint": "Mô tả tài liệu đầu vào và kết quả cần tạo"
+      },
+      {
+       "kind": "ctrl",
+       "label": "Chốt kiểm soát",
+       "color": "teal",
+       "icon": "✅",
+       "add": false,
+       "props": [
+        {
+         "key": "tieu_chi",
+         "label": "Tiêu chí kiểm tra",
+         "placeholder": "VD: Khớp tổng tiền, đủ 7 cột bắt buộc"
+        }
+       ],
+       "hint": "Tiêu chí xác minh trước khi dùng kết quả AI"
+      },
+      {
+       "kind": "note",
+       "label": "Ghi chú",
+       "color": "slate",
+       "icon": "📝",
+       "add": true,
+       "hint": "Ý tưởng hoặc câu hỏi cần trao đổi thêm…"
+      }
+     ],
+     "nodes": [
+      {
+       "id": "t_hd",
+       "kind": "task",
+       "x": 50,
+       "y": 80,
+       "locked": true,
+       "title": "1. Bảng theo dõi Hợp đồng & Khách thuê (Excel)"
+      },
+      {
+       "id": "t_vb",
+       "kind": "task",
+       "x": 50,
+       "y": 270,
+       "locked": true,
+       "title": "2. Công văn / Thư thông báo khách thuê (Word)"
+      },
+      {
+       "id": "t_th",
+       "kind": "task",
+       "x": 50,
+       "y": 460,
+       "locked": true,
+       "title": "3. Tóm tắt biên bản họp & yêu cầu bảo trì"
+      },
+      {
+       "id": "c_ctx",
+       "kind": "ctrl",
+       "x": 820,
+       "y": 120,
+       "locked": true,
+       "title": "Cung cấp ngữ cảnh & mẫu cột chuẩn"
+      },
+      {
+       "id": "c_ver",
+       "kind": "ctrl",
+       "x": 820,
+       "y": 380,
+       "locked": true,
+       "title": "Kiểm chứng số liệu & nguồn trước khi ban hành"
+      }
+     ],
+     "links": [
+      {
+       "a": "task",
+       "b": "ctrl",
+       "fields": [
+        {
+         "key": "kiem_tra",
+         "label": "Cách kiểm soát",
+         "placeholder": "VD: Dùng công thức Excel kiểm lại tổng"
+        }
+       ]
+      }
+     ],
+     "goals": [
+      {
+       "type": "tagged",
+       "kind": "task",
+       "text": "Chọn nhóm công cụ cho cả 3 đầu việc"
+      },
+      {
+       "type": "filled",
+       "kind": [
+        "task",
+        "ctrl"
+       ],
+       "text": "Điền nội dung cho cả 5 thẻ"
+      },
+      {
+       "type": "each",
+       "kind": "task",
+       "to": [
+        "ctrl"
+       ],
+       "text": "Nối mỗi đầu việc sang ít nhất một chốt kiểm soát"
+      }
+     ],
+     "summary": {
+      "type": "cards",
+      "kind": [
+       "task",
+       "ctrl"
+      ],
+      "title": "Bảng chuẩn hóa đầu việc & kiểm soát Buổi 1",
+      "cols": [
+       {
+        "key": "title",
+        "label": "Mục"
+       },
+       {
+        "key": "tag",
+        "label": "Nhóm"
+       },
+       {
+        "key": "tieu_chi",
+        "label": "Tiêu chí"
+       },
+       {
+        "key": "text",
+        "label": "Nội dung"
+       }
+      ]
+     }
+    },
+    {
+     "type": "table",
+     "key": "bang_cong_viec",
+     "label": "Danh mục 3 đầu việc ưu tiên chuẩn hóa bằng AI trong công ty của bạn",
+     "columns": [
+      {
+       "key": "viec",
+       "label": "Đầu việc cụ thể"
+      },
+      {
+       "key": "tai_lieu",
+       "label": "Loại file đầu vào (Word/Excel/PDF)"
+      },
+      {
+       "key": "thoi_gian",
+       "label": "Thời gian làm thủ công hiện nay"
+      },
+      {
+       "key": "ky_vong",
+       "label": "Kết quả mong muốn khi có AI hỗ trợ"
+      }
+     ],
+     "rows": null,
+     "min_rows": 3,
+     "hint": "Ghi 3 việc lặp lại nhiều hoặc tốn thời gian rà soát nhất (VD: so sánh báo giá, kiểm hợp đồng, tổng hợp công nợ)."
+    },
+    {
+     "type": "textarea",
+     "key": "prompt_mau",
+     "label": "Viết 01 Prompt chuẩn 5 thành phần áp dụng cho 01 đầu việc ở trên",
+     "hint": "Gồm: Vai trò, Ngữ cảnh, Nhiệm vụ, Định dạng bảng/văn bản đầu ra và Quy tắc không suy diễn."
+    }
+   ]
+  },
+  {
+   "id": "ex01-review",
+   "type": "open",
+   "scope": "student",
+   "title": "Câu hỏi ôn tập",
+   "intro": "Tự trả lời từng câu bằng ngôn ngữ quản trị của bạn. Gợi ý đáp án hiện ra khi giảng viên công bố.",
+   "questions": [
+    {
+     "id": "q1",
+     "text": "Sự khác nhau giữa dùng AI ở cấp độ 'AI Assistant' và cấp độ quản trị (Extractor/Reviewer/Analyst) là gì?",
+     "answer": "AI Assistant tập trung tạo nháp nội dung và công thức rời rạc; các cấp độ quản trị dùng AI để bóc tách hồ sơ phức tạp, kiểm tra chéo sai sót của nhân viên/nhà thầu, phân tích kịch bản và tự động hóa quy trình."
+    },
+    {
+     "id": "q2",
+     "text": "Khi cung cấp ngữ cảnh (Context) cho AI xử lý bảng Excel hoặc văn bản Word, cần tránh điều gì về dữ liệu?",
+     "answer": "Không đưa nguyên văn dữ liệu mật/nhạy cảm (CCCD, số tài khoản, mật khẩu, giá sàn mật) lên tài khoản AI cá nhân chưa được phê duyệt; cần dùng cấu trúc cột mẫu hoặc dữ liệu đã ẩn danh."
+    }
+   ]
+  }
+ ]
+}
