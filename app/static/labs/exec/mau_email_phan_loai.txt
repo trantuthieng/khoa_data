@@ -1,0 +1,27 @@
+# BỘ 5 EMAIL MẪU (MINH HỌA BUỔI 5 – AI PHÂN LOẠI & ĐIỀU PHỐI TỰ ĐỘNG)
+(Dữ liệu giả lập)
+
+--- EMAIL 1 ---
+Người gửi: Văn phòng Tầng 6 (Phòng 602)
+Tiêu đề: Điều hòa bị nhỏ nước xuống bàn làm việc
+Nội dung: Từ 9h sáng nay miệng gió điều hòa trên bàn kế toán bị nhỏ nước liên tục, đề nghị kỹ thuật lên kiểm tra gấp giúp chúng tôi.
+
+--- EMAIL 2 ---
+Người gửi: Kế toán Công ty đối tác X
+Tiêu đề: Đề nghị gia hạn lịch thanh toán quý IV thêm 7 ngày
+Nội dung: Do thủ tục phê duyệt chuyển khoản từ công ty mẹ bị chậm, chúng tôi xin phép thanh toán tiền thuê kỳ này vào ngày 12 thay vì ngày 05.
+
+--- EMAIL 3 ---
+Người gửi: Khách hàng tiềm năng Y
+Tiêu đề: Hỏi thuê mặt bằng 180–200 m² nhận bàn giao đầu tháng sau
+Nội dung: Công ty chúng tôi cần tìm văn phòng cho 25 nhân sự, ưu tiên có sẵn phòng họp, nhờ gửi báo giá và hẹn lịch xem mặt bằng chiều thứ Năm.
+
+--- EMAIL 4 ---
+Người gửi: Lễ tân Tầng 9
+Tiêu đề: Đăng ký làm ngoài giờ thứ Bảy tuần này
+Nội dung: Công ty có 6 nhân sự làm việc từ 09h00 đến 16h00 thứ Bảy để kiểm kê cuối tháng, xin đăng ký bật điều hòa khu vực phòng 904.
+
+--- EMAIL 5 ---
+Người gửi: Đại diện Công ty Z
+Tiêu đề: Thắc mắc về chỉ số điện tháng 10 trên hóa đơn
+Nội dung: Tiền điện tháng này tăng 35% so với tháng trước trong khi số nhân sự không đổi, nhờ Ban quản lý gửi ảnh chụp công tơ để đối chiếu.

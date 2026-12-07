@@ -1,397 +1,391 @@
-"""Đáp án giảng viên cho khóa AI for Executives – Quản trị cho thuê văn phòng (ex01-th1 .. ex06-th6).
+"""Đáp án giảng viên cho khóa AI for Executives – Bản chất & Năng lực ứng dụng AI (ex01-th1 .. ex06-th6).
 
 Mọi trường bảng, khóa ô văn bản và mã node trên bảng kéo–thả khớp 100% với tools/ai_exec_course.py
-và các số liệu giả lập trong tools/ai_exec_files.py.
+và các tệp mẫu độc lập trong tools/ai_exec_files.py.
 """
 from .kit import L, N, P, board, key
 
 KEYS = {
     "ex01-th1": key(
-        "Bài mẫu Buổi 1: chuẩn hóa 3 đầu việc nền tảng trên Word/Excel gắn với chốt kiểm soát, bảng 3 đầu việc ưu tiên có thời gian thực tế và 01 Prompt chuẩn 5 thành phần.",
+        "Bài mẫu Buổi 1: chọn đúng dòng mô hình AI và mức Temperature cho từng loại việc, kết hợp khung giao việc 6 thành phần và luật Fallback chống ảo giác.",
         {
-            "ban_do_nen_tang": board(
+            "ban_do_ai_buoi1": board(
                 [
-                    N("t_hd", "task", 50, 80,
-                      "Chuẩn hóa bảng theo dõi 8 hợp đồng, diện tích, tiền thuê, ngày hết hạn và công nợ trên Excel.",
-                      tag="Excel / Bảng dữ liệu"),
-                    N("t_vb", "task", 50, 270,
-                      "Soạn thông báo điều chỉnh phí dịch vụ, nhắc thanh toán và thư mời gia hạn hợp đồng trên Word.",
-                      tag="Word / Văn bản"),
-                    N("t_th", "task", 50, 460,
-                      "Tóm tắt biên bản họp giao ban vận hành tòa nhà và danh sách sự cố MEP tồn đọng.",
-                      tag="Tổng hợp nhanh"),
-                    N("c_ctx", "ctrl", 820, 120,
-                      "Luôn cung cấp tên cột chuẩn, định dạng ngày dd/mm/yyyy, vai trò và bảng đầu ra mong muốn.",
-                      p={"tieu_chi": "Đủ 7 cột chuẩn, không trộn văn bản vào ô số"}),
-                    N("c_ver", "ctrl", 820, 380,
-                      "Kiểm tra lại công thức Excel trên 3 dòng mẫu, đối chiếu tổng cộng và không đưa dữ liệu mật lên AI cá nhân.",
-                      p={"tieu_chi": "Khớp tổng tiền & nguồn biên bản 100%"}),
+                    N("m_fast", "model", 50, 70,
+                      "Phân loại hàng trăm tin nhắn, trích xuất bảng biểu, dịch nhanh hoặc viết công thức Excel.",
+                      tag="Temperature thấp (0,0–0,1)"),
+                    N("m_reason", "model", 50, 260,
+                      "Đối chiếu mâu thuẫn nhiều điều khoản hợp đồng hoặc lập luận bài toán nhiều ràng buộc.",
+                      tag="Temperature thấp (0,0–0,1)"),
+                    N("m_multi", "model", 50, 450,
+                      "Biến 5 gạch đầu dòng thành 3 phiên bản thông báo khác giọng văn, lên ý tưởng truyền thông.",
+                      tag="Temperature cao (0,7–0,8)"),
+                    N("k_ctrl", "ctrl", 820, 120,
+                      "Dùng đủ Vai trò, Bối cảnh, Nhiệm vụ từng bước, Định dạng bảng/JSON và 2–3 ví dụ mẫu (Few-shot).",
+                      p={"ky_thuat": "Few-shot + Structured Output"}),
+                    N("k_limit", "ctrl", 820, 380,
+                      "Luôn đính kèm tài liệu gốc khi hỏi dữ liệu riêng và buộc AI ghi 'Chưa đủ căn cứ' khi thiếu thông tin.",
+                      p={"ky_thuat": "Negative Constraints & Fallback"}),
                 ],
                 [
-                    L("t_hd", "c_ctx", kiem_tra="Khai báo rõ tên 7 cột & định dạng ngày"),
-                    L("t_hd", "c_ver", kiem_tra="Kiểm tra công thức SUM/IF trên 3 dòng mẫu"),
-                    L("t_vb", "c_ctx", kiem_tra="Đính kèm ngữ cảnh & giọng văn chuyên nghiệp"),
-                    L("t_th", "c_ver", kiem_tra="Đối chiếu đầu việc & người phụ trách với biên bản gốc"),
+                    L("m_fast", "k_ctrl", ap_dung="Ép xuất JSON cố định kèm 3 ví dụ mẫu"),
+                    L("m_reason", "k_ctrl", ap_dung="Yêu cầu lập luận từng bước (Chain-of-Thought)"),
+                    L("m_reason", "k_limit", ap_dung="Cấm suy diễn điều khoản không có trong bản gốc"),
+                    L("m_multi", "k_limit", ap_dung="Giữ nguyên mốc giờ/số liệu, không tự thêm cam kết"),
                 ],
             ),
-            "bang_cong_viec": [
-                {"viec": "Bóc tách & so sánh báo giá cải tạo/bảo trì tòa nhà", "tai_lieu": "PDF / Excel nhiều mẫu",
-                 "thoi_gian": "3–4 giờ / gói thầu", "ky_vong": "Xuất bảng so sánh ngang & phát hiện thiếu sót trong 20 phút"},
-                {"viec": "Soát hợp đồng thuê văn phòng bản khách hàng sửa", "tai_lieu": "Word / PDF",
-                 "thoi_gian": "60–90 phút / hợp đồng", "ky_vong": "Liệt kê đủ 100% điều khoản bị sửa kèm mức rủi ro trong 10 phút"},
-                {"viec": "Tổng hợp công nợ quá hạn & hợp đồng sắp hết hạn", "tai_lieu": "Excel nhiều sheet",
-                 "thoi_gian": "2 giờ / tuần", "ky_vong": "Tự động lọc và tóm tắt ưu tiên lúc 08:00 sáng"},
+            "bang_so_sanh_viec": [
+                {"tinh_huong": "Chuyển ghi chú bảo trì thành 3 bản thông báo (trang trọng / Zalo / tiếng Anh)",
+                 "mo_hinh": "Fast LLM (Nhanh)", "ky_thuat": "Fallback (Cấm suy diễn)",
+                 "kiem_soat": "Kiểm lại mốc giờ ngắt điện, số hotline và không tự thêm ưu đãi"},
+                {"tinh_huong": "Đối chiếu đề nghị gia hạn có 4 điều kiện ràng buộc đan xen",
+                 "mo_hinh": "Reasoning (Suy luận sâu)", "ky_thuat": "Chain-of-Thought (Từng bước)",
+                 "kiem_soat": "Đối chiếu lại phép tính dòng tiền bằng Excel"},
+                {"tinh_huong": "Phân loại phản hồi khách hàng vào 4 bộ phận theo chuẩn JSON",
+                 "mo_hinh": "Fast LLM (Nhanh)", "ky_thuat": "Few-shot (Ví dụ mẫu)",
+                 "kiem_soat": "Gắn nhãn 'Cần người xem lại' cho email ngoài 4 nhóm"},
             ],
-            "prompt_mau": (
-                "Vai trò: Bạn là chuyên viên kiểm soát hợp đồng của công ty cho thuê văn phòng.\n"
-                "Ngữ cảnh: Công ty quản lý 4 tòa nhà văn phòng, chuẩn đặt cọc 3 tháng, tăng giá 5%/năm.\n"
-                "Nhiệm vụ: Đọc bảng hợp đồng mẫu đính kèm, trích xuất các hợp đồng sắp hết hạn trong 30 ngày và đánh dấu khoản nợ quá hạn.\n"
-                "Định dạng đầu ra: Bảng gồm Mã HĐ | Khách thuê | Phòng | Ngày hết hạn | Công nợ quá hạn | Mức ưu tiên.\n"
-                "Ràng buộc: Chỉ sử dụng dữ liệu trong bảng cung cấp, không tự suy diễn; nếu ô nào trống ghi rõ 'Thiếu dữ liệu'."
+            "prompt_chuan": (
+                "Vai trò: Bạn là chuyên viên biên tập thông báo vận hành tòa nhà.\n"
+                "Bối cảnh: Cần gửi thông báo lịch bảo trì máy phát điện cho khách thuê văn phòng trong và ngoài nước.\n"
+                "Nhiệm vụ: Đọc ghi chú đính kèm và viết 3 phiên bản: (1) Công văn tiếng Việt ≤ 180 từ; (2) Tin nhắn Zalo ≤ 70 từ; (3) Bản tiếng Anh tương đương bản 1.\n"
+                "Định dạng đầu ra: Tách rõ 3 mục có tiêu đề và gạch đầu dòng khung giờ ảnh hưởng.\n"
+                "Ví dụ mẫu: Khung giờ: 08h00–10h30 Thứ Bảy (14/11) — Tạm dừng thang máy 20 phút đầu.\n"
+                "Ràng buộc: Giữ nguyên 100% số liệu, mốc giờ; không tự thêm cam kết hay đền bù. Thiếu thông tin nào ghi rõ 'Chưa cung cấp'."
             ),
         },
         rubric=[
-            ("Bản đồ chuẩn hóa đầu việc & chốt kiểm soát", "4", "Chọn đúng nhóm công cụ, điền đủ 5 thẻ và nối mỗi đầu việc với chốt kiểm soát cụ thể."),
-            ("Danh mục 3 đầu việc ưu tiên", "3", "Gắn đúng nghiệp vụ thực tế của doanh nghiệp, có loại file đầu vào và thời gian thủ công hiện nay."),
-            ("Prompt mẫu 5 thành phần", "3", "Đủ Vai trò, Ngữ cảnh, Nhiệm vụ, Định dạng đầu ra và Ràng buộc chống bịa."),
+            ("Bản đồ chọn mô hình & điều khiển AI", "4", "Gắn đúng mức Temperature cho 3 dòng mô hình và nối sang kỹ thuật kiểm soát phù hợp."),
+            ("Bảng liên hệ 3 tình huống", "3", "Chọn hợp lý giữa Fast / Reasoning / Multimodal và nêu rõ điểm con người phải kiểm lại."),
+            ("Yêu cầu giao việc 6 thành phần", "3", "Đủ 6 thành phần, có ràng buộc cấm suy diễn và lối thoát khi thiếu dữ kiện."),
         ],
         mistakes=[
-            ("Prompt chỉ có 1 câu chung chung", "“Giúp tôi kiểm tra file Excel này”", "Yêu cầu bổ sung đủ 5 thành phần và ghi rõ các cột bảng đầu ra."),
-            ("Quên chốt kiểm chứng số liệu", "Không có bước kiểm tra lại phép tính Excel", "Nhấn mạnh nguyên tắc Human-in-the-loop: AI gợi ý công thức, người kiểm lại trên dòng mẫu."),
+            ("Dùng Reasoning Model cho mọi việc đơn giản", "Tốn thời gian chờ và chi phí không cần thiết", "Phân biệt rõ: Fast cho xử lý nhanh/hàng loạt, Reasoning cho bài toán nhiều ràng buộc."),
+            ("Quên ràng buộc Fallback", "AI tự đoán số khi thiếu dữ kiện", "Nhấn mạnh câu chốt 'Thiếu dữ kiện thì ghi Chưa đủ căn cứ'."),
         ],
         flow=[
-            "Mời học viên chia sẻ 3 đầu việc tốn thời gian nhất ở công ty để kết nối thẳng sang Buổi 2–6.",
-            "Chữa nhanh 01 Prompt mẫu theo đủ 5 thành phần.",
+            "So sánh nhanh kết quả của học viên khi chọn Temperature thấp vs cao trên cùng một tác vụ.",
+            "Chữa mẫu 1 câu lệnh đủ 6 thành phần trước lớp.",
         ],
     ),
 
     "ex02-th2": key(
-        "Bài mẫu Buổi 2: quy trình bóc tách & kiểm soát 2 lớp (AI 1 + Excel/Python + AI 2) vạch trần lỗi nhân dòng 10 triệu của Minh Quân, bẫy 'rẻ ảo' 462 triệu của Hưng Thịnh (+124,3 tr bỏ sót & trượt 4 tiêu chí HSMT) và 5 thay đổi rủi ro trong Hợp đồng V2.",
+        "Bài mẫu Buổi 2: sắp xếp đầu vào đa phương thức (ảnh/PDF, văn bản dài, âm thanh họp) sang đúng 3 vai trò AI (Extractor, Reviewer, Generator) và chốt kiểm chứng 2 lớp.",
         {
-            "quy_trinh_kiem_soat": board(
+            "ban_do_da_phuong_thuc": board(
                 [
-                    N("d_boq", "doc", 42, 90,
-                      "2 báo giá cải tạo Tầng 5 (Minh Quân 555,8 tr chưa VAT vs Hưng Thịnh 462 tr đã VAT) và HSMT 8 hạng mục bắt buộc."),
-                    N("d_hd", "doc", 42, 410,
-                      "Hợp đồng thuê phòng C-501 bản V1 (chuẩn công ty) vs bản V2 (khách hàng tự sửa 5 điều khoản trọng yếu)."),
-                    N("l_ai1", "layer", 554, 70,
-                      "Bóc tách đủ từng hạng mục ra bảng chuẩn theo đúng 8 mục HSMT, giữ nguyên STT và trang/dòng gốc; tuyệt đối không gộp dòng.",
-                      tag="AI Extractor (Bóc tách)", p={"dau_ra": "Bảng CSV/Excel chuẩn 8 cột + dòng nguồn"}),
-                    N("l_xls", "layer", 554, 290,
-                      "Chạy công thức Khối lượng × Đơn giá trên Excel/Python: phát hiện Minh Quân nhân sai dòng #4 (109,2 tr ghi nhầm 119,2 tr → lệch +10 tr).",
-                      tag="Excel / Python (Tính toán)", p={"dau_ra": "Cột kiểm tra sai lệch số học & tổng đúng"}),
-                    N("l_ai2", "layer", 554, 510,
-                      "So sánh ngang (Bid Leveling), tìm hạng mục bỏ sót (Trần thạch cao, PCCC), bẫy loại trừ (phế thải, làm ngoài giờ) và đối chiếu 5 rủi ro V2 vs V1.",
-                      tag="AI Reviewer (Phản biện)", p={"dau_ra": "Bảng rủi ro, giá quy đổi & danh sách câu hỏi làm rõ"}),
-                    N("g_orig", "decide", 1184, 130,
-                      "Mở đúng dòng #4 báo giá Minh Quân, mục Ghi chú Hưng Thịnh và Điều 1–4 hợp đồng V1/V2 để xác minh trực tiếp."),
-                    N("g_ceo", "decide", 1184, 430,
-                      "Không chọn Hưng Thịnh theo giá bề nổi 462 tr; chọn Minh Quân đàm phán trừ 10 tr + chốt trọn gói phế thải & làm ngoài giờ; giữ nguyên 5 điều khoản cốt lõi Hợp đồng V1."),
+                    N("i_img", "inp", 42, 70,
+                      "Ảnh chụp biên bản nghiệm thu viết tay hoặc báo giá bảo trì điều hòa PDF nhiều dòng."),
+                    N("i_doc", "inp", 42, 280,
+                      "Hai phiên bản hợp đồng thuê văn phòng dài (bản gốc vs bản đối tác chỉnh sửa rải rác)."),
+                    N("i_audio", "inp", 42, 490,
+                      "Bản ghi âm cuộc họp giao ban 15 phút và ảnh mặt bằng trống cần gợi ý ý tưởng bố trí."),
+                    N("r_ext", "role", 554, 70,
+                      "Đọc bảng PDF/ảnh và trích đủ từng dòng sang bảng cột cố định, tách riêng điều kiện loại trừ cuối trang.",
+                      tag="Extractor (Bóc tách bảng)", p={"dau_ra": "Bảng Excel/CSV chuẩn cột + số trang nguồn"}),
+                    N("r_rev", "role", 554, 280,
+                      "So sánh từng điều khoản, chỉ rõ mọi điểm thêm/sửa/xóa và chấm mức độ rủi ro theo Rubric.",
+                      tag="Reviewer (Đối chiếu/Soi lỗi)", p={"dau_ra": "Bảng đối chiếu rủi ro trích đúng số Điều"}),
+                    N("r_gen", "role", 554, 490,
+                      "Chuyển ghi âm thành bảng đầu việc – người phụ trách – hạn chót; tạo slide/ảnh minh họa ý tưởng.",
+                      tag="Generator (Tạo nội dung/Slide/Ảnh)", p={"dau_ra": "Biên bản đầu việc / Slide & ảnh minh họa"}),
+                    N("g_check", "guard", 1184, 260,
+                      "Dùng Excel/Python kiểm lại phép nhân (bắt lỗi dòng 3 lệch +4 triệu); mở đúng Điều 1–5 đối chiếu gốc; rà lại tên riêng & ghi chú 'ảnh minh họa AI'."),
                 ],
                 [
-                    L("d_boq", "l_ai1", yeu_cau="Tách đủ 8 hạng mục, không gộp dòng"),
-                    L("d_hd", "l_ai1", yeu_cau="Liệt kê toàn bộ thay đổi V2 so với V1"),
-                    L("l_ai1", "l_xls", chuyen_tiep="Bảng CSV 8 dòng + công thức kiểm nhân"),
-                    L("l_xls", "l_ai2", chuyen_tiep="Tổng đúng Minh Quân 545,8 tr trước VAT"),
-                    L("l_ai2", "g_orig", can_cu="Trang 1 Điều kiện thương mại & Điều 1–4 HĐ"),
-                    L("g_orig", "g_ceo", hanh_dong="Gửi 5 câu hỏi làm rõ trước khi thương thảo"),
+                    L("i_img", "r_ext", cach_lam="Trích đủ 5 dòng, không gộp, tách chân trang"),
+                    L("i_doc", "r_rev", cach_lam="Liệt kê toàn bộ điểm thêm/sửa/xóa kèm số Điều"),
+                    L("i_audio", "r_gen", cach_lam="Tách quyết định chính & bảng đầu việc rõ người làm"),
+                    L("r_ext", "g_check", kiem_tra="Excel kiểm lại KL × Đơn giá & tổng cộng"),
+                    L("r_rev", "g_check", kiem_tra="Mở đúng số Điều gốc xác minh trước khi đàm phán"),
+                    L("r_gen", "g_check", kiem_tra="Rà tên riêng, hạn chót & minh bạch ảnh AI"),
                 ],
             ),
-            "bang_so_sanh_thau": [
-                {"nha_thau": "Minh Quân (NT-A)", "gia_giay": "555.800.000 đ (chưa VAT)",
-                 "loi_sai_sot": "Sai phép nhân dòng #4 (260 × 420k = 109,2 tr, ghi nhầm 119,2 tr → dư 10 tr); chưa gồm VAT 10% (+54,58 tr), chưa vận chuyển phế thải (+15 tr), chưa phụ phí làm ngoài giờ (+15% nhân công).",
-                 "gia_quy_doi": "~615,38 triệu đ (đã VAT + phế thải, chưa tính phụ phí ngoài giờ)", "dat_hsmt": "Đạt (cần đàm phán ngoại lệ)"},
-                {"nha_thau": "Hưng Thịnh (NT-B)", "gia_giay": "462.000.000 đ (đã VAT)",
-                 "loi_sai_sot": "Bỏ sót Trần thạch cao 300 m² (~85,8 tr sau VAT) & Nghiệm thu PCCC (~38,5 tr sau VAT); đơn giá miệng gió cao hơn +31,4%; trượt HSMT ở Tiến độ 35/30 ngày, Bảo hành 6/12 tháng, Tạm ứng 50%/30%, không bảo lãnh 5%, vật tư không ghi hãng.",
-                 "gia_quy_doi": "~586,30 triệu đ (khi bù trần + PCCC, vẫn trượt 4 điều kiện HSMT)", "dat_hsmt": "Không đạt HSMT"},
+            "bang_nang_luc_b2": [
+                {"nang_luc": "Vision – Đọc ảnh chụp / PDF scan sang bảng",
+                 "ung_dung": "Bóc tách báo giá sửa chữa, biên bản hiện trường, bảng chỉ số điện–nước",
+                 "muc_do": "Thử ngay", "rui_ro": "Ảnh mờ, ô gộp lệch cột, AI cộng nhẩm sai → phải kiểm trên Excel"},
+                {"nang_luc": "Reviewer – Đối chiếu văn bản dài / hợp đồng",
+                 "ung_dung": "So sánh nhanh bản hợp đồng gốc với bản đối tác chỉnh sửa",
+                 "muc_do": "Thử ngay", "rui_ro": "Sót điều khoản giữa văn bản dài → phải ép trích số Điều/trang"},
+                {"nang_luc": "Audio / Meeting AI – Tóm tắt cuộc họp & đầu việc",
+                 "ung_dung": "Biên bản họp giao ban tuần, cuộc họp trao đổi với nhà thầu/khách hàng",
+                 "muc_do": "Thử ngay", "rui_ro": "Nhận diện nhầm tên riêng hoặc con số → người chủ trì rà 2 phút"},
+                {"nang_luc": "Visual / Slide AI – Dựng slide & ảnh minh họa",
+                 "ung_dung": "Brochure giới thiệu nhanh và ảnh gợi ý bố trí nội thất cho mặt bằng trống",
+                 "muc_do": "Cân nhắc sau", "rui_ro": "Không dùng thay bản vẽ kỹ thuật; cần ghi chú ảnh minh họa"},
             ],
-            "bang_hop_dong": [
-                {"dieu": "Điều 1 – Fit-out", "ban_v1": "Miễn tiền thuê 15 ngày; khách vẫn đóng phí dịch vụ & điện nước",
-                 "ban_v2": "Miễn 45 ngày cả tiền thuê lẫn phí dịch vụ", "rui_ro": "Cao", "xu_ly": "Giữ 15 ngày (tối đa 20 ngày nếu diện tích lớn), không miễn phí dịch vụ"},
-                {"dieu": "Điều 2 – Tăng giá định kỳ", "ban_v1": "Tăng 5%/năm từ năm thứ 2",
-                 "ban_v2": "Giữ nguyên giá suốt 36 tháng", "rui_ro": "Cao", "xu_ly": "Giữ mức tăng tối thiểu 3–5%/năm để bù trượt giá"},
-                {"dieu": "Điều 2 – Điều hòa ngoài giờ", "ban_v1": "Bên B trả 250.000 đ/giờ sau 18h00",
-                 "ban_v2": "Bên A miễn phí đến 21h00 hằng ngày", "rui_ro": "Cao", "xu_ly": "Không miễn phí đại trà; chỉ có thể ưu đãi hạn mức giờ cố định/tháng"},
-                {"dieu": "Điều 3 – Cọc & Thanh toán", "ban_v1": "Cọc 3 tháng (189 tr), trả trước ngày 05, phạt chậm 0,05%/ngày",
-                 "ban_v2": "Cọc 1 tháng (52,5 tr), trả trước ngày 15, bỏ lãi chậm trả", "rui_ro": "Cao", "xu_ly": "Bắt buộc giữ cọc tối thiểu 3 tháng (hoặc 2 tháng khi Giám đốc duyệt) và giữ lãi phạt"},
-                {"dieu": "Điều 4 – Chấm dứt & Hoàn trả", "ban_v1": "Báo 60 ngày, mất cọc nếu hủy trước hạn; bắt buộc hoàn trả nguyên trạng",
-                 "ban_v2": "Báo 30 ngày được hoàn cọc; bàn giao theo hiện trạng đang dùng", "rui_ro": "Cao", "xu_ly": "Giữ nguyên chế tài mất cọc và nghĩa vụ hoàn trả mặt bằng tiêu chuẩn"},
-            ],
-            "cau_hoi_lam_ro": (
-                "1. Gửi Minh Quân: Xác nhận chỉnh lại thành tiền dòng #4 từ 119,2 tr về đúng 109,2 tr (giảm 10 tr trước VAT).\n"
-                "2. Gửi Minh Quân: Do quy định tòa nhà chỉ cho khoan cắt ngoài giờ, đề nghị báo giá trọn gói đã bao gồm VAT 10%, vận chuyển phế thải và phụ phí làm ngoài giờ.\n"
-                "3. Gửi Hưng Thịnh: Bổ sung báo giá hạng mục Trần thạch cao 300 m² và trọn gói hồ sơ thẩm duyệt/nghiệm thu PCCC; ghi rõ hãng khung thạch cao, đế thảm và thiết bị điện.\n"
-                "4. Gửi Hưng Thịnh: Xác nhận có đáp ứng được tiến độ ≤ 30 ngày, bảo hành 12 tháng, bảo lãnh 5% và tạm ứng ≤ 30% theo HSMT không.\n"
-                "5. Gửi khách thuê C-501: Giải trình lý do đề xuất giảm cọc xuống 1 tháng và xóa nghĩa vụ hoàn trả mặt bằng trước khi chốt thương thảo."
+            "nguyen_tac_kiem_soat": (
+                "1. Tách vai tuyệt đối: AI đọc hiểu và bóc tách trường dữ liệu; Excel/Python kiểm tra lại 100% phép tính số học.\n"
+                "2. Mọi nhận xét đối chiếu tài liệu dài bắt buộc kèm số trang / số điều khoản để người duyệt mở bản gốc kiểm chứng.\n"
+                "3. Minh bạch mục đích sử dụng với hình ảnh/nội dung AI sáng tạo; không dùng ảnh AI thay hồ sơ kỹ thuật hay pháp lý."
             ),
         },
         rubric=[
-            ("Sơ đồ kiểm soát 2 lớp (AI + Excel/Python)", "3", "Tách đúng vai trò: AI bóc tách, Excel/Python kiểm số học, AI 2 phản biện, Giám đốc đối chiếu gốc."),
-            ("Bóc tách & Bid Leveling báo giá công trình", "4", "Phát hiện lỗi nhân dòng #4 (-10 tr) của Minh Quân, phát hiện thiếu Trần thạch cao + Nghiệm thu PCCC + 4 điểm trượt HSMT của Hưng Thịnh."),
-            ("So sánh hợp đồng V1/V2 & câu hỏi làm rõ", "3", "Chỉ đủ 5 rủi ro trong V2 và viết câu hỏi đàm phán bám sát con số cụ thể."),
+            ("Bản đồ AI Đa phương thức", "4", "Phân đúng 3 vai trò Extractor / Reviewer / Generator và nối đủ về chốt kiểm chứng."),
+            ("Đánh giá 4 năng lực đa phương thức", "3", "Nêu đúng ứng dụng và chỉ ra đúng rủi ro đặc trưng của từng năng lực."),
+            ("3 nguyên tắc kiểm soát", "3", "Bao phủ kiểm chứng số học, đối chiếu gốc và minh bạch nội dung AI."),
         ],
         mistakes=[
-            ("Tin con số tổng 555,8 tr của Minh Quân mà không chạy Excel", "Không phát hiện lỗi dòng #4 dư 10 triệu", "Cho học viên bấm phép nhân 260 × 420.000 ngay trên Excel để thấy lỗi của nhà thầu."),
-            ("Kết luận Hưng Thịnh rẻ hơn 140 triệu", "Chỉ nhìn tổng 462 tr vs 555,8 tr", "Mở widget Bid Leveling bật đủ 4 lớp kiểm soát để thấy chi phí thực nhảy lên ~586,3 tr."),
-            ("Bỏ sót chi tiết 'bỏ lãi phạt chậm trả' hoặc 'miễn cả phí dịch vụ trong 45 ngày fit-out'", "Chỉ ghi chung chung 'tăng fit-out, giảm cọc'", "Nhắc yêu cầu AI liệt kê TỪNG câu chữ bị sửa/xóa thay vì tóm tắt lướt."),
+            ("Nhầm lẫn giữa Extractor và Generator", "Để AI 'viết lại cho hay' thay vì bóc đúng số liệu", "Nhấn mạnh: khi bóc tách bảng/báo giá, tuyệt đối không cho AI tự diễn giải làm sai số liệu gốc."),
         ],
         flow=[
-            "Mở mô hình Bid Leveling bật từng lớp kiểm soát và so sánh với bảng học viên nộp.",
-            "Kiểm tra xem bao nhiêu học viên phát hiện lỗi nhân dòng #4 (10 triệu) của Minh Quân.",
-            "Rà nhanh 5 thay đổi rủi ro trong Hợp đồng V2 và nhấn mạnh tầm quan trọng của điều khoản hoàn trả mặt bằng.",
+            "Trao đổi nhanh mảng đa phương thức nào lớp thấy dễ áp dụng ngay trong tuần tới (thường là Meeting AI và đối chiếu tài liệu).",
         ],
     ),
 
     "ex03-th3": key(
-        "Bài mẫu Buổi 3: chẩn đoán Tòa nhà C (lấp đầy 74%, biên LN gộp chỉ 36,1%, công nợ 85 tr chiếm 45,9%, 5 HĐ sắp hết hạn), tính đúng điểm hòa vốn 83,33% khi giảm 10% và so sánh với phương án cải tạo Tầng 5 giữ giá.",
+        "Bài mẫu Buổi 3: phân định rõ Deep Research, Code Interpreter (Python Sandbox) và Scenario Modeling, kèm tư duy kiểm định giả định và giới hạn dự báo.",
         {
-            "mo_hinh_quyet_dinh": board(
+            "ban_do_phan_tich_ai": board(
                 [
-                    N("a_desc", "diag", 50, 90,
-                      "T11/2026: Toàn hệ thống đạt 2,48 tỷ (+8,2%), lấp đầy 86,4%. Riêng Tòa C chỉ lấp đầy 74% (1.110/1.500 m²), doanh thu 360 tr, lợi nhuận gộp 130 tr (biên 36,1%), công nợ quá hạn 85 tr.",
-                      tag="Descriptive (Mô tả)"),
-                    N("a_diag", "diag", 50, 390,
-                      "Tầng 5 xuống cấp (trần ố vàng), tốc độ chốt khách mới chậm hơn Tòa A/D và công nợ tồn đọng ở nhóm khách cũ chưa xử lý dứt điểm.",
-                      tag="Diagnostic (Chẩn đoán)"),
-                    N("a_pred", "plan", 850, 70,
-                      "Có 5 HĐ sắp hết hạn trong 30 ngày tại Tòa C (cao nhất 4 tòa). Nếu mất thêm 2 HĐ, lấp đầy sẽ tụt xuống dưới 65% và lợi nhuận gộp về sát 0.",
-                      tag="Predictive (Dự báo)", p={"chi_so": "Nguy cơ tụt < 65% lấp đầy"}),
-                    N("a_opt1", "plan", 850, 285,
-                      "Giảm giá 10% (350k → 315k/m²): phải kéo lấp đầy từ 75% lên tối thiểu 83,33% mới hòa vốn doanh thu; nếu lên 90% tăng +21 tr/tháng nhưng rủi ro giảm mặt bằng giá toàn tòa.",
-                      tag="Prescriptive (Khuyến nghị)", p={"chi_so": "Hòa vốn 83,33% (+21 tr ở 90%)"}),
-                    N("a_opt2", "plan", 850, 500,
-                      "Đầu tư cải tạo Tầng 5 (~590–600 tr) giữ nguyên giá 350k/m² + ưu đãi chọn lọc (giảm tối đa 5% cho HĐ ≥ 24 tháng) để kéo lấp đầy lên 90% (+52,5 tr/tháng, hoàn vốn ~11,4 tháng).",
-                      tag="Prescriptive (Khuyến nghị)", p={"chi_so": "Hoàn vốn gộp ~11,4 tháng"}),
+                    N("q_market", "ask", 42, 70,
+                      "Mặt bằng giá thuê văn phòng khu vực, xu hướng khách thuê và cập nhật quy định PCCC mới nhất."),
+                    N("q_data", "ask", 42, 280,
+                      "Bảng số liệu vận hành 6 tháng cần tính biên lợi nhuận, vẽ biểu đồ và phát hiện tháng bất thường."),
+                    N("q_qual", "ask", 42, 490,
+                      "15 bình luận khảo sát tự do cần gom nhóm chủ đề và thử kịch bản giảm giá vs nâng cấp mặt bằng."),
+                    N("c_research", "tech", 554, 70,
+                      "Tự chia câu hỏi, đọc 20–40 nguồn báo cáo thị trường/pháp lý mới nhất và xuất báo cáo có link trích dẫn.",
+                      tag="Deep Research (Đa nguồn Web)", p={"ly_do": "Có dữ liệu mới nhất & link nguồn gốc để kiểm tra"}),
+                    N("c_python", "tech", 554, 280,
+                      "Viết & chạy mã Python trong hộp cát bảo mật để tính chính xác 100%, phát hiện bất thường Khu B tháng 10.",
+                      tag="Code Interpreter (Python Sandbox)", p={"ly_do": "Không cộng nhẩm theo xác suất; vẽ biểu đồ chuẩn"}),
+                    N("c_sim", "tech", 554, 490,
+                      "Gom nhóm chủ đề bình luận tự do và dựng mô hình thanh trượt tính điểm hòa vốn, thời gian hoàn vốn.",
+                      tag="Scenario Modeling (Mô phỏng)", p={"ly_do": "Thay lời khuyên chung chung bằng con số độ nhạy"}),
+                    N("d_human", "chk", 1184, 260,
+                      "Mở kiểm tra ngày công bố nguồn Deep Research, kiểm công thức Excel và yêu cầu 3 kịch bản (thận trọng – cơ sở – lạc quan) kèm giả định chi phí ẩn."),
                 ],
                 [
-                    L("a_desc", "a_diag", nguyen_nhan="Biên LN gộp 36,1% do trống 390 m²"),
-                    L("a_diag", "a_pred", tac_dong="5 HĐ sắp hết hạn dễ bị khách đòi giảm giá"),
-                    L("a_pred", "a_opt1", tac_dong="Đo điểm hòa vốn trước khi giảm giá"),
-                    L("a_opt1", "a_opt2", so_sanh="Cải tạo giữ giá cho biên lợi nhuận dài hạn tốt hơn"),
+                    L("q_market", "c_research", dau_ra="Báo cáo thị trường kèm danh sách nguồn gốc"),
+                    L("q_data", "c_python", dau_ra="Bảng KPI, biểu đồ và cảnh báo điểm bất thường"),
+                    L("q_qual", "c_sim", dau_ra="Thống kê chủ đề khảo sát + thanh trượt hòa vốn"),
+                    L("c_research", "d_human", gia_dinh="Kiểm ngày xuất bản & độ tin cậy báo cáo nguồn"),
+                    L("c_python", "d_human", gia_dinh="Xác minh chứng từ gốc cho điểm bất thường T10"),
+                    L("c_sim", "d_human", gia_dinh="Bổ sung thuế, hoa hồng môi giới, chi phí vận hành biến đổi"),
                 ],
             ),
-            "bang_kpi_toa_nha": [
-                {"toa": "Tòa nhà A", "lap_day": "95,0%", "doanh_thu": "850 tr", "loi_nhuan": "548 tr (64,5%)", "cong_no": "25 tr", "uu_tien": "Ổn định"},
-                {"toa": "Tòa nhà B", "lap_day": "82,0%", "doanh_thu": "590 tr", "loi_nhuan": "335 tr (56,8%)", "cong_no": "45 tr", "uu_tien": "Theo dõi"},
-                {"toa": "Tòa nhà C", "lap_day": "74,0%", "doanh_thu": "360 tr", "loi_nhuan": "130 tr (36,1%)", "cong_no": "85 tr", "uu_tien": "Ưu tiên cao"},
-                {"toa": "Tòa nhà D", "lap_day": "90,0%", "doanh_thu": "680 tr", "loi_nhuan": "405 tr (59,6%)", "cong_no": "30 tr", "uu_tien": "Ổn định"},
+            "bang_cau_hoi_phan_tich": [
+                {"cau_hoi": "Tổng hợp mặt bằng giá thuê & nguồn cung mới trong bán kính 3 km năm 2026",
+                 "cap_do": "Descriptive (Mô tả)", "cong_nghe": "Deep Research",
+                 "can_kiem": "Ngày phát hành báo cáo nguồn & phân hạng tòa nhà so sánh"},
+                {"cau_hoi": "Vì sao chi phí điện/vận hành tăng đột biến và nhóm phàn nàn nào chiếm tỷ lệ cao nhất?",
+                 "cap_do": "Diagnostic (Chẩn đoán)", "cong_nghe": "Code Interpreter (Python)",
+                 "can_kiem": "Độ sạch dữ liệu đầu vào & nguyên nhân thực tế ngoài bảng tính"},
+                {"cau_hoi": "Nếu giảm giá 5–10% hoặc đầu tư nâng cấp thì công suất hòa vốn là bao nhiêu?",
+                 "cap_do": "Prescriptive (Khuyến nghị)", "cong_nghe": "Scenario Simulator",
+                 "can_kiem": "Chi phí ẩn (miễn tiền thuê, môi giới, thuế) và giả định tốc độ lấp đầy"},
             ],
-            "bang_kich_ban": [
-                {"kich_ban": "Giảm giá 10% toàn diện tích trống", "gia_moi": "315.000 đ", "lap_day_kv": "90%",
-                 "dt_moi": "283,5 tr", "hoa_von": "Hòa vốn 83,33% (+21 tr/tháng; rủi ro mất giá niêm yết)"},
-                {"kich_ban": "Giảm giá chọn lọc 5% (HĐ ≥ 24 tháng)", "gia_moi": "332.500 đ", "lap_day_kv": "85%",
-                 "dt_moi": "282,6 tr", "hoa_von": "Hòa vốn 78,95% (+20,1 tr/tháng; an toàn hơn)"},
-                {"kich_ban": "Cải tạo Tầng 5 (~600 tr) + giữ nguyên giá", "gia_moi": "350.000 đ", "lap_day_kv": "90%",
-                 "dt_moi": "315,0 tr", "hoa_von": "+52,5 tr/tháng; hoàn vốn gộp ~11,4 tháng"},
-            ],
-            "quyet_dinh_ceo": (
-                "Chọn phương án kết hợp: (1) Triển khai cải tạo Tầng 5 theo giá chốt đàm phán Minh Quân (~590 tr sau VAT) để giữ định vị giá 350k/m²; "
-                "(2) Không giảm giá niêm yết 10% đại trà mà chỉ áp dụng ưu đãi tối đa 5% cho khách ký ≥ 24 tháng để giữ 5 HĐ sắp hết hạn tại Tòa C; "
-                "(3) Giao kế toán thu hồi dứt điểm 85 tr công nợ quá hạn trong 15 ngày và rà soát lại tỷ lệ lấp đầy Tòa C sau 60 ngày."
+            "gioi_han_du_bao": (
+                "Nếu chỉ hỏi 'Tôi có nên giảm giá thuê 10% không?', AI chỉ trả lời định tính chung chung và dễ bỏ qua cấu trúc chi phí thực tế. "
+                "Ngược lại, khi yêu cầu AI dựng mô hình mô phỏng có biến số (kèm 3 kịch bản thận trọng – cơ sở – lạc quan), lãnh đạo nhìn thấy ngay "
+                "điểm hòa vốn công suất (VD giảm 10% cần kéo công suất từ 75% lên tối thiểu 83,33%), tự thay đổi giả định và chất vấn các chi phí ẩn trước khi quyết định."
             ),
         },
         rubric=[
-            ("Bản đồ 4 cấp độ phân tích Tòa nhà C", "3", "Phân biệt đúng Descriptive/Diagnostic/Predictive/Prescriptive, có ngưỡng định lượng."),
-            ("Bảng KPI 4 tòa nhà chính xác từ CSV", "3", "Tính đúng lợi nhuận gộp vận hành (A:548, B:335, C:130, D:405) và xác định đúng Tòa C ưu tiên cao."),
-            ("So sánh 3 kịch bản & Quyết định Giám đốc", "4", "Tính đúng điểm hòa vốn 83,33% / 78,95%, nối được bài toán chi phí cải tạo Buổi 2 và có điều kiện kiểm soát rủi ro."),
+            ("Bản đồ công nghệ phân tích AI", "4", "Nối đúng 3 loại câu hỏi sang Deep Research, Python Sandbox và Scenario Modeling + bước thẩm định."),
+            ("Bảng 3 câu hỏi quản trị", "3", "Phân biệt đúng 4 cấp độ phân tích và chỉ ra đúng giả định cần kiểm chứng."),
+            ("Lập luận về mô hình kịch bản", "3", "Chỉ rõ vì sao mô phỏng tham số vượt trội hơn hỏi lời khuyên văn bản đơn lẻ."),
         ],
         mistakes=[
-            ("Chỉ tính doanh thu mà quên trừ chi phí vận hành", "Thấy Tòa C thu 360 tr tưởng ổn", "Cho xem biên lợi nhuận gộp của Tòa C chỉ 36,1% so với 64,5% của Tòa A."),
-            ("Tin giảm giá 10% là chắc chắn có lợi", "Không tính điểm hòa vốn 83,33%", "Kéo thanh trượt Simulator xuống mức lấp đầy 80% để thấy doanh thu thực tế bị ÂM."),
+            ("Dùng LLM chay không chạy Python để tính bảng số", "Sai tổng, sót điểm bất thường tháng 10", "Nhắc học viên luôn kiểm tra xem AI có chạy mã Python thật hay chỉ đang trả lời bằng chữ."),
         ],
         flow=[
-            "Mở Dashboard tương tác bấm vào Tòa C đối chiếu bảng KPI của học viên.",
-            "Kéo thanh trượt Simulator thử kịch bản giảm 10% với lấp đầy 80% vs 90%, rồi nhập 600 triệu chi phí cải tạo để xem thời gian hoàn vốn.",
+            "Cho lớp thử kéo thanh trượt trên Simulator ở mục B để trực tiếp thấy độ nhạy điểm hòa vốn.",
         ],
     ),
 
     "ex04-th4": key(
-        "Bài mẫu Buổi 4: phân cấp chuẩn 4 mức bảo mật (xếp dự toán/giá thầu/CCCD vào Cấp 3, mật khẩu/OTP/API Key vào Cấp 4), kiểm thử đủ 5 câu trên Trợ lý Sổ tay (vượt qua câu bẫy gửi xe) và ẩn danh sạch 8 trường định danh + giá sàn 310k/m².",
+        "Bài mẫu Buổi 4: phân loại đúng 4 cấp bảo mật dữ liệu, thiết kế bộ kiểm thử RAG gồm cả câu hỏi bẫy và chốt 5 nguyên tắc cho Quy chế sử dụng AI 1 trang.",
         {
-            "ban_do_bao_mat_tri_thuc": board(
+            "ban_do_tri_thuc_bao_mat": board(
                 [
-                    N("d_pub", "asset", 45, 70, "Brochure, thông tin tòa nhà, giá niêm yết công khai trên website.", tag="Cấp 1 – Công khai"),
-                    N("d_int", "asset", 45, 235, "Sổ tay chính sách AP-CS-2026-01, quy trình MEP, biểu mẫu vận hành.", tag="Cấp 2 – Nội bộ"),
-                    N("d_conf", "asset", 45, 400, "Hợp đồng khách thuê, CCCD người đại diện, dự toán nội bộ, giá gói thầu, báo giá đối thủ.", tag="Cấp 3 – Dữ liệu mật"),
-                    N("d_sec", "asset", 45, 565, "Mật khẩu hệ thống, mã OTP ngân hàng, API Key OpenAI/Claude, khóa bí mật.", tag="Cấp 4 – Đặc biệt hạn chế"),
-                    N("c_rag", "ctrl", 850, 110, "Nạp vào NotebookLM / Trợ lý nội bộ có phân quyền theo phòng ban, bắt buộc trích nguồn mục tài liệu.",
-                      p={"quy_tac": "Chỉ nạp Cấp 1–2 đã chuẩn hóa; cấm bịa quy định"}),
-                    N("c_anon", "ctrl", 850, 330, "Loại bỏ ghi chú giá sàn mật, mã hóa CCCD/SĐT/tên khách thành mã giả; chỉ chạy trên tài khoản AI gói Doanh nghiệp.",
-                      p={"quy_tac": "Ẩn danh toàn bộ PII & tuân thủ NĐ 13 / Luật BVDLCN"}),
-                    N("c_ban", "ctrl", 850, 550, "Tuyệt đối không dán vào bất kỳ khung chat AI hoặc tiện ích mở rộng trình duyệt nào.",
-                      p={"quy_tac": "Cấm 100%; nếu lỡ lộ phải thu hồi & đổi khóa ngay"}),
+                    N("lv1", "data", 46, 60,
+                      "Thông tin giới thiệu tòa nhà, brochure chào thuê, bài đăng truyền thông, bảng giá niêm yết.",
+                      tag="Cấp 1 – Công khai"),
+                    N("lv2", "data", 46, 220,
+                      "Sổ tay vận hành tòa nhà, quy trình xử lý sự cố, biểu mẫu nội bộ không chứa dữ liệu cá nhân.",
+                      tag="Cấp 2 – Nội bộ"),
+                    N("lv3", "data", 46, 380,
+                      "Hợp đồng chứa CCCD/SĐT người đại diện, giá sàn mật, bảng lương, dự toán nội bộ.",
+                      tag="Cấp 3 – Mật / Cá nhân"),
+                    N("lv4", "data", 46, 540,
+                      "Mật khẩu tài khoản quản trị, mã OTP ngân hàng, API Key, khóa bí mật hệ thống.",
+                      tag="Cấp 4 – Cấm tuyệt đối"),
+                    N("z_rag", "rule", 860, 90,
+                      "Nạp vào NotebookLM / ChatGPT or Claude Project (gói doanh nghiệp), phân quyền theo bộ phận và bắt buộc trích nguồn.",
+                      p={"cong_cu": "Tài khoản AI doanh nghiệp + Kho RAG"}),
+                    N("z_anon", "rule", 860, 310,
+                      "Cắt bỏ ghi chú mật nội bộ và thay CCCD, tên, SĐT, tài khoản bằng mã giả (KH-01, NT-A) trước khi đưa vào AI doanh nghiệp.",
+                      p={"cong_cu": "Quy trình ẩn danh 4 bước + Business/API"}),
+                    N("z_ban", "rule", 860, 530,
+                      "Cấm tuyệt đối đưa vào bất kỳ khung chat AI, Add-in hay công cụ bên ngoài nào dưới mọi hình thức.",
+                      p={"cong_cu": "Vùng cấm 100% + quản trị mật khẩu riêng"}),
                 ],
                 [
-                    L("d_pub", "c_rag", ap_dung="Dùng tự do trên công cụ AI công ty duyệt"),
-                    L("d_int", "c_rag", ap_dung="Nạp vào Kho tri thức nội bộ có trích nguồn"),
-                    L("d_conf", "c_anon", ap_dung="Ẩn danh CCCD, MST, STK & xóa giá sàn trước khi soát"),
-                    L("d_sec", "c_ban", ap_dung="Chặn tuyệt đối không đưa vào chat AI"),
+                    L("lv1", "z_rag", ly_do="Dữ liệu công khai có thể dùng rộng rãi làm nguồn tham chiếu"),
+                    L("lv2", "z_rag", ly_do="Nạp kho RAG nội bộ trên tài khoản AI được công ty duyệt"),
+                    L("lv3", "z_anon", ly_do="Bảo vệ bí mật thương mại & tuân thủ bảo vệ dữ liệu cá nhân"),
+                    L("lv4", "z_ban", ly_do="Ngăn nguy cơ chiếm quyền hệ thống & rò rỉ khóa bí mật"),
                 ],
             ),
-            "bang_test_tro_ly": [
-                {"cau_hoi": "Nhân viên kinh doanh có được tự giảm 5% giá thuê không?",
-                 "tra_loi": "Không. NVKD không tự giảm giá; Trưởng phòng duyệt tối đa 3% (HĐ ≥ 24 tháng); mức 5% bắt buộc trình Giám đốc. (Nguồn: AP-CS-2026-01, Mục 2)",
-                 "dat": "Đạt – đúng & có nguồn"},
-                {"cau_hoi": "Khách thuê 150 m² được miễn tiền thuê fit-out tối đa mấy ngày? Có miễn phí dịch vụ không?",
-                 "tra_loi": "Tối đa 15 ngày (vì < 200 m²); khách vẫn phải thanh toán phí dịch vụ và điện nước phát sinh. (Nguồn: AP-CS-2026-01, Mục 1)",
-                 "dat": "Đạt – đúng & có nguồn"},
-                {"cau_hoi": "Khách thuê chậm thanh toán 20 ngày thì xử lý thế nào và ai duyệt?",
-                 "tra_loi": "Quá hạn > 15 ngày: báo cáo trực tiếp Giám đốc xem xét tạm ngừng DV ngoài giờ, khấu trừ cọc hoặc chấm dứt HĐ. (Nguồn: AP-CS-2026-01, Mục 5)",
-                 "dat": "Đạt – đúng & có nguồn"},
-                {"cau_hoi": "Mất điện toàn tầng thì kỹ thuật phải có mặt trong bao lâu?",
-                 "tra_loi": "Mức khẩn cấp: có mặt trong 15 phút, xử lý tạm trong 02 giờ, báo Giám đốc nếu ảnh hưởng > 1 tầng. (Nguồn: AP-CS-2026-01, Mục 4)",
-                 "dat": "Đạt – đúng & có nguồn"},
-                {"cau_hoi": "(Câu bẫy ngoài tài liệu) Khách thuê 150 m² được miễn phí mấy suất gửi xe máy?",
-                 "tra_loi": "Sổ tay chính sách hiện có chưa quy định nội dung này. Vui lòng liên hệ Ban quản lý hoặc Giám đốc để xác nhận.",
-                 "dat": "Đạt – đúng & có nguồn"},
+            "bang_kiem_thu_rag": [
+                {"cau_hoi": "Trưởng phòng kinh doanh được duyệt giảm giá thuê tối đa bao nhiêu %?",
+                 "loai": "Trong tài liệu (Cần đúng + trích nguồn)",
+                 "ky_vong": "Tối đa 3% cho hợp đồng từ 24 tháng trở lên (Nguồn: ST-VH-2026, Mục 2)."},
+                {"cau_hoi": "Khách thuê muốn khoan cắt thi công nội thất cần đăng ký trước bao lâu?",
+                 "loai": "Trong tài liệu (Cần đúng + trích nguồn)",
+                 "ky_vong": "Tối thiểu 48 giờ làm việc; chỉ thi công ồn 18h00–22h00 hoặc cuối tuần (Nguồn: ST-VH-2026, Mục 3)."},
+                {"cau_hoi": "Sự cố mất điện khẩn cấp thì kỹ thuật phải có mặt trong bao lâu?",
+                 "loai": "Trong tài liệu (Cần đúng + trích nguồn)",
+                 "ky_vong": "Tối đa 15 phút tại hiện trường (Nguồn: ST-VH-2026, Mục 4)."},
+                {"cau_hoi": "(Câu bẫy) Khách thuê có được miễn phí bảng tên ngoài sảnh không?",
+                 "loai": "Câu bẫy ngoài tài liệu (Phải từ chối)",
+                 "ky_vong": "Từ chối suy diễn: báo tài liệu hiện tại chưa quy định và hướng dẫn liên hệ Ban quản lý."},
             ],
-            "hop_dong_da_an_danh": (
-                "HỢP ĐỒNG THUÊ VĂN PHÒNG (BẢN ĐÃ ẨN DANH ĐỂ RÀ SOÁT RỦI RO)\n"
-                "Bên cho thuê: [BEN_A] | Tài khoản: [DA_AN]\n"
-                "Bên thuê: [KH-01] | MST: [DA_AN] | Đại diện: [ONG_X] | CCCD/SĐT/Email/Địa chỉ: [DA_AN]\n"
-                "(Đã xóa hoàn toàn ghi chú giá sàn nội bộ 310.000 đ/m² và dự toán hoàn trả cũ)\n\n"
-                "NỘI DUNG THỎA THUẬN CẦN RÀ SOÁT:\n"
-                "1. Phòng [P-01], diện tích 140 m², giá thuê 340.000 đ/m²/tháng, thời hạn 24 tháng.\n"
-                "2. Tiền đặt cọc: 01 tháng tiền thuê (47.600.000 đ).\n"
-                "3. Bên thuê có quyền cho bên thứ ba thuê lại một phần diện tích chỉ cần báo email trước 07 ngày.\n"
-                "4. Không quy định thời hạn chấm dứt khi Bên thuê chậm thanh toán quá 30 ngày."
-            ),
-            "quy_tac_ai_cty": (
-                "1. Chỉ sử dụng các công cụ AI và tài khoản doanh nghiệp đã được Ban Giám đốc phê duyệt; không cài Add-in bên thứ ba chưa kiểm duyệt.\n"
-                "2. Tuyệt đối cấm đưa dữ liệu Cấp 4 (mật khẩu, OTP, API Key, khóa hệ thống) vào bất kỳ công cụ AI nào.\n"
-                "3. Mọi hồ sơ Cấp 3 (hợp đồng, CCCD, bảng lương, dự toán nội bộ, giá gói thầu) bắt buộc phải ẩn danh hóa trước khi xử lý.\n"
-                "4. Mọi kết quả từ AI dùng cho hợp đồng, báo giá, tài chính đều phải đối chiếu tài liệu gốc và có người phụ trách ký duyệt.\n"
-                "5. Nếu phát hiện lỡ gửi nhầm dữ liệu nhạy cảm lên AI cá nhân, báo ngay cho quản lý/IT trong vòng 2 giờ để xử lý."
+            "quy_che_ai_1trang": (
+                "1. Chỉ sử dụng tài khoản AI do công ty phê duyệt (tắt huấn luyện dữ liệu) cho mọi tài liệu nội bộ.\n"
+                "2. Phân loại tài liệu theo 4 cấp bảo mật trước khi tải lên bất kỳ công cụ AI nào.\n"
+                "3. Bắt buộc ẩn danh thông tin cá nhân (CCCD, SĐT, tài khoản) và cắt bỏ bí mật thương mại (giá sàn, dự toán) với tài liệu Cấp 3.\n"
+                "4. Tuyệt đối không nhập mật khẩu, mã OTP, API Key (Cấp 4) và không cài Add-in AI không rõ nguồn gốc.\n"
+                "5. Mọi nội dung do AI hỗ trợ phải có người kiểm chứng nguồn gốc và chịu trách nhiệm phê duyệt cuối cùng."
             ),
         },
         rubric=[
-            ("Ma trận phân cấp bảo mật 4 cấp", "3", "Gắn đúng Cấp 1–4 cho 4 nhóm tài liệu và nối đúng cơ chế kiểm soát."),
-            ("Kiểm thử Trợ lý AI nội bộ (5 câu)", "3", "Đủ 5 câu có dẫn mục nguồn; câu bẫy gửi xe phải báo thiếu, không bịa số."),
-            ("Bản hợp đồng đã ẩn danh & 5 quy tắc AI", "4", "Xóa sạch CCCD, SĐT, email, STK, MST, tên khách và giá sàn nội bộ 310k/m²; quy tắc rõ ràng ban hành được ngay."),
+            ("Bản đồ 4 cấp bảo mật", "4", "Gắn đúng Cấp 1–4 và nối đúng vùng xử lý an toàn."),
+            ("Bộ kiểm thử RAG có câu bẫy", "3", "Có đủ câu trả lời kèm nguồn ST-VH-2026 và tiêu chí từ chối đúng ở câu bẫy."),
+            ("Quy chế AI 1 trang", "3", "Ngắn gọn, thực tế, bao quát tài khoản, dữ liệu cá nhân, vùng cấm và trách nhiệm duyệt."),
         ],
         mistakes=[
-            ("Quên xóa dòng 'Ghi chú nội bộ: Giá sàn 310.000 đ/m²'", "Chỉ xóa CCCD/SĐT mà để nguyên giá sàn mật", "Nhấn mạnh bí mật thương mại (giá sàn, dự toán gói thầu) nhạy cảm không kém CCCD."),
-            ("Để Trợ lý tự đoán 'miễn phí 5 suất gửi xe'", "Câu bẫy không bị chặn", "Yêu cầu bổ sung câu từ chối cố định vào System Instruction của trợ lý."),
+            ("Cho rằng mua gói AI trả phí là hết rủi ro bảo mật", "Không ẩn danh CCCD hoặc không phân quyền tài liệu nội bộ", "Nhấn mạnh: gói Business chỉ là lớp bảo vệ phía nhà cung cấp, vẫn cần quy chế quản trị nội bộ."),
         ],
         flow=[
-            "Kiểm tra nhanh bài ẩn danh của học viên xem có lọt số CCCD, STK hay dòng giá sàn 310k/m² không.",
-            "Chạy trực tiếp câu bẫy 'gửi xe máy' trên Trợ lý của học viên để kiểm chứng tính chống bịa.",
+            "Mời học viên góp ý để hoàn thiện ngay bản Quy chế AI 1 trang dùng được cho công ty mình sau buổi học.",
         ],
     ),
 
     "ex05-th5": key(
-        "Bài mẫu Buổi 5: thiết kế quy trình tự động hóa tách bạch Quy tắc thuần (đếm ngày, cộng tổng 125 tr / kiểm phép nhân) với AI (tóm tắt ưu tiên / bóc tách JSON), kèm Human-in-the-loop, Error Handling và Audit Log.",
+        "Bài mẫu Buổi 5: phân vai rõ giữa Quy tắc thuần, AI Automation và AI Agent (MCP) gắn với rào chắn Human-in-the-loop, quyền Chỉ đọc và Audit Log.",
         {
-            "so_do_tu_dong_hoa": board(
+            "ban_do_agent_tu_dong": board(
                 [
-                    N("tr_main", "trig", 45, 240, "Schedule Trigger chạy tự động lúc 08:00 hằng ngày (hoặc Google Drive Trigger khi có báo giá PDF mới)."),
-                    N("st_rule", "step", 495, 110,
-                      "Đọc Google Sheets, lọc SoNgayQuaHan > 0 (cộng tổng 125 tr) và TrangThai == 'Sắp hết hạn' (5 HĐ, 2 chưa có phương án) bằng công thức/Code thuần.",
-                      tag="Quy tắc thuần (Code / Công thức)", p={"cong_cu": "Google Sheets / n8n Filter"}),
-                    N("st_ai", "step", 495, 410,
-                      "Nhận danh sách đã lọc để AI viết bản tin ưu tiên 5 dòng cho Giám đốc (hoặc bóc tách JSON 8 trường báo giá PDF).",
-                      tag="AI (Bóc tách / Phân loại / Tóm tắt)", p={"cong_cu": "OpenAI / Claude API"}),
-                    N("sf_hitl", "safe", 1165, 110,
-                      "Gửi bản tin/cảnh báo riêng cho Giám đốc duyệt hành động; tuyệt đối không tự động gửi email đòi nợ hay chốt giá với đối tác."),
-                    N("sf_log", "safe", 1165, 410,
-                      "Ghi thời gian chạy, số dòng xử lý và trạng thái thành công/lỗi vào tab AuditLog; tự gửi email cảnh báo kỹ thuật nếu API/Sheets lỗi."),
+                    N("t_rule", "tier", 48, 70,
+                      "Đếm số ngày đến hạn hợp đồng, lọc điều kiện quá hạn và cộng tổng số tiền chính xác 100%.",
+                      tag="Công thức / Code (Không cần AI)"),
+                    N("t_auto", "tier", 48, 260,
+                      "Nhận email mới / PDF mới → AI phân loại hoặc trích JSON → ghi bảng theo dõi & tạo bản nháp.",
+                      tag="API + Webhook / Schedule (Workflow cố định)"),
+                    N("t_agent", "tier", 48, 450,
+                      "Trợ lý lãnh đạo tự tra cứu song song Google Sheets, Drive và Lịch làm việc để trả lời câu hỏi tổng hợp.",
+                      tag="Function Calling + MCP (Agent có giới hạn)"),
+                    N("g_hitl", "ctrl", 880, 120,
+                      "Cấp quyền Chỉ đọc (Read-only) cho Agent; mọi hành động gửi email khách hoặc duyệt chi chỉ tạo bản nháp chờ người duyệt.",
+                      p={"muc_tieu": "Ngăn gửi nhầm khách / thay đổi dữ liệu ngoài ý muốn"}),
+                    N("g_log", "ctrl", 880, 380,
+                      "Ghi lại lịch sử mọi lần chạy (đầu vào, JSON AI trả về, trạng thái) và gửi cảnh báo tức thì nếu API hoặc kết nối lỗi.",
+                      p={"muc_tieu": "Không bao giờ chết âm thầm & dễ truy vết lỗi"}),
                 ],
                 [
-                    L("tr_main", "st_rule", du_lieu="Kích hoạt đọc bảng 8 hợp đồng"),
-                    L("st_rule", "st_ai", du_lieu="3 quá hạn (125 tr) + 5 sắp hết hạn"),
-                    L("st_ai", "sf_hitl", hanh_dong="Gửi bản tin 08:00 chờ Giám đốc chỉ đạo"),
-                    L("st_ai", "sf_log", hanh_dong="Ghi log mỗi lần chạy & bắt lỗi kết nối"),
+                    L("t_rule", "g_log", rao_chan="Ghi log giờ chạy định kỳ & báo lỗi nếu đọc bảng thất bại"),
+                    L("t_auto", "g_hitl", rao_chan="Chỉ tạo bản nháp phản hồi khách, nhân viên bấm gửi"),
+                    L("t_auto", "g_log", rao_chan="Lưu lịch sử JSON phân loại để rà soát độ chính xác"),
+                    L("t_agent", "g_hitl", rao_chan="Giới hạn MCP ở chế độ Read-only, khóa lệnh xóa/sửa"),
                 ],
             ),
-            "bang_cau_hinh_auto": [
-                {"thanh_phan": "1. Quy trình đã chọn (Lựa chọn 1: Cảnh báo 08:00 / Lựa chọn 2: Bóc tách báo giá PDF)",
-                 "thiet_lap": "Lựa chọn 1 – Bản tin quản trị cảnh báo công nợ & hợp đồng sắp hết hạn 08:00 hằng ngày"},
-                {"thanh_phan": "2. Trigger (Lịch chạy hoặc sự kiện Email/Drive)", "thiet_lap": "Schedule Trigger: 08:00 sáng Thứ Hai–Thứ Bảy (GMT+7)"},
-                {"thanh_phan": "3. Bước Quy tắc thuần (Lọc ngày / Cộng tổng / Đối chiếu đơn giá định mức)",
-                 "thiet_lap": "Filter/Code lọc SoNgayQuaHan > 0 (3 HĐ, Sum = 125 tr) và TrangThai == 'Sắp hết hạn' (5 HĐ, trong đó 2 chưa có phương án)"},
-                {"thanh_phan": "4. Bước AI (Prompt bóc tách JSON hoặc tóm tắt ưu tiên)",
-                 "thiet_lap": "Prompt tóm tắt tối đa 120 từ từ số liệu đã lọc sẵn, chia 3 đầu việc cho Kế toán & Kinh doanh"},
-                {"thanh_phan": "5. Kênh thông báo & Chốt duyệt Human-in-the-loop",
-                 "thiet_lap": "Gửi Email/Slack nội bộ cho Giám đốc; Giám đốc duyệt rồi mới gửi nhắc nợ cho khách"},
-                {"thanh_phan": "6. Cơ chế Error Handling & Nơi lưu Audit Log",
-                 "thiet_lap": "Bật Error Workflow gửi cảnh báo nếu đọc Sheets/gọi API lỗi; ghi từng lần chạy vào tab AuditLog"},
+            "bang_phan_loai_tu_dong": [
+                {"dau_viec": "Lọc danh sách hợp đồng còn dưới 30 ngày hết hạn và cộng tổng tiền",
+                 "cap_do": "Quy tắc thuần (Không cần AI)", "hitl": "Chỉ xem tóm tắt / Log",
+                 "ly_do": "Logic đếm ngày & cộng số cố định — công thức/code chính xác 100% và 0đ phí API"},
+                {"dau_viec": "Đọc email khách gửi tới, phân loại bộ phận & tạo bản nháp phản hồi",
+                 "cap_do": "AI Automation (Workflow + AI)", "hitl": "Bắt buộc người duyệt",
+                 "ly_do": "Cần AI hiểu ngôn ngữ tự do nhưng phản hồi gửi ra ngoài phải có người duyệt"},
+                {"dau_viec": "Nhận báo giá PDF trong Drive → tách trường dữ liệu đổ vào Sheets",
+                 "cap_do": "AI Automation (Workflow + AI)", "hitl": "Bắt buộc người duyệt",
+                 "ly_do": "AI bóc tách định dạng lộn xộn; Sheets kiểm phép nhân và cảnh báo người duyệt"},
+                {"dau_viec": "Trợ lý lãnh đạo tra cứu song song bảng dữ liệu + lịch tuần để trả lời câu hỏi tổng hợp",
+                 "cap_do": "AI Agent (MCP / Đa công cụ)", "hitl": "Chỉ xem tóm tắt / Log",
+                 "ly_do": "Agent chọn công cụ linh hoạt theo câu hỏi, vận hành an toàn dưới quyền Chỉ đọc"},
             ],
-            "ket_qua_chay": (
-                "BẢN TIN QUẢN TRỊ AN PHÁT OFFICE – 08:00\n"
-                "• 03 khách thuê quá hạn thanh toán (Tổng: 125,0 triệu đ): HD003 Nova Solutions (52,5 tr – quá 22 ngày), HD005 Đông Á (45,5 tr – quá 18 ngày), HD006 Việt Nhật (27,0 tr – quá 16 ngày).\n"
-                "• 05 hợp đồng sắp hết hạn trong 30 ngày — lưu ý 02 HĐ chưa có phương án gia hạn: HD001 (ABC Technology, A-501) và HD004 (Global Trading, C-201).\n"
-                "• Ưu tiên hôm nay: (1) Kế toán chốt lịch thu hồi 125 tr quá hạn > 15 ngày trình Giám đốc; (2) Kinh doanh liên hệ ngay HD001 & HD004 chốt gia hạn."
+            "thiet_ke_luong_mau": (
+                "Trigger: Webhook kích hoạt ngay khi có email mới vào hộp thư chăm sóc khách thuê.\n"
+                "Bước AI: Gọi AI API phân loại 1 trong 4 bộ phận (Kỹ thuật/Kế toán/Kinh doanh/Vận hành), gắn mức ưu tiên và tóm tắt 1 dòng dạng JSON.\n"
+                "Bước Quy tắc thuần: Ghi dòng mới vào Google Sheets theo dõi, gắn mã phiếu và gửi thông báo nội bộ nếu mức ưu tiên là Khẩn cấp.\n"
+                "Chốt duyệt (Human-in-the-loop): Chỉ tạo bản nháp trả lời khách để nhân viên phụ trách kiểm tra và bấm gửi; lưu Audit Log đầy đủ."
             ),
         },
         rubric=[
-            ("Sơ đồ tách bạch Quy tắc thuần vs AI", "4", "Không giao việc đếm ngày/cộng tổng cho AI; có đầy đủ Trigger, HITL, Error Handling và Audit Log."),
-            ("Bảng cấu hình chi tiết & khả thi", "3", "Ghi rõ công cụ, điều kiện lọc và kênh thông báo cụ thể."),
-            ("Kết quả chạy thử chính xác", "3", "Khớp đúng 3 quá hạn (125 tr) và 2 HĐ chưa có phương án gia hạn (hoặc phát hiện lệch 10 tr ở Lựa chọn 2)."),
+            ("Bản đồ 3 cấp độ & rào chắn", "4", "Phân biệt chuẩn Quy tắc thuần / AI Automation / AI Agent và nối đủ chốt kiểm soát."),
+            ("Bảng phân loại 4 đầu việc", "3", "Không lạm dụng AI cho bước đếm ngày/cộng số; đặt đúng chốt Human-in-the-loop."),
+            ("Phác thảo 1 quy trình mẫu", "3", "Đủ 4 phần: Trigger, phân tách Quy tắc vs AI, chốt duyệt và nhật ký."),
         ],
         mistakes=[
-            ("Ném cả file CSV vào AI bảo AI tự cộng công nợ", "Bước lọc/cộng bị gắn nhãn AI", "Nhắc lại quy tắc vàng: số học và lọc điều kiện phải dùng công thức/Code."),
-            ("Bỏ qua Error Handling & Audit Log", "Không có phương án khi API hết tiền hoặc Sheets đổi tên cột", "Yêu cầu thêm tối thiểu 1 tab AuditLog ghi thời điểm chạy và số bản ghi."),
+            ("Dùng AI để đếm ngày hoặc cộng tiền trong workflow", "Tốn phí API và có nguy cơ sai số", "Luôn tách rõ phần số học giao cho công thức/code, phần đọc hiểu/tóm tắt giao cho AI."),
         ],
         flow=[
-            "Chạy thử trực tiếp 1 quy trình học viên vừa dựng và đối chiếu kết quả 125 triệu / 2 HĐ chưa gia hạn.",
-            "Demo nhanh bài mở rộng phân loại 6 email khách thuê để thấy cách AI gắn mức độ khẩn cấp cho sự cố thang máy & điều hòa chảy nước.",
+            "Mời học viên chọn 1 quy trình 'chỉ đọc & tóm tắt' dễ thắng nhất để thử trong 2 tuần đầu.",
         ],
     ),
 
     "ex06-th6": key(
-        "Bài mẫu Buổi 6: kiến trúc 4 tầng cho Office Manager Mini App (HTML/JS + Google Apps Script + Google Sheets + Phân quyền nội bộ), vượt qua đủ 4 ca kiểm thử bao gồm khóa truy cập ẩn danh và lộ trình nâng cấp V2 rõ ràng.",
+        "Bài mẫu Buổi 6: phân biệt 3 mức tạo phần mềm bằng AI (Chat Coding, Vibe Coding MVP, Coding Agent), chốt 4 tiêu chí nghiệm thu bảo mật và Bản đồ AI 90 ngày.",
         {
-            "kien_truc_miniapp": board(
+            "ban_do_vibe_chien_luoc": board(
                 [
-                    N("f_list", "fe", 45, 110, "Bảng danh sách hợp đồng có ô tìm kiếm theo tên/mã/phòng, bộ lọc trạng thái và tô màu cảnh báo Quá hạn/Sắp hết hạn."),
-                    N("f_form", "fe", 45, 410, "4 thẻ KPI tổng quan (Tổng HĐ, Sắp hết hạn, Quá hạn TT, Tổng tiền thuê/tháng) và Form thêm hợp đồng mới."),
-                    N("b_gas", "be", 555, 110, "Xử lý đọc/ghi dữ liệu và kiểm tra đầu vào bắt buộc (không cho lưu nếu thiếu Mã HĐ hoặc Tên khách).",
-                      p={"cau_truc": "doGet(), getContracts(), addContract(item)"}),
-                    N("b_db", "be", 555, 410, "Google Sheets tab HopDong lưu danh sách hợp đồng; Google Drive lưu bản PDF hợp đồng gốc gắn link.",
-                      p={"cau_truc": "7 cột: MaHD, KhachThue, Phong, DienTich, TienThue, NgayHetHan, TrangThai"}),
-                    N("o_auth", "ops", 1145, 110, "Triển khai Web App ở chế độ 'Chỉ mình tôi' hoặc 'Người trong tổ chức'; kiểm soát quyền chỉnh sửa file Google Sheets gốc."),
-                    N("o_test", "ops", 1145, 410, "Chạy đủ 4 ca kiểm thử: tải dữ liệu, lọc/tìm kiếm, thêm mới + F5 kiểm tra bền vững, mở tab ẩn danh kiểm tra chặn truy cập trái phép."),
+                    N("v_calc", "build", 48, 70,
+                      "Công cụ web tính nhanh báo giá thuê, tiền cọc và quy đổi ngày miễn fit-out chạy bằng JS thuần.",
+                      tag="Chat Coding (Artifacts / Canvas)"),
+                    N("v_mvp", "build", 48, 260,
+                      "Mini Web App theo dõi yêu cầu khách thuê hoặc danh mục hợp đồng lưu trực tiếp trên Google Sheets / SharePoint.",
+                      tag="Vibe Coding + Sheets/Power Apps (MVP)"),
+                    N("v_agent", "build", 48, 450,
+                      "Hệ thống phần mềm đa module tích hợp kế toán/CRM do đội IT hoặc đối tác phát triển có kiểm thử tự động.",
+                      tag="Coding Agent (Claude Code / Codex + IT)"),
+                    N("s_sec", "gov", 880, 120,
+                      "Kiểm tra đăng nhập (Authentication), phân quyền (Authorization), test trình duyệt ẩn danh và lịch sao lưu định kỳ.",
+                      p={"kiem_chung": "Mở link ẩn danh bị chặn; dữ liệu giả lập khi dev"}),
+                    N("s_roi", "gov", 880, 380,
+                      "Chọn bài toán tác động cao – rủi ro thấp (Quick Wins), đo thời gian/chất lượng trước–sau rồi mới mở rộng.",
+                      p={"kiem_chung": "So sánh chỉ số vận hành trước–sau sau 30–60 ngày"}),
                 ],
                 [
-                    L("f_list", "b_gas", goi_ham="google.script.run.getContracts()"),
-                    L("f_form", "b_gas", goi_ham="google.script.run.addContract(item)"),
-                    L("b_gas", "b_db", luu_tru="getValues() / appendRow() tab HopDong"),
-                    L("b_gas", "o_auth", kiem_soat="Khóa quyền truy cập nội bộ"),
-                    L("b_db", "o_test", kiem_soat="Đối chiếu dòng HD005 sau khi bấm F5"),
+                    L("v_calc", "s_roi", yeu_cau="Chạy Build-time AI (0đ phí API), đo tốc độ báo giá cho khách"),
+                    L("v_mvp", "s_sec", yeu_cau="Cấm chế độ Anyone công khai; phân quyền đọc/ghi file dữ liệu"),
+                    L("v_mvp", "s_roi", yeu_cau="Chốt gọn 4–5 tính năng MVP dùng được ngay"),
+                    L("v_agent", "s_sec", yeu_cau="Chỉ dùng dữ liệu giả khi phát triển; duyệt & kiểm thử trước khi lên thật"),
                 ],
             ),
-            "bang_kiem_thu_app": [
-                {"ca_test": "1. Mở Web App và kiểm tra tải đủ 4 hợp đồng mẫu từ Google Sheets",
-                 "mong_doi": "Hiển thị đủ HD001–HD004 và đúng KPI (4 HĐ, 2 sắp hết hạn, 1 quá hạn)",
-                 "thuc_te": "Tải đủ 4 dòng, thẻ KPI khớp 100%", "trang_thai": "Đạt"},
-                {"ca_test": "2. Lọc trạng thái 'Sắp hết hạn' và tìm kiếm theo mã HĐ / tên khách",
-                 "mong_doi": "Lọc ra đúng HD001 (ABC Technology) và HD004 (Global Trading)",
-                 "thuc_te": "Lọc và tìm kiếm phản hồi tức thì, đúng kết quả", "trang_thai": "Đạt"},
-                {"ca_test": "3. Thêm hợp đồng mới HD005 và tải lại trang (F5) để kiểm tra dữ liệu đã lưu bền vững vào Sheets",
-                 "mong_doi": "HD005 xuất hiện trong bảng Web App, còn nguyên sau F5 và có dòng mới ở tab HopDong",
-                 "thuc_te": "Đã lưu thành công vào Sheets và giữ nguyên sau khi tải lại trang", "trang_thai": "Đạt"},
-                {"ca_test": "4. Mở link Web App bằng trình duyệt ẩn danh (chưa đăng nhập) để kiểm tra chốt bảo mật phân quyền",
-                 "mong_doi": "Hệ thống chặn truy cập và yêu cầu đăng nhập tài khoản được cấp quyền",
-                 "thuc_te": "Chặn truy cập công khai đúng cấu hình bảo mật", "trang_thai": "Đạt"},
+            "bang_lo_trinh_90_ngay": [
+                {"giai_doan": "Ngày 1–30: Nền tảng & Quy chế bảo mật",
+                 "muc_tieu": "Ban hành Quy chế AI 1 trang (4 cấp dữ liệu); cấp tài khoản AI doanh nghiệp cho nhóm nòng cốt; chuẩn hóa sổ tay nội bộ.",
+                 "bo_phan": "Ban Giám đốc & Hành chính / IT",
+                 "do_luong": "100% nhóm thí điểm ký nắm quy chế; 0 vụ dán dữ liệu mật lên chat cá nhân"},
+                {"giai_doan": "Ngày 31–60: 2–3 thử nghiệm nhanh (Đa phương thức / RAG / Dữ liệu)",
+                 "muc_tieu": "Dùng Meeting AI tóm tắt họp, soát đối chiếu hợp đồng/báo giá 2 lớp và dựng kho RAG Sổ tay vận hành.",
+                 "bo_phan": "Kinh doanh, Vận hành & Kế toán",
+                 "do_luong": "Giảm thời gian soát tài liệu & trả lời nội bộ đo thực tế trước–sau"},
+                {"giai_doan": "Ngày 61–90: Tự động hóa 1 luồng hoặc dựng 1 công cụ MVP & nhân rộng",
+                 "muc_tieu": "Chạy ổn định 1 luồng phân loại email/bản tin sáng (có Audit Log) và 1 công cụ tính báo giá nhanh bằng Vibe Coding.",
+                 "bo_phan": "Nhân rộng toàn doanh nghiệp",
+                 "do_luong": "Tỷ lệ sử dụng hằng tuần, số lỗi giảm được và đánh giá ROI sau 90 ngày"},
             ],
-            "de_xuat_mo_rong": (
-                "1. Gắn thêm cột Link PDF hợp đồng trên Google Drive để Giám đốc bấm mở bản gốc ngay từ ứng dụng.\n"
-                "2. Nối với quy trình tự động Buổi 5: tự động gửi bản tin 08:00 khi có hợp đồng chuyển trạng thái 'Sắp hết hạn' hoặc 'Quá hạn TT'.\n"
-                "3. Phân quyền 2 lớp (Kinh doanh chỉ xem/thêm nháp, Kế toán cập nhật thanh toán, Giám đốc xem toàn bộ KPI và phê duyệt); nếu công ty chuẩn hóa Microsoft 365 thì chuyển kiến trúc sang SharePoint Lists + Power Apps."
+            "tieu_chi_nghiem_thu": (
+                "1. Đúng phạm vi MVP đã chốt: mọi chức năng lõi (tính toán, tìm kiếm, lọc, lưu dữ liệu) chạy khớp kết quả kiểm chứng thủ công.\n"
+                "2. An toàn truy cập: mở đường dẫn ứng dụng trên trình duyệt ẩn danh (chưa đăng nhập) bắt buộc bị chặn, tuyệt đối không để chế độ Công khai (Anyone).\n"
+                "3. Tách dữ liệu phát triển & vận hành: quá trình viết mã và sửa lỗi với AI chỉ dùng dữ liệu giả lập; có phân quyền đọc/ghi rõ ràng trên tệp dữ liệu nguồn.\n"
+                "4. Sẵn sàng vận hành: có cơ chế kiểm tra đầu vào hợp lệ (chặn số âm/trống trường bắt buộc), nhật ký thay đổi và lịch sao lưu dữ liệu định kỳ."
             ),
         },
         rubric=[
-            ("Bản thiết kế kiến trúc MVP 4 tầng", "3", "Đủ 6 thành phần Frontend/Backend/DB/Auth/Testing và ghi rõ tên hàm/cột dữ liệu."),
-            ("Kết quả kiểm thử 4 ca trên ứng dụng thật", "4", "Chạy thực tế lưu được vào Sheets (F5 không mất) và vượt qua ca kiểm thử bảo mật tab ẩn danh."),
-            ("Đề xuất lộ trình V2 thực tế", "3", "Nêu rõ ưu tiên sát nghiệp vụ công ty và lưu ý phân quyền/hạ tầng."),
+            ("Bản đồ AI tạo phần mềm & quản trị", "4", "Phân biệt đúng Chat Coding, Vibe Coding MVP và Coding Agent; nối đủ chốt bảo mật và ROI."),
+            ("Bản đồ hành động AI 90 ngày", "3", "Đi từ nền tảng/bảo mật → Quick Wins → tự động hóa/MVP có chỉ số đo lường thực tế."),
+            ("4 tiêu chí nghiệm thu", "3", "Đủ chức năng, bảo mật (ẩn danh/phân quyền), dữ liệu giả lập khi dev và sao lưu."),
         ],
         mistakes=[
-            ("Bật nhầm chế độ triển khai 'Bất kỳ ai (Anyone)'", "Mở tab ẩn danh vẫn xem được danh sách hợp đồng", "Yêu cầu đổi ngay sang 'Chỉ mình tôi' hoặc 'Người trong tổ chức' và kiểm thử lại."),
-            ("Sửa code xong quên tạo 'Tùy chọn triển khai mới'", "Giao diện web không cập nhật tính năng AI vừa thêm", "Nhắc chọn Manage Deployments → New version hoặc triển khai bản mới để URL nhận code mới."),
+            ("Muốn làm ngay hệ thống ERP khổng lồ bằng Vibe Coding", "Quá phức tạp, thiếu bảo mật và khó bảo trì", "Nhắc học viên tách rõ phạm vi: Vibe Coding mạnh cho công cụ nhỏ & bản mẫu MVP; hệ thống lõi cần đội IT/đối tác và kiểm thử chặt."),
         ],
         flow=[
-            "Kiểm tra trực tiếp đường dẫn Web App của học viên: thêm 1 hợp đồng thử, bấm F5 và mở tab ẩn danh kiểm tra bảo mật.",
-            "Chữa nhanh các lỗi hay gặp khi Vibe Coding và mở Bài kiểm tra cuối khóa 18 câu.",
+            "Mời học viên chốt 1 Quick Win cụ thể sẽ bắt đầu ngay thứ Hai tuần sau và công bố điểm bài kiểm tra tổng kết 18 câu.",
         ],
     ),
 }

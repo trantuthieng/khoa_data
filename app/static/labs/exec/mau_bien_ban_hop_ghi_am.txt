@@ -1,0 +1,10 @@
+# BẢN CHÉP ÂM THANH CUỘC HỌP GIAO BAN (MINH HỌA BUỔI 2 – MEETING AI)
+(Dữ liệu giả lập mô phỏng đầu ra nhận diện giọng nói từ 1 cuộc họp 15 phút)
+
+[00:05] Giám đốc: Hôm nay mình rà nhanh 3 việc: tình hình thang máy sảnh B, kế hoạch chào thuê tầng 7 mới trống và lịch diễn tập PCCC quý IV.
+[00:42] Anh Hùng (Kỹ thuật): Thang máy số 2 hôm qua báo lỗi cảm biến cửa, bên bảo trì đã chỉnh tạm nhưng đề nghị thay cảm biến mới để tránh kẹt giờ cao điểm. Chi phí dự kiến khoảng 14 triệu, thứ Năm này lắp được nếu duyệt hôm nay.
+[01:30] Giám đốc: Đồng ý ưu tiên an toàn, Hùng gửi ngay đề xuất kèm 2 báo giá so sánh trước 16h chiều nay để tôi ký.
+[02:15] Chị Lan (Kinh doanh): Tầng 7 còn 220 m² trống từ đầu tháng. Có 2 khách đã đi xem, khách thứ nhất muốn chia nhỏ 100 m², khách thứ hai hỏi thuê nguyên sàn nhưng đề nghị miễn 30 ngày thi công.
+[03:10] Giám đốc: Lan lập bảng so sánh dòng tiền giữa 2 phương án đó gửi sáng thứ Tư để mình chốt. Còn lịch diễn tập PCCC thì sao?
+[04:00] Anh Hùng (Kỹ thuật): Cảnh sát PCCC khu vực hẹn dự kiến sáng thứ Bảy ngày 21/11, cần gửi thông báo trước cho toàn bộ khách thuê ít nhất 7 ngày.
+[04:45] Giám đốc: Vậy bộ phận Hành chính soạn thông báo PCCC gửi khách trước thứ Sáu tuần này nhé. Chốt xong 3 việc đó, tuần sau họp lại kiểm tra tiến độ.

@@ -1,978 +1,1008 @@
 {
- "no": 3,
- "title": "Buổi 3 – Phân tích dữ liệu & Hỗ trợ ra quyết định",
- "short": "Phân tích & Ra quyết định",
- "sections": [
-  {
-   "title": "Mở đầu & 4 cấp độ phân tích quản trị",
-   "kind": "content",
-   "blocks": [
+  "no": 3,
+  "title": "Buổi 3 – AI Nghiên cứu, Phân tích dữ liệu & Mô phỏng",
+  "short": "Nghiên cứu & Dữ liệu",
+  "sections": [
     {
-     "t": "p",
-     "html": "<strong>Phân bổ thời gian:</strong> 25% lý thuyết (45 phút) | 75% thực hành (135 phút).",
-     "plain": "Phân bổ thời gian: 25% lý thuyết (45 phút) | 75% thực hành (135 phút)."
-    },
-    {
-     "t": "quote",
-     "html": "<strong>Tư duy trọng tâm:</strong> AI không chỉ trả lời câu hỏi về những gì đã xảy ra, mà còn hỗ trợ Giám đốc phân tích nguyên nhân, đánh giá phương án chi phí và mô phỏng các kịch bản kinh doanh trước khi ra quyết định.",
-     "plain": "Tư duy trọng tâm: AI không chỉ trả lời câu hỏi về những gì đã xảy ra, mà còn hỗ trợ Giám đốc phân tích nguyên nhân, đánh giá phương án chi phí và mô phỏng các kịch bản kinh doanh trước khi ra quyết định."
-    },
-    {
-     "t": "activity",
-     "id": "ex03-opening",
-     "title": "Câu hỏi mở đầu buổi học",
-     "inline": true,
-     "questions": [
-      "Hiện tại mỗi tháng bạn nhìn bao nhiêu chỉ số (KPI) để biết tình hình kinh doanh các tòa nhà? Chỉ số nào thường phải đợi nhân viên tổng hợp lâu nhất?",
-      "Khi một tòa nhà có tỷ lệ lấp đầy thấp (ví dụ 74%), bạn thường cân nhắc giảm giá thuê hay đầu tư cải tạo trước? Cơ sở nào để quyết định?"
-     ]
-    },
-    {
-     "t": "figure",
-     "html": "<svg class=\"dg\" viewBox=\"0 0 720 152\" role=\"img\" aria-label=\"Bốn cấp độ phân tích dữ liệu quản trị từ mô tả đến khuyến nghị\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-4cap-pt-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-4cap-pt-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-4cap-pt-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-4cap-pt-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-4cap-pt-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><polygon points=\"8,18 168,18 182,61.0 168,104 8,104\" class=\"box\"/><text x=\"88.0\" y=\"49.6\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">1. Descriptive</text><text x=\"88.0\" y=\"65.2\" font-size=\"12\" text-anchor=\"middle\">Điều gì đã xảy ra?</text><text x=\"88.0\" y=\"80.8\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Lấp đầy Tòa C: 74%</text><polygon points=\"184,18 344,18 358,61.0 344,104 184,104 198,61.0\" class=\"r-acc\"/><text x=\"271.0\" y=\"49.6\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">2. Diagnostic</text><text x=\"271.0\" y=\"65.2\" font-size=\"12\" text-anchor=\"middle\">Tại sao xảy ra?</text><text x=\"271.0\" y=\"80.8\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Giá cao &amp; trần cũ</text><polygon points=\"360,18 520,18 534,61.0 520,104 360,104 374,61.0\" class=\"r-brand\"/><text x=\"447.0\" y=\"49.6\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">3. Predictive</text><text x=\"447.0\" y=\"65.2\" font-size=\"12\" text-anchor=\"middle\">Điều gì tiếp theo?</text><text x=\"447.0\" y=\"80.8\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">HĐ hết hạn Q4</text><polygon points=\"536,18 696,18 710,61.0 696,104 536,104 550,61.0\" class=\"r-ok\"/><text x=\"623.0\" y=\"49.6\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">4. Prescriptive</text><text x=\"623.0\" y=\"65.2\" font-size=\"12\" text-anchor=\"middle\">Nên làm gì?</text><text x=\"623.0\" y=\"80.8\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Cải tạo / giảm giá</text><text x=\"360\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" class=\"f-mut\">Từ đọc báo cáo quá khứ sang mô phỏng kịch bản và hỗ trợ Giám đốc ra quyết định</text></svg>",
-     "caption": "Chuyển dịch từ đọc báo cáo quá khứ (Descriptive) sang mô phỏng quyết định (Prescriptive)",
-     "plain": "Chuyển dịch từ đọc báo cáo quá khứ (Descriptive) sang mô phỏng quyết định (Prescriptive)"
-    },
-    {
-     "t": "table",
-     "rows": [
-      [
-       {
-        "html": "Cấp độ phân tích",
-        "plain": "Cấp độ phân tích"
-       },
-       {
-        "html": "Câu hỏi quản trị",
-        "plain": "Câu hỏi quản trị"
-       },
-       {
-        "html": "Ví dụ tại An Phát Office",
-        "plain": "Ví dụ tại An Phát Office"
-       }
-      ],
-      [
-       {
-        "html": "<strong>Descriptive Analytics</strong>",
-        "plain": "Descriptive Analytics"
-       },
-       {
-        "html": "Điều gì đã xảy ra?",
-        "plain": "Điều gì đã xảy ra?"
-       },
-       {
-        "html": "Doanh thu T11 đạt 2,48 tỷ (+8,2%), lấp đầy 86,4%, Tòa C thấp nhất 74%.",
-        "plain": "Doanh thu T11 đạt 2,48 tỷ (+8,2%), lấp đầy 86,4%, Tòa C thấp nhất 74%."
-       }
-      ],
-      [
-       {
-        "html": "<strong>Diagnostic Analytics</strong>",
-        "plain": "Diagnostic Analytics"
-       },
-       {
-        "html": "Tại sao điều đó xảy ra?",
-        "plain": "Tại sao điều đó xảy ra?"
-       },
-       {
-        "html": "Tòa C có mặt bằng Tầng 5 xuống cấp, công nợ tập trung 85 tr và tốc độ chốt khách chậm.",
-        "plain": "Tòa C có mặt bằng Tầng 5 xuống cấp, công nợ tập trung 85 tr và tốc độ chốt khách chậm."
-       }
-      ],
-      [
-       {
-        "html": "<strong>Predictive Analytics</strong>",
-        "plain": "Predictive Analytics"
-       },
-       {
-        "html": "Điều gì có thể xảy ra tiếp theo?",
-        "plain": "Điều gì có thể xảy ra tiếp theo?"
-       },
-       {
-        "html": "Tòa C có 5 HĐ sắp hết hạn trong 30 ngày — nếu mất 2 HĐ, lấp đầy tụt về dưới 65%.",
-        "plain": "Tòa C có 5 HĐ sắp hết hạn trong 30 ngày — nếu mất 2 HĐ, lấp đầy tụt về dưới 65%."
-       }
-      ],
-      [
-       {
-        "html": "<strong>Prescriptive Analytics</strong>",
-        "plain": "Prescriptive Analytics"
-       },
-       {
-        "html": "Doanh nghiệp nên làm gì?",
-        "plain": "Doanh nghiệp nên làm gì?"
-       },
-       {
-        "html": "Đầu tư cải tạo Tầng 5 (~590 tr) để giữ giá thuê 350k/m² hay giảm giá 10%?",
-        "plain": "Đầu tư cải tạo Tầng 5 (~590 tr) để giữ giá thuê 350k/m² hay giảm giá 10%?"
-       }
-      ]
-     ]
-    },
-    {
-     "t": "h3",
-     "text": "Kết nối AI với công cụ tính toán: Hỏi LLM chay vs Code Interpreter (Python Sandbox)"
-    },
-    {
-     "t": "p",
-     "html": "Đây là khác biệt quan trọng nhất giữa dùng AI nghiệp dư và dùng AI phân tích dữ liệu chuyên nghiệp (<strong>Cách kết nối Tầng 4</strong>):",
-     "plain": "Đây là khác biệt quan trọng nhất giữa dùng AI nghiệp dư và dùng AI phân tích dữ liệu chuyên nghiệp (Cách kết nối Tầng 4):"
-    },
-    {
-     "t": "table",
-     "rows": [
-      [
-       {
-        "html": "Cách làm",
-        "plain": "Cách làm"
-       },
-       {
-        "html": "Cơ chế bên trong",
-        "plain": "Cơ chế bên trong"
-       },
-       {
-        "html": "Ví dụ trên file 24 dòng <code>du_lieu_cho_thue_an_phat_2026.csv</code>",
-        "plain": "Ví dụ trên file 24 dòng du_lieu_cho_thue_an_phat_2026.csv"
-       }
-      ],
-      [
-       {
-        "html": "<strong>Hỏi LLM chay</strong><br><em>(không chạy mã)</em>",
-        "plain": "Hỏi LLM chay(không chạy mã)"
-       },
-       {
-        "html": "AI đọc file như đọc văn bản rồi 'ước lượng/cộng nhẩm' từng token — rất dễ sai cộng tổng, sai % tăng trưởng hoặc nhầm dòng giữa các tháng.",
-        "plain": "AI đọc file như đọc văn bản rồi 'ước lượng/cộng nhẩm' từng token — rất dễ sai cộng tổng, sai % tăng trưởng hoặc nhầm dòng giữa các tháng."
-       },
-       {
-        "html": "Dễ cộng nhầm tổng doanh thu T10/T11 hoặc tính sai biên lợi nhuận gộp Tòa C (36,1%) và điểm hòa vốn 83,33%.",
-        "plain": "Dễ cộng nhầm tổng doanh thu T10/T11 hoặc tính sai biên lợi nhuận gộp Tòa C (36,1%) và điểm hòa vốn 83,33%."
-       }
-      ],
-      [
-       {
-        "html": "<strong>Nối Code Interpreter / Python Sandbox</strong>",
-        "plain": "Nối Code Interpreter / Python Sandbox"
-       },
-       {
-        "html": "AI tự viết mã Python (pandas), chạy thật trên file CSV trong hộp cát bảo mật để tính toán và vẽ biểu đồ, rồi mới đọc kết quả chính xác để nhận định.",
-        "plain": "AI tự viết mã Python (pandas), chạy thật trên file CSV trong hộp cát bảo mật để tính toán và vẽ biểu đồ, rồi mới đọc kết quả chính xác để nhận định."
-       },
-       {
-        "html": "Tính đúng từng đồng: DT T11 = 2.480 tr (+8,2% so với 2.292 tr T10), LN gộp A=548 / B=335 / C=130 / D=405 tr, xuất lại file Excel kèm công thức.",
-        "plain": "Tính đúng từng đồng: DT T11 = 2.480 tr (+8,2% so với 2.292 tr T10), LN gộp A=548 / B=335 / C=130 / D=405 tr, xuất lại file Excel kèm công thức."
-       }
-      ]
-     ]
-    },
-    {
-     "t": "activity",
-     "id": "ex03-check",
-     "title": "Kiểm tra nhanh Buổi 3",
-     "inline": false
-    }
-   ],
-   "id": "s0"
-  },
-  {
-   "title": "A. Dashboard Quản trị Tương tác (4 Tòa nhà An Phát Office)",
-   "kind": "content",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "Trải nghiệm trực tiếp giao diện báo cáo quản trị mà học viên sẽ yêu cầu AI dựng từ file CSV vận hành 6 tháng. Hãy bấm chọn từng tòa nhà (đặc biệt là <strong>Tòa nhà C</strong>) để xem số liệu và nhận định AI thay đổi:",
-     "plain": "Trải nghiệm trực tiếp giao diện báo cáo quản trị mà học viên sẽ yêu cầu AI dựng từ file CSV vận hành 6 tháng. Hãy bấm chọn từng tòa nhà (đặc biệt là Tòa nhà C) để xem số liệu và nhận định AI thay đổi:"
-    },
-    {
-     "t": "widget",
-     "name": "execlab",
-     "spec": {
-      "mode": "dashboard"
-     },
-     "caption": "Office Management Dashboard tương tác – dữ liệu khớp 100% với file du_lieu_cho_thue_an_phat_2026.csv",
-     "plain": "Office Management Dashboard tương tác – dữ liệu khớp 100% với file du_lieu_cho_thue_an_phat_2026.csv"
-    }
-   ],
-   "id": "s1"
-  },
-  {
-   "title": "B. Mô phỏng Quyết định Giảm giá thuê & Hoàn vốn cải tạo",
-   "kind": "content",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "Thay vì cảm tính, hãy kéo thanh trượt bên dưới để kiểm tra: <em>nếu giảm giá 10% thì phải lấp đầy tối thiểu bao nhiêu % để không hụt thu? Và nếu đầu tư gói cải tạo Tầng 5 khoảng 600 triệu đ thì bao nhiêu tháng hoàn vốn?</em>",
-     "plain": "Thay vì cảm tính, hãy kéo thanh trượt bên dưới để kiểm tra: nếu giảm giá 10% thì phải lấp đầy tối thiểu bao nhiêu % để không hụt thu? Và nếu đầu tư gói cải tạo Tầng 5 khoảng 600 triệu đ thì bao nhiêu tháng hoàn vốn?"
-    },
-    {
-     "t": "widget",
-     "name": "execlab",
-     "spec": {
-      "mode": "simulator"
-     },
-     "caption": "Mô hình mô phỏng giảm giá thuê & tính thời gian hoàn vốn cải tạo (tự động tính điểm hòa vốn)",
-     "plain": "Mô hình mô phỏng giảm giá thuê & tính thời gian hoàn vốn cải tạo (tự động tính điểm hòa vốn)"
-    }
-   ],
-   "id": "s2"
-  },
-  {
-   "title": "C. Làm ngay – Phân tích Dữ liệu 6 tháng & Cơ cấu Chi phí Công trình",
-   "kind": "content",
-   "blocks": [
-    {
-     "t": "h3",
-     "text": "🛠 Làm ngay (45 phút) – Phân tích dữ liệu 4 tòa nhà và nối với bài toán gói cải tạo Tầng 5"
-    },
-    {
-     "t": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "<a href=\"/static/labs/exec/du_lieu_cho_thue_an_phat_2026.csv\" download>du_lieu_cho_thue_an_phat_2026.csv</a> – Dữ liệu vận hành 4 tòa nhà (A, B, C, D) 6 tháng T6–T11/2026 — mở trực tiếp bằng Excel hoặc tải lên ChatGPT/Claude",
-       "level": 0,
-       "plain": "du_lieu_cho_thue_an_phat_2026.csv – Dữ liệu vận hành 4 tòa nhà (A, B, C, D) 6 tháng T6–T11/2026 — mở trực tiếp bằng Excel hoặc tải lên ChatGPT/Claude"
-      },
-      {
-       "html": "<a href=\"/static/labs/exec/bao_gia_nha_thau_A_minh_quan.txt\" download>bao_gia_nha_thau_A_minh_quan.txt</a> – Báo giá gói cải tạo Tầng 5 – Nhà thầu Minh Quân (cài lỗi nhân dòng #4, chưa VAT, chưa vận chuyển phế thải)",
-       "level": 0,
-       "plain": "bao_gia_nha_thau_A_minh_quan.txt – Báo giá gói cải tạo Tầng 5 – Nhà thầu Minh Quân (cài lỗi nhân dòng #4, chưa VAT, chưa vận chuyển phế thải)"
-      }
-     ]
-    },
-    {
-     "t": "list",
-     "ordered": true,
-     "items": [
-      {
-       "html": "Tải file dữ liệu 6 tháng bên dưới và tải lên ChatGPT (bật phân tích dữ liệu) hoặc Claude.",
-       "level": 0,
-       "plain": "Tải file dữ liệu 6 tháng bên dưới và tải lên ChatGPT (bật phân tích dữ liệu) hoặc Claude."
-      },
-      {
-       "html": "Chạy Prompt phân tích 4 cấp độ để tạo bảng tổng hợp KPI tháng 11 (Lợi nhuận gộp vận hành = Tổng doanh thu − Chi phí vận hành) và tìm điểm bất thường của Tòa nhà C.",
-       "level": 0,
-       "plain": "Chạy Prompt phân tích 4 cấp độ để tạo bảng tổng hợp KPI tháng 11 (Lợi nhuận gộp vận hành = Tổng doanh thu − Chi phí vận hành) và tìm điểm bất thường của Tòa nhà C."
-      },
-      {
-       "html": "Dùng lại bảng báo giá Minh Quân (Buổi 2, tổng đúng trước VAT 545,8 triệu) để yêu cầu AI phân tích <strong>Pareto 80/20</strong>: 4 hạng mục nào chiếm gần 70% ngân sách cải tạo?",
-       "level": 0,
-       "plain": "Dùng lại bảng báo giá Minh Quân (Buổi 2, tổng đúng trước VAT 545,8 triệu) để yêu cầu AI phân tích Pareto 80/20: 4 hạng mục nào chiếm gần 70% ngân sách cải tạo?"
-      },
-      {
-       "html": "Kiểm tra bài toán hoàn vốn: nếu đầu tư 600 triệu cải tạo Tầng 5 (300 m²) để cho thuê lại ở mức 350.000 đ/m²/tháng (105 triệu/tháng), thời gian hoàn vốn gộp là khoảng bao nhiêu tháng?",
-       "level": 0,
-       "plain": "Kiểm tra bài toán hoàn vốn: nếu đầu tư 600 triệu cải tạo Tầng 5 (300 m²) để cho thuê lại ở mức 350.000 đ/m²/tháng (105 triệu/tháng), thời gian hoàn vốn gộp là khoảng bao nhiêu tháng?"
-      }
-     ]
-    },
-    {
-     "t": "code",
-     "text": "Bạn là chuyên gia phân tích tài chính bất động sản văn phòng.\nTừ file du_lieu_cho_thue_an_phat_2026.csv đính kèm:\n1. Lập bảng KPI tháng 11/2026 cho 4 tòa nhà: Tỷ lệ lấp đầy, Tổng doanh thu, Chi phí vận hành, Lợi nhuận gộp vận hành, Biên lợi nhuận (%), Công nợ quá hạn và Số HĐ sắp hết hạn.\n2. So sánh tổng doanh thu và tỷ lệ lấp đầy toàn hệ thống giữa T10 và T11/2026.\n3. Chỉ ra vì sao Tòa nhà C là điểm nóng ưu tiên cao nhất và liệt kê 3 hành động cụ thể trong 30 ngày tới.\n4. Viết công thức Excel tương ứng để tôi tự kiểm chứng lại toàn bộ các cột tính toán."
-    },
-    {
-     "t": "details",
-     "title": "Kết quả chuẩn cần đạt (làm xong rồi mới mở đối chiếu)",
-     "blocks": [
-      {
-       "t": "p",
-       "html": "T11/2026: Tòa A (DT 850, CP 302, LN gộp 548 tr, biên 64,5%), Tòa B (DT 590, CP 255, LN gộp 335 tr, biên 56,8%), Tòa C (DT 360, CP 230, LN gộp 130 tr, biên chỉ 36,1% — thấp nhất; công nợ 85 tr chiếm 45,9% toàn công ty; 5 HĐ sắp hết hạn), Tòa D (DT 680, CP 275, LN gộp 405 tr, biên 59,6%). Gói cải tạo Tầng 5 (Minh Quân): 4 hạng mục lớn nhất (Sàn thảm 109,2 tr + Điện 95 tr + Vách thạch cao 86,4 tr + Trần thạch cao 78 tr) = 368,6 tr, chiếm 67,5% ngân sách trước VAT. Nếu cho thuê 300 m² × 350k = 105 tr/tháng, hoàn vốn gộp ~5,7 tháng (chưa tính chi phí vận hành/fit-out).",
-       "plain": "T11/2026: Tòa A (DT 850, CP 302, LN gộp 548 tr, biên 64,5%), Tòa B (DT 590, CP 255, LN gộp 335 tr, biên 56,8%), Tòa C (DT 360, CP 230, LN gộp 130 tr, biên chỉ 36,1% — thấp nhất; công nợ 85 tr chiếm 45,9% toàn công ty; 5 HĐ sắp hết hạn), Tòa D (DT 680, CP 275, LN gộp 405 tr, biên 59,6%). Gói cải tạo Tầng 5 (Minh Quân): 4 hạng mục lớn nhất (Sàn thảm 109,2 tr + Điện 95 tr + Vách thạch cao 86,4 tr + Trần thạch cao 78 tr) = 368,6 tr, chiếm 67,5% ngân sách trước VAT. Nếu cho thuê 300 m² × 350k = 105 tr/tháng, hoàn vốn gộp ~5,7 tháng (chưa tính chi phí vận hành/fit-out)."
-      }
-     ]
-    }
-   ],
-   "id": "s3"
-  },
-  {
-   "title": "D. Phiếu Thực hành 3 – Nộp Phân tích & Khuyến nghị",
-   "kind": "practice",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "Hoàn thành bản đồ phân tích 4 cấp độ, bảng KPI 4 tòa nhà và so sánh 3 kịch bản cho Tòa nhà C vào phiếu bên dưới.",
-     "plain": "Hoàn thành bản đồ phân tích 4 cấp độ, bảng KPI 4 tòa nhà và so sánh 3 kịch bản cho Tòa nhà C vào phiếu bên dưới."
-    },
-    {
-     "t": "activity",
-     "id": "ex03-th3",
-     "title": "Phiếu Thực hành 3 – AI Analyst & Mô phỏng Kịch bản",
-     "inline": false
-    },
-    {
-     "t": "h3",
-     "text": "Gợi ý chữa bài Thực hành 3",
-     "reveal": "ex03-th3"
-    },
-    {
-     "t": "table",
-     "rows": [
-      [
-       {
-        "html": "Kịch bản Tòa nhà C (1.000 m²)",
-        "plain": "Kịch bản Tòa nhà C (1.000 m²)"
-       },
-       {
-        "html": "Đơn giá",
-        "plain": "Đơn giá"
-       },
-       {
-        "html": "Lấp đầy KV",
-        "plain": "Lấp đầy KV"
-       },
-       {
-        "html": "DT/tháng",
-        "plain": "DT/tháng"
-       },
-       {
-        "html": "Đánh giá",
-        "plain": "Đánh giá"
-       }
-      ],
-      [
-       {
-        "html": "Hiện trạng",
-        "plain": "Hiện trạng"
-       },
-       {
-        "html": "350.000 đ",
-        "plain": "350.000 đ"
-       },
-       {
-        "html": "75%",
-        "plain": "75%"
-       },
-       {
-        "html": "262,5 tr",
-        "plain": "262,5 tr"
-       },
-       {
-        "html": "Làm mốc so sánh",
-        "plain": "Làm mốc so sánh"
-       }
-      ],
-      [
-       {
-        "html": "Giảm giá 10%",
-        "plain": "Giảm giá 10%"
-       },
-       {
-        "html": "315.000 đ",
-        "plain": "315.000 đ"
-       },
-       {
-        "html": "90%",
-        "plain": "90%"
-       },
-       {
-        "html": "283,5 tr",
-        "plain": "283,5 tr"
-       },
-       {
-        "html": "+21 tr/tháng; hòa vốn ở 83,33% (rủi ro kéo mặt bằng giá toàn tòa nhà xuống)",
-        "plain": "+21 tr/tháng; hòa vốn ở 83,33% (rủi ro kéo mặt bằng giá toàn tòa nhà xuống)"
-       }
-      ],
-      [
-       {
-        "html": "Giảm giá 5%",
-        "plain": "Giảm giá 5%"
-       },
-       {
-        "html": "332.500 đ",
-        "plain": "332.500 đ"
-       },
-       {
-        "html": "85%",
-        "plain": "85%"
-       },
-       {
-        "html": "282,6 tr",
-        "plain": "282,6 tr"
-       },
-       {
-        "html": "+20,1 tr/tháng; hòa vốn ở 78,95% — an toàn hơn giảm sâu 10%",
-        "plain": "+20,1 tr/tháng; hòa vốn ở 78,95% — an toàn hơn giảm sâu 10%"
-       }
-      ],
-      [
-       {
-        "html": "Cải tạo ~600 tr + Giữ giá",
-        "plain": "Cải tạo ~600 tr + Giữ giá"
-       },
-       {
-        "html": "350.000 đ",
-        "plain": "350.000 đ"
-       },
-       {
-        "html": "90%",
-        "plain": "90%"
-       },
-       {
-        "html": "315,0 tr",
-        "plain": "315,0 tr"
-       },
-       {
-        "html": "+52,5 tr/tháng; hoàn vốn gộp ~11,4 tháng và giữ vững định vị giá tòa nhà",
-        "plain": "+52,5 tr/tháng; hoàn vốn gộp ~11,4 tháng và giữ vững định vị giá tòa nhà"
-       }
-      ]
-     ],
-     "reveal": "ex03-th3"
-    }
-   ],
-   "activity": "ex03-th3",
-   "id": "s4"
-  },
-  {
-   "title": "Tổng kết Buổi 3",
-   "kind": "content",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "Sản phẩm mang về sau Buổi 3: <strong>Dashboard quản trị, bộ KPI chuẩn, phân tích Pareto chi phí công trình và mô hình mô phỏng kịch bản</strong> có thể tái sử dụng cho mọi đợt rà soát giá thuê hoặc đầu tư cải tạo.",
-     "plain": "Sản phẩm mang về sau Buổi 3: Dashboard quản trị, bộ KPI chuẩn, phân tích Pareto chi phí công trình và mô hình mô phỏng kịch bản có thể tái sử dụng cho mọi đợt rà soát giá thuê hoặc đầu tư cải tạo.",
-     "callout": "apply"
-    },
-    {
-     "t": "activity",
-     "id": "ex03-review",
-     "title": "Câu hỏi ôn tập Buổi 3",
-     "inline": false
-    }
-   ],
-   "id": "s5"
-  },
-  {
-   "title": "Ghi chú cho giảng viên",
-   "kind": "teacher",
-   "blocks": [
-    {
-     "t": "table",
-     "rows": [
-      [
-       {
-        "html": "Thời lượng",
-        "plain": "Thời lượng"
-       },
-       {
-        "html": "Nhịp triển khai (180 phút)",
-        "plain": "Nhịp triển khai (180 phút)"
-       }
-      ],
-      [
-       {
-        "html": "10 phút",
-        "plain": "10 phút"
-       },
-       {
-        "html": "Câu hỏi mở đầu & thảo luận cách ra quyết định giảm giá vs cải tạo.",
-        "plain": "Câu hỏi mở đầu & thảo luận cách ra quyết định giảm giá vs cải tạo."
-       }
-      ],
-      [
-       {
-        "html": "35 phút",
-        "plain": "35 phút"
-       },
-       {
-        "html": "Lý thuyết 4 cấp độ phân tích, chất lượng dữ liệu, Pareto 80/20 và demo trực tiếp Dashboard + Simulator.",
-        "plain": "Lý thuyết 4 cấp độ phân tích, chất lượng dữ liệu, Pareto 80/20 và demo trực tiếp Dashboard + Simulator."
-       }
-      ],
-      [
-       {
-        "html": "10 phút",
-        "plain": "10 phút"
-       },
-       {
-        "html": "Kiểm tra nhanh 4 câu.",
-        "plain": "Kiểm tra nhanh 4 câu."
-       }
-      ],
-      [
-       {
-        "html": "65 phút",
-        "plain": "65 phút"
-       },
-       {
-        "html": "Thực hành phân tích file CSV 4 tòa nhà & bài toán hoàn vốn cải tạo trên ChatGPT/Claude + Excel.",
-        "plain": "Thực hành phân tích file CSV 4 tòa nhà & bài toán hoàn vốn cải tạo trên ChatGPT/Claude + Excel."
-       }
-      ],
-      [
-       {
-        "html": "60 phút",
-        "plain": "60 phút"
-       },
-       {
-        "html": "Hoàn thiện Phiếu Thực hành 3, trình bày kịch bản của học viên, phản biện và công bố gợi ý.",
-        "plain": "Hoàn thiện Phiếu Thực hành 3, trình bày kịch bản của học viên, phản biện và công bố gợi ý."
-       }
-      ]
-     ]
-    }
-   ],
-   "id": "s6"
-  }
- ],
- "activities": [
-  {
-   "id": "ex03-opening",
-   "type": "open",
-   "scope": "student",
-   "title": "Câu hỏi mở đầu buổi học",
-   "intro": "Trả lời dựa trên trải nghiệm điều hành thực tế của bạn trước khi vào bài.",
-   "questions": [
-    {
-     "id": "q1",
-     "text": "Hiện tại mỗi tháng bạn nhìn bao nhiêu chỉ số (KPI) để biết tình hình kinh doanh các tòa nhà? Chỉ số nào thường phải đợi nhân viên tổng hợp lâu nhất?"
-    },
-    {
-     "id": "q2",
-     "text": "Khi một tòa nhà có tỷ lệ lấp đầy thấp (ví dụ 74%), bạn thường cân nhắc giảm giá thuê hay đầu tư cải tạo trước? Cơ sở nào để quyết định?"
-    }
-   ]
-  },
-  {
-   "id": "ex03-check",
-   "type": "mcq",
-   "scope": "student",
-   "title": "Kiểm tra nhanh Buổi 3",
-   "intro": "4 câu về 4 cấp độ phân tích dữ liệu, điểm hòa vốn giảm giá và phân tích chi phí.",
-   "questions": [
-    {
-     "id": "q1",
-     "text": "Câu hỏi 'Tòa nhà C đang có tỷ lệ lấp đầy 74% trong tháng 11' thuộc cấp độ phân tích nào?",
-     "options": [
-      {
-       "key": "A",
-       "text": "Descriptive Analytics (Mô tả)"
-      },
-      {
-       "key": "B",
-       "text": "Diagnostic Analytics (Chẩn đoán)"
-      },
-      {
-       "key": "C",
-       "text": "Predictive Analytics (Dự báo)"
-      },
-      {
-       "key": "D",
-       "text": "Prescriptive Analytics (Khuyến nghị)"
-      }
-     ],
-     "correct": "A",
-     "explain": "Descriptive Analytics trả lời câu hỏi 'Điều gì đã xảy ra?' dựa trên số liệu thực tế."
-    },
-    {
-     "id": "q2",
-     "text": "Một sàn văn phòng đang lấp đầy 75%. Nếu giảm giá thuê 10%, tỷ lệ lấp đầy tối thiểu cần đạt để KHÔNG bị hụt doanh thu là bao nhiêu?",
-     "options": [
-      {
-       "key": "A",
-       "text": "80,00%"
-      },
-      {
-       "key": "B",
-       "text": "83,33%"
-      },
-      {
-       "key": "C",
-       "text": "85,00%"
-      },
-      {
-       "key": "D",
-       "text": "90,00%"
-      }
-     ],
-     "correct": "B",
-     "explain": "Công thức hòa vốn doanh thu: 75% ÷ (1 − 10%) = 75% ÷ 0,9 = 83,33%. Nếu giảm giá 10% mà chỉ lấp đầy được 81%, doanh thu sẽ giảm so với hiện tại!"
-    },
-    {
-     "id": "q3",
-     "text": "Khi phân tích bảng báo giá cải tạo Tầng 5 (đã bóc tách từ Buổi 2), áp dụng nguyên lý Pareto (80/20) giúp Giám đốc làm gì?",
-     "options": [
-      {
-       "key": "A",
-       "text": "Cắt bỏ 80% hạng mục trong báo giá"
-      },
-      {
-       "key": "B",
-       "text": "Xác định 3–4 hạng mục chiếm 70–80% tổng giá trị gói thầu (như sàn thảm, điện chiếu sáng, vách/trần thạch cao) để tập trung đàm phán đơn giá"
-      },
-      {
-       "key": "C",
-       "text": "Chỉ trả 20% tiền cho nhà thầu"
-      },
-      {
-       "key": "D",
-       "text": "Bỏ qua bước kiểm tra PCCC"
-      }
-     ],
-     "correct": "B",
-     "explain": "Tập trung thương thảo ở 3–4 hạng mục chiếm tỷ trọng ngân sách lớn nhất mang lại hiệu quả tiết kiệm cao hơn nhiều so với mặc cả các mục nhỏ lẻ."
-    },
-    {
-     "id": "q4",
-     "text": "Khi dùng mô hình mô phỏng giảm giá thuê do AI tạo ra, yếu tố nào Giám đốc cần nhắc AI bổ sung để đánh giá LỢI NHUẬN thực thay vì chỉ nhìn DOANH THU?",
-     "options": [
-      {
-       "key": "A",
-       "text": "Màu sắc biểu đồ"
-      },
-      {
-       "key": "B",
-       "text": "Chi phí vận hành biến đổi tăng thêm, hoa hồng môi giới, thời gian miễn tiền thuê (fit-out) và thuế"
-      },
-      {
-       "key": "C",
-       "text": "Tên font chữ trên Dashboard"
-      },
-      {
-       "key": "D",
-       "text": "Số trang của báo cáo"
-      }
-     ],
-     "correct": "B",
-     "explain": "Doanh thu tăng chưa chắc lợi nhuận tăng nếu chi phí cải tạo, miễn tiền thuê 1–2 tháng hoặc hoa hồng môi giới ăn hết phần chênh lệch."
-    }
-   ]
-  },
-  {
-   "id": "ex03-th3",
-   "type": "practice",
-   "scope": "student",
-   "title": "Thực hành 3 – Dashboard Quản trị, Phân tích Chi phí & Mô phỏng Kịch bản",
-   "section": "s4",
-   "intro": "Dùng file dữ liệu 4 tòa nhà An Phát Office (6 tháng) và kết quả báo giá Tầng 5 để phân tích nguyên nhân Tòa nhà C, tính điểm hòa vốn và đề xuất phương án.",
-   "fields": [
-    {
-     "type": "board",
-     "key": "mo_hinh_quyet_dinh",
-     "size": [
-      1620,
-      720
-     ],
-     "label": "Bản đồ Phân tích KPI 4 Cấp độ & Mô phỏng Phương án Kinh doanh (Tòa nhà C)",
-     "hint": "Điền phát hiện ở từng cấp độ phân tích cho Tòa nhà C (lấp đầy 74%, công nợ 85 tr) và nối với kịch bản hành động kèm ngưỡng hòa vốn.",
-     "steps": [
-      "Ở cột ①, ghi chỉ số thực trạng (Descriptive) và nguyên nhân chính (Diagnostic) của Tòa nhà C.",
-      "Ở cột ②, ghi dự báo rủi ro Q4 (Predictive) và so sánh 2 phương án hành động (Prescriptive).",
-      "Kéo dây nối từ dữ liệu thực trạng → nguyên nhân → phương án được Giám đốc lựa chọn."
-     ],
-     "zones": [
-      {
-       "x": 20,
-       "y": 20,
-       "w": 760,
-       "h": 680,
-       "label": "① Chẩn đoán từ dữ liệu 4 tòa nhà",
-       "color": "blue",
-       "hint": "Descriptive (Điều gì) → Diagnostic (Tại sao)"
-      },
-      {
-       "x": 820,
-       "y": 20,
-       "w": 780,
-       "h": 680,
-       "label": "② Dự báo & Kịch bản ra quyết định",
-       "color": "green",
-       "hint": "Predictive (Sắp tới) → Prescriptive (Nên làm gì)"
-      }
-     ],
-     "kinds": [
-      {
-       "kind": "diag",
-       "label": "Phân tích hiện trạng",
-       "color": "blue",
-       "icon": "📊",
-       "add": false,
-       "options": [
-        "Descriptive (Mô tả)",
-        "Diagnostic (Chẩn đoán)"
-       ],
-       "optionLabel": "Cấp độ…",
-       "tones": {
-        "Descriptive (Mô tả)": "info",
-        "Diagnostic (Chẩn đoán)": "warn"
-       },
-       "hint": "Con số KPI cụ thể từ file dữ liệu 6 tháng"
-      },
-      {
-       "kind": "plan",
-       "label": "Dự báo & Phương án",
-       "color": "green",
-       "icon": "🎯",
-       "add": false,
-       "options": [
-        "Predictive (Dự báo)",
-        "Prescriptive (Khuyến nghị)"
-       ],
-       "optionLabel": "Cấp độ…",
-       "tones": {
-        "Predictive (Dự báo)": "warn",
-        "Prescriptive (Khuyến nghị)": "ok"
-       },
-       "props": [
+      "title": "A. Ba năng lực cốt lõi: Deep Research · Python Sandbox · Scenario Modeling",
+      "kind": "content",
+      "blocks": [
         {
-         "key": "chi_so",
-         "label": "Ngưỡng định lượng",
-         "placeholder": "VD: Hòa vốn 83,33% / ROI 12 tháng"
-        }
-       ],
-       "hint": "Kịch bản định lượng, điểm hòa vốn & thời gian hoàn vốn"
-      },
-      {
-       "kind": "note",
-       "label": "Ghi chú",
-       "color": "slate",
-       "icon": "📝",
-       "add": true,
-       "hint": "Ý tưởng hoặc câu hỏi cần trao đổi thêm…"
-      }
-     ],
-     "nodes": [
-      {
-       "id": "a_desc",
-       "kind": "diag",
-       "x": 50,
-       "y": 90,
-       "locked": true,
-       "title": "1. Thực trạng Tòa nhà C (T11/2026)"
-      },
-      {
-       "id": "a_diag",
-       "kind": "diag",
-       "x": 50,
-       "y": 390,
-       "locked": true,
-       "title": "2. Nguyên nhân lấp đầy thấp & công nợ cao"
-      },
-      {
-       "id": "a_pred",
-       "kind": "plan",
-       "x": 850,
-       "y": 70,
-       "locked": true,
-       "title": "3. Dự báo rủi ro nếu không can thiệp (30 ngày tới)"
-      },
-      {
-       "id": "a_opt1",
-       "kind": "plan",
-       "x": 850,
-       "y": 285,
-       "locked": true,
-       "title": "4. Phương án A – Giảm giá thuê 10%"
-      },
-      {
-       "id": "a_opt2",
-       "kind": "plan",
-       "x": 850,
-       "y": 500,
-       "locked": true,
-       "title": "5. Phương án B – Cải tạo Tầng 5 + Giữ giá & phân khúc"
-      }
-     ],
-     "links": [
-      {
-       "a": "diag",
-       "b": "diag",
-       "fields": [
+          "t": "p",
+          "html": "Khi rời khỏi văn bản để bước sang <strong>nghiên cứu và số liệu</strong>, AI tỏa sáng nhất nhờ 3 công nghệ chuyên biệt (Tầng kết nối số 3):",
+          "plain": "Khi rời khỏi văn bản để bước sang nghiên cứu và số liệu, AI tỏa sáng nhất nhờ 3 công nghệ chuyên biệt (Tầng kết nối số 3):"
+        },
         {
-         "key": "nguyen_nhan",
-         "label": "Mối liên hệ",
-         "placeholder": "VD: Giá cao hơn mặt bằng + trần cũ"
-        }
-       ]
-      },
-      {
-       "a": "diag",
-       "b": "plan",
-       "fields": [
+          "t": "activity",
+          "id": "ex03-opening",
+          "title": "Câu hỏi mở đầu buổi học",
+          "inline": true,
+          "questions": [
+            "Khi cần tìm hiểu nhanh một thị trường mới, quy định pháp lý mới hoặc mặt bằng giá cạnh tranh, đội ngũ của Anh/Chị hiện thường mất bao lâu để tổng hợp?",
+            "Khi đưa một bảng Excel số liệu hoặc hàng trăm phản hồi khách hàng cho AI, Anh/Chị kỳ vọng AI trả lời câu hỏi ở mức nào: thống kê quá khứ, tìm nguyên nhân hay mô phỏng kịch bản?"
+          ]
+        },
         {
-         "key": "tac_dong",
-         "label": "Cơ sở quyết định",
-         "placeholder": "VD: 5 HĐ sắp hết hạn tại Tòa C"
-        }
-       ]
-      },
-      {
-       "a": "plan",
-       "b": "plan",
-       "fields": [
+          "t": "figure",
+          "html": "<svg class=\"dg\" viewBox=\"0 0 720 156\" role=\"img\" aria-label=\"Bốn cấp độ phân tích dữ liệu với AI từ mô tả quá khứ đến mô phỏng quyết định\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-4cap-pt-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-4cap-pt-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-4cap-pt-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-4cap-pt-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-4cap-pt-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><polygon points=\"8,18 168,18 182,61.0 168,104 8,104\" class=\"box\"/><text x=\"88.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">1. Descriptive</text><text x=\"88.0\" y=\"65.0\" font-size=\"11.5\" text-anchor=\"middle\">Điều gì đã xảy ra?</text><text x=\"88.0\" y=\"80.0\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">Tổng hợp KPI, biểu đồ</text><polygon points=\"184,18 344,18 358,61.0 344,104 184,104 198,61.0\" class=\"r-acc\"/><text x=\"271.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">2. Diagnostic</text><text x=\"271.0\" y=\"65.0\" font-size=\"11.5\" text-anchor=\"middle\">Tại sao xảy ra?</text><text x=\"271.0\" y=\"80.0\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">Tìm nguyên nhân, bất thường</text><polygon points=\"360,18 520,18 534,61.0 520,104 360,104 374,61.0\" class=\"r-brand\"/><text x=\"447.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">3. Predictive</text><text x=\"447.0\" y=\"65.0\" font-size=\"11.5\" text-anchor=\"middle\">Điều gì tiếp theo?</text><text x=\"447.0\" y=\"80.0\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">3 kịch bản + giả định</text><polygon points=\"536,18 696,18 710,61.0 696,104 536,104 550,61.0\" class=\"r-ok\"/><text x=\"623.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">4. Prescriptive</text><text x=\"623.0\" y=\"65.0\" font-size=\"11.5\" text-anchor=\"middle\">Nên chọn gì?</text><text x=\"623.0\" y=\"80.0\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">Mô phỏng điểm hòa vốn</text><text x=\"360\" y=\"136\" font-size=\"11.5\" text-anchor=\"middle\" class=\"f-mut\">Kết hợp Deep Research (dữ liệu ngoài) + Python Sandbox (tính toán chính xác) để AI hỗ trợ ra quyết định</text></svg>",
+          "caption": "Bốn cấp độ phân tích dữ liệu kết hợp Deep Research và Python Sandbox",
+          "plain": "Bốn cấp độ phân tích dữ liệu kết hợp Deep Research và Python Sandbox"
+        },
         {
-         "key": "so_sanh",
-         "label": "So sánh kịch bản",
-         "placeholder": "VD: Kết hợp cải tạo + ưu đãi chọn lọc"
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Công nghệ AI",
+                "plain": "Công nghệ AI"
+              },
+              {
+                "html": "Cơ chế hoạt động",
+                "plain": "Cơ chế hoạt động"
+              },
+              {
+                "html": "Khác gì so với chat AI thông thường?",
+                "plain": "Khác gì so với chat AI thông thường?"
+              }
+            ],
+            [
+              {
+                "html": "<strong>1. Deep Research</strong><br><em>(Nghiên cứu đa nguồn tự động)</em>",
+                "plain": "1. Deep Research(Nghiên cứu đa nguồn tự động)"
+              },
+              {
+                "html": "AI tự tách câu hỏi thành nhiều nhánh, chủ động tìm kiếm, đọc hàng chục trang web/báo cáo mới nhất và tổng hợp thành bài phân tích hoàn chỉnh.",
+                "plain": "AI tự tách câu hỏi thành nhiều nhánh, chủ động tìm kiếm, đọc hàng chục trang web/báo cáo mới nhất và tổng hợp thành bài phân tích hoàn chỉnh."
+              },
+              {
+                "html": "Không dựa vào trí nhớ cũ bị đóng băng; có danh sách nguồn gốc gắn theo từng nhận định để kiểm tra.",
+                "plain": "Không dựa vào trí nhớ cũ bị đóng băng; có danh sách nguồn gốc gắn theo từng nhận định để kiểm tra."
+              }
+            ],
+            [
+              {
+                "html": "<strong>2. Code Interpreter</strong><br><em>(Python Sandbox)</em>",
+                "plain": "2. Code Interpreter(Python Sandbox)"
+              },
+              {
+                "html": "AI tự viết mã Python (pandas/matplotlib) và chạy thật trên file CSV/Excel trong hộp cát bảo mật, rồi đọc kết quả đã tính để nhận định.",
+                "plain": "AI tự viết mã Python (pandas/matplotlib) và chạy thật trên file CSV/Excel trong hộp cát bảo mật, rồi đọc kết quả đã tính để nhận định."
+              },
+              {
+                "html": "Khắc phục hoàn toàn điểm yếu cộng nhẩm của LLM: tính đúng từng đồng, phát hiện điểm bất thường và vẽ biểu đồ ngay.",
+                "plain": "Khắc phục hoàn toàn điểm yếu cộng nhẩm của LLM: tính đúng từng đồng, phát hiện điểm bất thường và vẽ biểu đồ ngay."
+              }
+            ],
+            [
+              {
+                "html": "<strong>3. Scenario Modeling</strong><br><em>(Mô phỏng kịch bản tương tác)</em>",
+                "plain": "3. Scenario Modeling(Mô phỏng kịch bản tương tác)"
+              },
+              {
+                "html": "Thay vì trả lời 'nên' hay 'không nên', AI dựng bảng tính có biến số hoặc công cụ thanh trượt tương tác (điểm hòa vốn, độ nhạy, hoàn vốn).",
+                "plain": "Thay vì trả lời 'nên' hay 'không nên', AI dựng bảng tính có biến số hoặc công cụ thanh trượt tương tác (điểm hòa vốn, độ nhạy, hoàn vốn)."
+              },
+              {
+                "html": "Giúp lãnh đạo tự thay đổi giả định (giá, công suất, chi phí) để thấy ngay tác động định lượng trước khi quyết định.",
+                "plain": "Giúp lãnh đạo tự thay đổi giả định (giá, công suất, chi phí) để thấy ngay tác động định lượng trước khi quyết định."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "activity",
+          "id": "ex03-check",
+          "title": "Kiểm tra nhanh Buổi 3",
+          "inline": false
         }
-       ]
-      }
-     ],
-     "goals": [
-      {
-       "type": "tagged",
-       "kind": [
-        "diag",
-        "plan"
-       ],
-       "text": "Gắn đúng cấp độ phân tích cho cả 5 thẻ"
-      },
-      {
-       "type": "filled",
-       "kind": [
-        "diag",
-        "plan"
-       ],
-       "text": "Điền đủ con số và phân tích cho cả 5 thẻ"
-      },
-      {
-       "type": "props",
-       "kind": "plan",
-       "fields": [
-        "chi_so"
-       ],
-       "text": "Điền ngưỡng định lượng cho phần dự báo và 2 phương án"
-      },
-      {
-       "type": "links",
-       "min": 3,
-       "text": "Nối luồng từ Thực trạng → Nguyên nhân → Dự báo/Phương án"
-      }
-     ],
-     "summary": {
-      "type": "cards",
-      "kind": [
-       "diag",
-       "plan"
       ],
-      "title": "Tổng hợp Phân tích 4 Cấp độ & Kịch bản Tòa nhà C",
-      "cols": [
-       {
-        "key": "title",
-        "label": "Bước"
-       },
-       {
-        "key": "tag",
-        "label": "Cấp độ"
-       },
-       {
-        "key": "chi_so",
-        "label": "Ngưỡng"
-       },
-       {
-        "key": "text",
-        "label": "Phân tích"
-       }
+      "id": "s1"
+    },
+    {
+      "title": "B. AI có thể làm được gì? – 4 ví dụ độc lập về Nghiên cứu, Dữ liệu & Mô phỏng",
+      "kind": "content",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Bốn ví dụ ngắn độc lập dưới đây minh họa 4 khả năng phân tích rất khác nhau của AI:",
+          "plain": "Bốn ví dụ ngắn độc lập dưới đây minh họa 4 khả năng phân tích rất khác nhau của AI:"
+        },
+        {
+          "t": "h3",
+          "text": "Ví dụ minh họa: 1. Deep Research – Nghiên cứu thị trường & quy định mới có dẫn nguồn"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Đầu vào.</strong> Một câu hỏi nghiên cứu mở: <em>'Tổng hợp xu hướng nhu cầu văn phòng linh hoạt, mặt bằng giá thuê hạng B/C tại khu vực mục tiêu và các lưu ý pháp lý mới nhất về PCCC văn phòng.'</em>",
+          "plain": "Đầu vào. Một câu hỏi nghiên cứu mở: 'Tổng hợp xu hướng nhu cầu văn phòng linh hoạt, mặt bằng giá thuê hạng B/C tại khu vực mục tiêu và các lưu ý pháp lý mới nhất về PCCC văn phòng.'"
+        },
+        {
+          "t": "p",
+          "html": "<strong>AI thực hiện.</strong> Kích hoạt chế độ Deep Research (ChatGPT / Gemini / Perplexity): AI tự lập dàn ý tìm kiếm, đọc 20–40 nguồn báo cáo thị trường & văn bản quy phạm, rồi xuất báo cáo 3–5 trang có trích link từng số liệu.",
+          "plain": "AI thực hiện. Kích hoạt chế độ Deep Research (ChatGPT / Gemini / Perplexity): AI tự lập dàn ý tìm kiếm, đọc 20–40 nguồn báo cáo thị trường & văn bản quy phạm, rồi xuất báo cáo 3–5 trang có trích link từng số liệu."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Kết quả minh họa từ AI:</strong>",
+          "plain": "Kết quả minh họa từ AI:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>Cấu trúc báo cáo AI trả về:</strong> Tóm tắt điều hành → Bảng so sánh mặt bằng giá theo khu vực → Xu hướng khách thuê nổi bật → Tóm tắt điểm mới về quy định → Bảng danh mục nguồn trích dẫn.",
+              "level": 0,
+              "plain": "Cấu trúc báo cáo AI trả về: Tóm tắt điều hành → Bảng so sánh mặt bằng giá theo khu vực → Xu hướng khách thuê nổi bật → Tóm tắt điểm mới về quy định → Bảng danh mục nguồn trích dẫn."
+            },
+            {
+              "html": "<strong>Thời gian thực hiện:</strong> khoảng 5–10 phút so với nửa ngày tìm kiếm và tổng hợp thủ công.",
+              "level": 0,
+              "plain": "Thời gian thực hiện: khoảng 5–10 phút so với nửa ngày tìm kiếm và tổng hợp thủ công."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<strong>Điều cần chú ý về năng lực AI này.</strong> Cực kỳ mạnh cho bước chuẩn bị thông tin đầu vào trước cuộc họp chiến lược; lãnh đạo luôn mở kiểm tra ngày công bố của các báo cáo nguồn lớn.",
+          "plain": "Điều cần chú ý về năng lực AI này. Cực kỳ mạnh cho bước chuẩn bị thông tin đầu vào trước cuộc họp chiến lược; lãnh đạo luôn mở kiểm tra ngày công bố của các báo cáo nguồn lớn.",
+          "callout": "apply"
+        },
+        {
+          "t": "details",
+          "title": "Tham khảo: câu lệnh & tệp mẫu của ví dụ",
+          "blocks": [
+            {
+              "t": "p",
+              "html": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):",
+              "plain": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):"
+            },
+            {
+              "t": "code",
+              "text": "Thực hiện nghiên cứu chuyên sâu về thị trường văn phòng cho thuê hạng B/C tại [Tên khu vực/Quận] trong 12 tháng gần nhất:\n1. Mặt bằng giá chào thuê và tỷ lệ lấp đầy bình quân theo các báo cáo uy tín (Savills, CBRE, Cushman & Wakefield...).\n2. 3 xu hướng yêu cầu mới của khách thuê (diện tích, chứng chỉ xanh, linh hoạt hợp đồng).\n3. Những điểm đáng chú ý trong quy định PCCC hiện hành với tòa nhà văn phòng.\nTrình bày gọn dạng bảng + gạch đầu dòng; mọi con số bắt buộc dẫn rõ tên báo cáo, thời điểm và đường dẫn nguồn."
+            }
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "Ví dụ minh họa: 2. Python Sandbox – Khám phá bảng dữ liệu & bắt điểm bất thường tự động"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Đầu vào.</strong> Một bảng dữ liệu vận hành 6 tháng (18 dòng) theo 3 phân khúc khu vực văn phòng — trong đó có 1 dòng bất thường bị lẫn vào giữa bảng.",
+          "plain": "Đầu vào. Một bảng dữ liệu vận hành 6 tháng (18 dòng) theo 3 phân khúc khu vực văn phòng — trong đó có 1 dòng bất thường bị lẫn vào giữa bảng."
+        },
+        {
+          "t": "p",
+          "html": "<strong>AI thực hiện.</strong> Tải file CSV lên ChatGPT (bật phân tích dữ liệu / Python): AI tự làm sạch, tính biên lợi nhuận, vẽ biểu đồ xu hướng và kiểm tra mối tương quan giữa diện tích thuê với doanh thu.",
+          "plain": "AI thực hiện. Tải file CSV lên ChatGPT (bật phân tích dữ liệu / Python): AI tự làm sạch, tính biên lợi nhuận, vẽ biểu đồ xu hướng và kiểm tra mối tương quan giữa diện tích thuê với doanh thu."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Kết quả minh họa từ AI:</strong>",
+          "plain": "Kết quả minh họa từ AI:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>Thống kê chính xác bằng Python:</strong> Khu A đạt biên lợi nhuận gộp 64,5%; Khu B 57,5%; Khu C thấp nhất 36,8% và công nợ tăng liên tục 6 tháng.",
+              "level": 0,
+              "plain": "Thống kê chính xác bằng Python: Khu A đạt biên lợi nhuận gộp 64,5%; Khu B 57,5%; Khu C thấp nhất 36,8% và công nợ tăng liên tục 6 tháng."
+            },
+            {
+              "html": "<strong>Phát hiện điểm bất thường tự động:</strong> Ở tháng 10, Khu B tăng diện tích thuê (1.512 → 1.530 m²) nhưng doanh thu lại sụt mạnh (545 → 470 triệu) — đơn giá bình quân rơi bất thường. AI không đoán bừa mà gợi ý 3 giả thuyết cần kế toán kiểm tra (miễn tiền thuê, ghi nhận trễ hay lỗi nhập liệu).",
+              "level": 0,
+              "plain": "Phát hiện điểm bất thường tự động: Ở tháng 10, Khu B tăng diện tích thuê (1.512 → 1.530 m²) nhưng doanh thu lại sụt mạnh (545 → 470 triệu) — đơn giá bình quân rơi bất thường. AI không đoán bừa mà gợi ý 3 giả thuyết cần kế toán kiểm tra (miễn tiền thuê, ghi nhận trễ hay lỗi nhập liệu)."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<strong>Điều cần chú ý về năng lực AI này.</strong> Nếu hỏi LLM chay không chạy Python, AI rất dễ lướt qua điểm bất thường ở giữa bảng và tính sai % tăng trưởng.",
+          "plain": "Điều cần chú ý về năng lực AI này. Nếu hỏi LLM chay không chạy Python, AI rất dễ lướt qua điểm bất thường ở giữa bảng và tính sai % tăng trưởng.",
+          "callout": "apply"
+        },
+        {
+          "t": "details",
+          "title": "Tham khảo: câu lệnh & tệp mẫu của ví dụ",
+          "blocks": [
+            {
+              "t": "p",
+              "html": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):",
+              "plain": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):"
+            },
+            {
+              "t": "code",
+              "text": "Dùng Python phân tích file CSV đính kèm:\n1. Tính tổng doanh thu, biên lợi nhuận gộp (%) và xu hướng công nợ của từng khu vực qua 6 tháng.\n2. Kiểm tra tính nhất quán giữa diện tích thuê và doanh thu từng tháng; chỉ ra bất kỳ điểm bất thường nào và câu hỏi cần xác minh (không tự đoán nguyên nhân).\n3. Vẽ biểu đồ so sánh trực quan và xuất công thức Excel để tôi kiểm chứng."
+            },
+            {
+              "t": "p",
+              "html": "Tệp mẫu độc lập đi kèm ví dụ:",
+              "plain": "Tệp mẫu độc lập đi kèm ví dụ:"
+            },
+            {
+              "t": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "html": "<a href=\"/static/labs/exec/mau_du_lieu_van_hanh_6thang.csv\" download>mau_du_lieu_van_hanh_6thang.csv</a> – Buổi 3 · Bảng dữ liệu 6 tháng (có 1 điểm bất thường) để minh họa Code Interpreter / Python",
+                  "level": 0,
+                  "plain": "mau_du_lieu_van_hanh_6thang.csv – Buổi 3 · Bảng dữ liệu 6 tháng (có 1 điểm bất thường) để minh họa Code Interpreter / Python"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "Ví dụ minh họa: 3. Phân tích dữ liệu định tính – Biến nhận xét tự do thành thống kê hành động"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Đầu vào.</strong> 15 bình luận viết tự do của khách thuê văn phòng (mỗi người viết một kiểu, khen chê lẫn lộn).",
+          "plain": "Đầu vào. 15 bình luận viết tự do của khách thuê văn phòng (mỗi người viết một kiểu, khen chê lẫn lộn)."
+        },
+        {
+          "t": "p",
+          "html": "<strong>AI thực hiện.</strong> AI đọc toàn bộ nhận xét, tự gắn nhãn chủ đề, phân loại cảm xúc (Tích cực / Góp ý / Khẩn cấp), đếm tỷ lệ % và trích câu tiêu biểu cho từng nhóm.",
+          "plain": "AI thực hiện. AI đọc toàn bộ nhận xét, tự gắn nhãn chủ đề, phân loại cảm xúc (Tích cực / Góp ý / Khẩn cấp), đếm tỷ lệ % và trích câu tiêu biểu cho từng nhóm."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Kết quả minh họa từ AI:</strong>",
+          "plain": "Kết quả minh họa từ AI:"
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Nhóm chủ đề AI tự gom",
+                "plain": "Nhóm chủ đề AI tự gom"
+              },
+              {
+                "html": "Số phản hồi",
+                "plain": "Số phản hồi"
+              },
+              {
+                "html": "Đánh giá trung bình",
+                "plain": "Đánh giá trung bình"
+              },
+              {
+                "html": "Điểm nóng nổi bật",
+                "plain": "Điểm nóng nổi bật"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Thang máy &amp; Di chuyển giờ cao điểm</strong>",
+                "plain": "Thang máy &amp; Di chuyển giờ cao điểm"
+              },
+              {
+                "html": "3 (20%)",
+                "plain": "3 (20%)"
+              },
+              {
+                "html": "2,3 / 5",
+                "plain": "2,3 / 5"
+              },
+              {
+                "html": "Chờ lâu 8h15–8h45, 17h30; cảm biến cửa số 2",
+                "plain": "Chờ lâu 8h15–8h45, 17h30; cảm biến cửa số 2"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Điều hòa &amp; Thông khí</strong>",
+                "plain": "Điều hòa &amp; Thông khí"
+              },
+              {
+                "html": "4 (27%)",
+                "plain": "4 (27%)"
+              },
+              {
+                "html": "2,8 / 5",
+                "plain": "2,8 / 5"
+              },
+              {
+                "html": "Làm mát không đều buổi chiều; phòng họp chảy nước",
+                "plain": "Làm mát không đều buổi chiều; phòng họp chảy nước"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Bãi đỗ xe &amp; Hầm</strong>",
+                "plain": "Bãi đỗ xe &amp; Hầm"
+              },
+              {
+                "html": "3 (20%)",
+                "plain": "3 (20%)"
+              },
+              {
+                "html": "3,0 / 5",
+                "plain": "3,0 / 5"
+              },
+              {
+                "html": "Chật giờ sáng, thiếu chỗ ô tô khách họp",
+                "plain": "Chật giờ sáng, thiếu chỗ ô tô khách họp"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Dịch vụ Lễ tân / Kỹ thuật / An ninh</strong>",
+                "plain": "Dịch vụ Lễ tân / Kỹ thuật / An ninh"
+              },
+              {
+                "html": "5 (33%)",
+                "plain": "5 (33%)"
+              },
+              {
+                "html": "4,6 / 5",
+                "plain": "4,6 / 5"
+              },
+              {
+                "html": "Điểm mạnh lớn cần giữ vững",
+                "plain": "Điểm mạnh lớn cần giữ vững"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<strong>Điều cần chú ý về năng lực AI này.</strong> Đây là năng lực mà Excel truyền thống không làm được: biến hàng trăm dòng góp ý, email, đánh giá Google Maps thành bảng ưu tiên cải thiện trong 30 giây.",
+          "plain": "Điều cần chú ý về năng lực AI này. Đây là năng lực mà Excel truyền thống không làm được: biến hàng trăm dòng góp ý, email, đánh giá Google Maps thành bảng ưu tiên cải thiện trong 30 giây.",
+          "callout": "apply"
+        },
+        {
+          "t": "details",
+          "title": "Tham khảo: câu lệnh & tệp mẫu của ví dụ",
+          "blocks": [
+            {
+              "t": "p",
+              "html": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):",
+              "plain": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):"
+            },
+            {
+              "t": "code",
+              "text": "Đọc toàn bộ cột Nhan_xet_tu_do trong file CSV khảo sát đính kèm:\n1. Tự phân nhóm chủ đề (tối đa 5 nhóm), đếm số lượng và tỷ lệ % mỗi nhóm.\n2. Tính điểm hài lòng trung bình của từng nhóm (dùng Python).\n3. Với mỗi nhóm, trích 1 câu nguyên văn tiêu biểu và đề xuất 1 hành động ưu tiên ngắn gọn."
+            },
+            {
+              "t": "p",
+              "html": "Tệp mẫu độc lập đi kèm ví dụ:",
+              "plain": "Tệp mẫu độc lập đi kèm ví dụ:"
+            },
+            {
+              "t": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "html": "<a href=\"/static/labs/exec/mau_khao_sat_khach_thue.csv\" download>mau_khao_sat_khach_thue.csv</a> – Buổi 3 · 15 nhận xét tự do để minh họa AI phân tích dữ liệu định tính kết hợp định lượng",
+                  "level": 0,
+                  "plain": "mau_khao_sat_khach_thue.csv – Buổi 3 · 15 nhận xét tự do để minh họa AI phân tích dữ liệu định tính kết hợp định lượng"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "widget",
+          "name": "execlab",
+          "spec": {
+            "mode": "datademo"
+          },
+          "caption": "Minh họa tương tác: AI chạy Python phân tích bảng số liệu vs AI gom nhóm dữ liệu khảo sát định tính",
+          "plain": "Minh họa tương tác: AI chạy Python phân tích bảng số liệu vs AI gom nhóm dữ liệu khảo sát định tính"
+        },
+        {
+          "t": "h3",
+          "text": "Ví dụ minh họa 4: Scenario Modeling – AI dựng mô hình mô phỏng có thanh trượt"
+        },
+        {
+          "t": "p",
+          "html": "Thay vì hỏi AI <em>'Tôi có nên giảm giá thuê không?'</em> để nhận một câu trả lời chung chung, hãy yêu cầu AI tạo <strong>mô hình mô phỏng tham số</strong> để tự thử điểm hòa vốn doanh thu và thời gian hoàn vốn đầu tư:",
+          "plain": "Thay vì hỏi AI 'Tôi có nên giảm giá thuê không?' để nhận một câu trả lời chung chung, hãy yêu cầu AI tạo mô hình mô phỏng tham số để tự thử điểm hòa vốn doanh thu và thời gian hoàn vốn đầu tư:"
+        },
+        {
+          "t": "widget",
+          "name": "execlab",
+          "spec": {
+            "mode": "simulator"
+          },
+          "caption": "Mô hình mô phỏng tương tác do AI tạo ra: thử thay đổi giá, công suất và chi phí nâng cấp để thấy điểm hòa vốn tức thì",
+          "plain": "Mô hình mô phỏng tương tác do AI tạo ra: thử thay đổi giá, công suất và chi phí nâng cấp để thấy điểm hòa vốn tức thì"
+        }
+      ],
+      "id": "s2"
+    },
+    {
+      "title": "C. Giới hạn của dự báo & Nguyên tắc kiểm định",
+      "kind": "content",
+      "blocks": [
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>1. Garbage In, Garbage Out:</strong> Bảng dữ liệu thiếu chuẩn hóa hoặc lẫn điểm bất thường (như tháng 10 ở ví dụ 2) sẽ làm sai lệch mọi biểu đồ và dự báo.",
+              "level": 0,
+              "plain": "1. Garbage In, Garbage Out: Bảng dữ liệu thiếu chuẩn hóa hoặc lẫn điểm bất thường (như tháng 10 ở ví dụ 2) sẽ làm sai lệch mọi biểu đồ và dự báo."
+            },
+            {
+              "html": "<strong>2. Ngoại suy mù (Blind Extrapolation):</strong> Với chuỗi dữ liệu ngắn vài tháng, AI dễ kéo thẳng đường xu hướng mà bỏ qua yếu tố mùa vụ hoặc biến động thị trường bên ngoài.",
+              "level": 0,
+              "plain": "2. Ngoại suy mù (Blind Extrapolation): Với chuỗi dữ liệu ngắn vài tháng, AI dễ kéo thẳng đường xu hướng mà bỏ qua yếu tố mùa vụ hoặc biến động thị trường bên ngoài."
+            },
+            {
+              "html": "<strong>3. Nguyên tắc 3 kịch bản:</strong> Không bao giờ hỏi 1 con số dự báo duy nhất — luôn yêu cầu <strong>Thận trọng / Cơ sở / Lạc quan</strong> kèm danh sách giả định và công thức Excel kiểm chứng.",
+              "level": 0,
+              "plain": "3. Nguyên tắc 3 kịch bản: Không bao giờ hỏi 1 con số dự báo duy nhất — luôn yêu cầu Thận trọng / Cơ sở / Lạc quan kèm danh sách giả định và công thức Excel kiểm chứng."
+            }
+          ]
+        }
+      ],
+      "id": "s3"
+    },
+    {
+      "title": "D. Phiếu trải nghiệm 3 – AI Nghiên cứu, Phân tích & Mô phỏng",
+      "kind": "practice",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Nối các loại câu hỏi quản trị sang đúng công nghệ AI phù hợp và tự đề xuất 3 câu hỏi muốn thử nghiệm bằng Deep Research hoặc Python Sandbox.",
+          "plain": "Nối các loại câu hỏi quản trị sang đúng công nghệ AI phù hợp và tự đề xuất 3 câu hỏi muốn thử nghiệm bằng Deep Research hoặc Python Sandbox."
+        },
+        {
+          "t": "activity",
+          "id": "ex03-th3",
+          "title": "Phiếu trải nghiệm 3 – AI Nghiên cứu & Dữ liệu",
+          "inline": false
+        },
+        {
+          "t": "h3",
+          "text": "Gợi ý tổng hợp từ giảng viên",
+          "reveal": "ex03-th3"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Ba dấu hiệu dùng AI phân tích hiệu quả:</strong> (1) Thông tin thị trường bên ngoài → dùng <em>Deep Research</em> và kiểm link nguồn; (2) Số liệu bảng tính → dùng <em>Code Interpreter / Python</em> thay vì hỏi LLM chay; (3) Quyết định tài chính/kinh doanh → yêu cầu <em>mô hình mô phỏng 3 kịch bản</em> kèm giả định rõ ràng.",
+          "plain": "Ba dấu hiệu dùng AI phân tích hiệu quả: (1) Thông tin thị trường bên ngoài → dùng Deep Research và kiểm link nguồn; (2) Số liệu bảng tính → dùng Code Interpreter / Python thay vì hỏi LLM chay; (3) Quyết định tài chính/kinh doanh → yêu cầu mô hình mô phỏng 3 kịch bản kèm giả định rõ ràng.",
+          "reveal": "ex03-th3"
+        }
+      ],
+      "activity": "ex03-th3",
+      "id": "s4"
+    },
+    {
+      "title": "Tổng kết Buổi 3",
+      "kind": "content",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Buổi 3 cho thấy AI có thể vừa là <strong>trợ lý nghiên cứu đa nguồn</strong>, vừa là <strong>chuyên viên phân tích định lượng + định tính</strong>, vừa tạo được <strong>mô hình mô phỏng quyết định</strong>. Sang Buổi 4, ta giải bài toán lớn nhất của doanh nghiệp: <strong>làm sao để AI hiểu tri thức nội bộ mà vẫn an toàn, bảo mật dữ liệu?</strong>",
+          "plain": "Buổi 3 cho thấy AI có thể vừa là trợ lý nghiên cứu đa nguồn, vừa là chuyên viên phân tích định lượng + định tính, vừa tạo được mô hình mô phỏng quyết định. Sang Buổi 4, ta giải bài toán lớn nhất của doanh nghiệp: làm sao để AI hiểu tri thức nội bộ mà vẫn an toàn, bảo mật dữ liệu?",
+          "callout": "apply"
+        },
+        {
+          "t": "activity",
+          "id": "ex03-review",
+          "title": "Câu hỏi ôn tập Buổi 3",
+          "inline": false
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "title": "Ghi chú cho giảng viên",
+      "kind": "teacher",
+      "blocks": [
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Thời lượng",
+                "plain": "Thời lượng"
+              },
+              {
+                "html": "Nhịp triển khai Buổi 3 (180 phút)",
+                "plain": "Nhịp triển khai Buổi 3 (180 phút)"
+              }
+            ],
+            [
+              {
+                "html": "10 phút",
+                "plain": "10 phút"
+              },
+              {
+                "html": "Câu hỏi mở đầu & trao đổi trải nghiệm tìm kiếm/phân tích hiện tại.",
+                "plain": "Câu hỏi mở đầu & trao đổi trải nghiệm tìm kiếm/phân tích hiện tại."
+              }
+            ],
+            [
+              {
+                "html": "30 phút",
+                "plain": "30 phút"
+              },
+              {
+                "html": "Phần A: 4 cấp độ phân tích, phân biệt Deep Research vs Chat thường và LLM chay vs Python Sandbox.",
+                "plain": "Phần A: 4 cấp độ phân tích, phân biệt Deep Research vs Chat thường và LLM chay vs Python Sandbox."
+              }
+            ],
+            [
+              {
+                "html": "75 phút",
+                "plain": "75 phút"
+              },
+              {
+                "html": "Phần B: Demo trực tiếp 4 ví dụ độc lập (Deep Research thị trường; Python đọc CSV bắt lỗi tháng 10; AI phân tích 15 nhận xét khảo sát; thử thanh trượt Simulator).",
+                "plain": "Phần B: Demo trực tiếp 4 ví dụ độc lập (Deep Research thị trường; Python đọc CSV bắt lỗi tháng 10; AI phân tích 15 nhận xét khảo sát; thử thanh trượt Simulator)."
+              }
+            ],
+            [
+              {
+                "html": "15 phút",
+                "plain": "15 phút"
+              },
+              {
+                "html": "Phần C (giới hạn dự báo) & Kiểm tra nhanh 4 câu.",
+                "plain": "Phần C (giới hạn dự báo) & Kiểm tra nhanh 4 câu."
+              }
+            ],
+            [
+              {
+                "html": "50 phút",
+                "plain": "50 phút"
+              },
+              {
+                "html": "Phiếu trải nghiệm 3 & thảo luận các câu hỏi phân tích học viên muốn áp dụng.",
+                "plain": "Phiếu trải nghiệm 3 & thảo luận các câu hỏi phân tích học viên muốn áp dụng."
+              }
+            ]
+          ]
+        }
+      ],
+      "id": "s6"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ex03-opening",
+      "type": "open",
+      "scope": "student",
+      "title": "Câu hỏi mở đầu buổi học",
+      "intro": "Vài câu hỏi gợi mở để kết nối mảng năng lực AI của buổi học với góc nhìn điều hành của Anh/Chị.",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Khi cần tìm hiểu nhanh một thị trường mới, quy định pháp lý mới hoặc mặt bằng giá cạnh tranh, đội ngũ của Anh/Chị hiện thường mất bao lâu để tổng hợp?"
+        },
+        {
+          "id": "q2",
+          "text": "Khi đưa một bảng Excel số liệu hoặc hàng trăm phản hồi khách hàng cho AI, Anh/Chị kỳ vọng AI trả lời câu hỏi ở mức nào: thống kê quá khứ, tìm nguyên nhân hay mô phỏng kịch bản?"
+        }
       ]
-     }
     },
     {
-     "type": "table",
-     "key": "bang_kpi_toa_nha",
-     "label": "Tổng hợp KPI tháng 11/2026 theo từng tòa nhà (từ file CSV)",
-     "columns": [
-      {
-       "key": "toa",
-       "label": "Tòa nhà"
-      },
-      {
-       "key": "lap_day",
-       "label": "Tỷ lệ lấp đầy (%)"
-      },
-      {
-       "key": "doanh_thu",
-       "label": "Tổng doanh thu T11 (tr)"
-      },
-      {
-       "key": "loi_nhuan",
-       "label": "Lợi nhuận gộp vận hành (DT − CP, tr)"
-      },
-      {
-       "key": "cong_no",
-       "label": "Công nợ quá hạn (tr)"
-      },
-      {
-       "key": "uu_tien",
-       "label": "Mức ưu tiên xử lý",
-       "options": [
-        "Ưu tiên cao",
-        "Theo dõi",
-        "Ổn định"
-       ]
-      }
-     ],
-     "rows": [
-      {
-       "toa": "Tòa nhà A"
-      },
-      {
-       "toa": "Tòa nhà B"
-      },
-      {
-       "toa": "Tòa nhà C"
-      },
-      {
-       "toa": "Tòa nhà D"
-      }
-     ],
-     "min_rows": 3
+      "id": "ex03-check",
+      "type": "mcq",
+      "scope": "student",
+      "title": "Kiểm tra nhanh Buổi 3",
+      "intro": "4 câu về Deep Research, Code Interpreter (Python Sandbox), phân tích định tính và giới hạn dự báo bằng AI.",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Điểm khác biệt cốt lõi giữa chế độ Deep Research (Nghiên cứu chuyên sâu) và hỏi chatbot thông thường là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Deep Research chỉ trả lời bằng 1 câu ngắn"
+            },
+            {
+              "key": "B",
+              "text": "Deep Research tự chia nhỏ đề bài, chủ động tìm và đọc hàng chục nguồn web/báo cáo mới nhất rồi tổng hợp thành báo cáo có cấu trúc kèm link trích dẫn gốc"
+            },
+            {
+              "key": "C",
+              "text": "Deep Research không cần kết nối internet"
+            },
+            {
+              "key": "D",
+              "text": "Deep Research chỉ dùng để vẽ biểu đồ"
+            }
+          ],
+          "correct": "B",
+          "explain": "Deep Research đóng vai trợ lý nghiên cứu: tìm thông tin cập nhật đa nguồn và cung cấp đường dẫn gốc để lãnh đạo kiểm chứng."
+        },
+        {
+          "id": "q2",
+          "text": "Vì sao khi phân tích bảng số liệu CSV/Excel nhiều dòng, nên dùng AI có Code Interpreter (Python Sandbox) thay vì hỏi LLM chay?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vì hỏi LLM chay AI đọc số như chữ và cộng nhẩm theo xác suất nên dễ sai; còn Python Sandbox chạy mã tính toán thật nên chính xác 100% và vẽ được biểu đồ chuẩn"
+            },
+            {
+              "key": "B",
+              "text": "Vì Python Sandbox giúp đổi màu chữ đẹp hơn"
+            },
+            {
+              "key": "C",
+              "text": "Vì LLM chay không mở được trình duyệt"
+            },
+            {
+              "key": "D",
+              "text": "Hai cách cho độ chính xác toán học giống hệt nhau"
+            }
+          ],
+          "correct": "A",
+          "explain": "Kết hợp trí thông minh ngôn ngữ của AI với bộ máy tính toán chính xác của Python là chìa khóa để dùng AI phân tích dữ liệu tin cậy."
+        },
+        {
+          "id": "q3",
+          "text": "Thế mạnh đặc biệt của AI trong bài toán phân tích dữ liệu khảo sát khách hàng (nhận xét viết tự do) là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chỉ đếm được số ký tự trong mỗi câu trả lời"
+            },
+            {
+              "key": "B",
+              "text": "Đọc hàng trăm bình luận tự do, tự gom nhóm theo chủ đề (điều hòa, thang máy, bãi xe, dịch vụ), thống kê tần suất và trích dẫn ví dụ tiêu biểu"
+            },
+            {
+              "key": "C",
+              "text": "Tự động xóa các bình luận tiêu cực"
+            },
+            {
+              "key": "D",
+              "text": "Thay thế hoàn toàn việc khảo sát khách hàng"
+            }
+          ],
+          "correct": "B",
+          "explain": "AI bắc cầu giữa dữ liệu định tính (chữ viết tự do) và dữ liệu định lượng (tỷ lệ %, biểu đồ ưu tiên xử lý)."
+        },
+        {
+          "id": "q4",
+          "text": "Khi yêu cầu AI dự báo doanh thu hoặc tỷ lệ lấp đầy cho 6 tháng tới từ một bảng số liệu ngắn, cách sử dụng ĐÚNG nhất là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tin tuyệt đối vào một con số dự báo duy nhất AI đưa ra"
+            },
+            {
+              "key": "B",
+              "text": "Yêu cầu AI đưa ra 3 kịch bản (thận trọng – cơ sở – lạc quan) kèm rõ giả định, chỉ ra các yếu tố ngoài bảng dữ liệu AI không biết và thử kiểm chứng trên mô hình mô phỏng"
+            },
+            {
+              "key": "C",
+              "text": "Không cần kiểm tra xem dữ liệu đầu vào có điểm bất thường hay không"
+            },
+            {
+              "key": "D",
+              "text": "Càng ít dữ liệu thì AI dự báo càng chính xác"
+            }
+          ],
+          "correct": "B",
+          "explain": "AI không biết biến động ngoài dữ liệu (đối thủ mới, tính mùa vụ nếu chuỗi dữ liệu ngắn); 3 kịch bản + giả định rõ ràng giúp lãnh đạo ra quyết định chủ động."
+        }
+      ]
     },
     {
-     "type": "table",
-     "key": "bang_kich_ban",
-     "label": "So sánh 3 kịch bản khai thác diện tích trống Tòa nhà C (1.000 m², giá 350k/m², lấp đầy hiện tại 75%)",
-     "columns": [
-      {
-       "key": "kich_ban",
-       "label": "Kịch bản"
-      },
-      {
-       "key": "gia_moi",
-       "label": "Đơn giá mới (đ/m²)"
-      },
-      {
-       "key": "lap_day_kv",
-       "label": "Lấp đầy kỳ vọng (%)"
-      },
-      {
-       "key": "dt_moi",
-       "label": "Doanh thu/tháng (tr)"
-      },
-      {
-       "key": "hoa_von",
-       "label": "Lấp đầy hòa vốn / Ghi chú hoàn vốn"
-      }
-     ],
-     "rows": null,
-     "min_rows": 3,
-     "hint": "So sánh: (1) Giảm giá 10% lên 90%; (2) Giảm giá 5% lên 85%; (3) Cải tạo 600 tr giữ nguyên giá 350k kéo lên 90%."
+      "id": "ex03-th3",
+      "type": "practice",
+      "scope": "student",
+      "title": "Phiếu trải nghiệm 3 – AI Nghiên cứu, Phân tích & Mô phỏng",
+      "section": "s4",
+      "intro": "Phân biệt khi nào dùng Deep Research, Python Sandbox hay Mô phỏng kịch bản; thử đặt câu hỏi phân tích và nêu giới hạn dự báo cần lưu ý.",
+      "fields": [
+        {
+          "type": "board",
+          "key": "ban_do_phan_tich_ai",
+          "size": [
+            1680,
+            720
+          ],
+          "label": "Bản đồ chọn năng lực AI cho Nghiên cứu, Dữ liệu & Mô phỏng",
+          "hint": "Phân loại 3 kiểu câu hỏi quản trị sang đúng công nghệ AI (Deep Research, Code Interpreter / Python, Scenario Simulator) và chốt kiểm định giả định của lãnh đạo.",
+          "steps": [
+            "Ở cột ①, ghi 1 câu hỏi quản trị mẫu cho từng nhóm (thị trường bên ngoài, bảng số liệu nội bộ, phản hồi văn bản tự do).",
+            "Ở cột ②, chọn đúng công nghệ AI và ghi lý do không dùng 'hỏi LLM chay'.",
+            "Ở cột ③, ghi cách lãnh đạo kiểm tra giả định & nguồn dẫn, rồi nối dây hoàn chỉnh."
+          ],
+          "zones": [
+            {
+              "x": 20,
+              "y": 20,
+              "w": 480,
+              "h": 680,
+              "label": "① Loại câu hỏi cần phân tích",
+              "color": "blue",
+              "hint": "Thông tin bên ngoài · Bảng số · Phản hồi tự do"
+            },
+            {
+              "x": 530,
+              "y": 20,
+              "w": 600,
+              "h": 680,
+              "label": "② Công nghệ AI phân tích tương ứng",
+              "color": "teal",
+              "hint": "Deep Research · Python Sandbox · Scenario Model"
+            },
+            {
+              "x": 1160,
+              "y": 20,
+              "w": 500,
+              "h": 680,
+              "label": "③ Thẩm định của lãnh đạo",
+              "color": "green",
+              "hint": "Kiểm nguồn, kiểm công thức & 3 kịch bản"
+            }
+          ],
+          "kinds": [
+            {
+              "kind": "ask",
+              "label": "Nhóm câu hỏi",
+              "color": "blue",
+              "icon": "❓",
+              "add": false,
+              "hint": "Ví dụ câu hỏi quản trị cần trả lời"
+            },
+            {
+              "kind": "tech",
+              "label": "Công nghệ AI",
+              "color": "teal",
+              "icon": "📊",
+              "add": false,
+              "options": [
+                "Deep Research (Đa nguồn Web)",
+                "Code Interpreter (Python Sandbox)",
+                "Scenario Modeling (Mô phỏng)"
+              ],
+              "optionLabel": "Chọn công nghệ…",
+              "tones": {
+                "Deep Research (Đa nguồn Web)": "info",
+                "Code Interpreter (Python Sandbox)": "ok",
+                "Scenario Modeling (Mô phỏng)": "warn"
+              },
+              "props": [
+                {
+                  "key": "ly_do",
+                  "label": "Vì sao vượt trội LLM chay",
+                  "placeholder": "VD: Tính đúng 100%, có link nguồn thật"
+                }
+              ],
+              "hint": "AI làm gì và tạo ra sản phẩm nào?"
+            },
+            {
+              "kind": "chk",
+              "label": "Thẩm định lãnh đạo",
+              "color": "green",
+              "icon": "🧭",
+              "add": false,
+              "hint": "Giả định và giới hạn nào cần chất vấn trước khi quyết định?"
+            },
+            {
+              "kind": "note",
+              "label": "Ghi chú",
+              "color": "slate",
+              "icon": "📝",
+              "add": true,
+              "hint": "Ý tưởng hoặc câu hỏi cần trao đổi thêm…"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "q_market",
+              "kind": "ask",
+              "x": 42,
+              "y": 70,
+              "locked": true,
+              "title": "1. Khảo sát thị trường, giá thuê khu vực, quy định mới"
+            },
+            {
+              "id": "q_data",
+              "kind": "ask",
+              "x": 42,
+              "y": 280,
+              "locked": true,
+              "title": "2. Bảng số liệu nhiều tháng cần tìm bất thường & biểu đồ"
+            },
+            {
+              "id": "q_qual",
+              "kind": "ask",
+              "x": 42,
+              "y": 490,
+              "locked": true,
+              "title": "3. Khảo sát tự do của khách & thử kịch bản giá/đầu tư"
+            },
+            {
+              "id": "c_research",
+              "kind": "tech",
+              "x": 554,
+              "y": 70,
+              "locked": true,
+              "title": "Nghiên cứu tự động nhiều nguồn có trích dẫn link"
+            },
+            {
+              "id": "c_python",
+              "kind": "tech",
+              "x": 554,
+              "y": 280,
+              "locked": true,
+              "title": "Chạy mã Python đọc CSV, tính toán & vẽ biểu đồ"
+            },
+            {
+              "id": "c_sim",
+              "kind": "tech",
+              "x": 554,
+              "y": 490,
+              "locked": true,
+              "title": "Gom chủ đề định tính & dựng mô hình thanh trượt kịch bản"
+            },
+            {
+              "id": "d_human",
+              "kind": "chk",
+              "x": 1184,
+              "y": 260,
+              "locked": true,
+              "title": "Kiểm tra ngày nguồn dẫn, công thức Excel & yêu cầu 3 kịch bản"
+            }
+          ],
+          "links": [
+            {
+              "a": "ask",
+              "b": "tech",
+              "fields": [
+                {
+                  "key": "dau_ra",
+                  "label": "Đầu ra cần có",
+                  "placeholder": "VD: Báo cáo kèm link / Biểu đồ + điểm hòa vốn"
+                }
+              ]
+            },
+            {
+              "a": "tech",
+              "b": "chk",
+              "fields": [
+                {
+                  "key": "gia_dinh",
+                  "label": "Điểm cần kiểm định",
+                  "placeholder": "VD: Giả định chi phí ẩn, mùa vụ, độ tin cậy nguồn"
+                }
+              ]
+            }
+          ],
+          "goals": [
+            {
+              "type": "tagged",
+              "kind": "tech",
+              "text": "Chọn đúng công nghệ AI cho cả 3 khối ở cột ②"
+            },
+            {
+              "type": "filled",
+              "kind": [
+                "ask",
+                "tech",
+                "chk"
+              ],
+              "text": "Điền nội dung cho cả 7 thẻ"
+            },
+            {
+              "type": "each",
+              "kind": "ask",
+              "to": [
+                "tech"
+              ],
+              "text": "Nối mỗi nhóm câu hỏi sang đúng công nghệ AI"
+            },
+            {
+              "type": "each",
+              "kind": "tech",
+              "to": [
+                "chk"
+              ],
+              "text": "Nối cả 3 công nghệ AI sang bước thẩm định của lãnh đạo"
+            }
+          ],
+          "summary": {
+            "type": "cards",
+            "kind": [
+              "ask",
+              "tech",
+              "chk"
+            ],
+            "title": "Bản đồ AI Nghiên cứu, Dữ liệu & Mô phỏng (Buổi 3)",
+            "cols": [
+              {
+                "key": "title",
+                "label": "Khối"
+              },
+              {
+                "key": "tag",
+                "label": "Công nghệ"
+              },
+              {
+                "key": "ly_do",
+                "label": "Lợi thế"
+              },
+              {
+                "key": "text",
+                "label": "Nội dung"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "key": "bang_cau_hoi_phan_tich",
+          "label": "3 câu hỏi thực tế Anh/Chị muốn thử giao cho AI Nghiên cứu / Phân tích",
+          "columns": [
+            {
+              "key": "cau_hoi",
+              "label": "Câu hỏi quản trị muốn AI trả lời"
+            },
+            {
+              "key": "cap_do",
+              "label": "Cấp độ phân tích",
+              "options": [
+                "Descriptive (Mô tả)",
+                "Diagnostic (Chẩn đoán)",
+                "Predictive (Dự báo)",
+                "Prescriptive (Khuyến nghị)"
+              ]
+            },
+            {
+              "key": "cong_nghe",
+              "label": "Năng lực AI phù hợp",
+              "options": [
+                "Deep Research",
+                "Code Interpreter (Python)",
+                "Phân tích định tính",
+                "Scenario Simulator"
+              ]
+            },
+            {
+              "key": "can_kiem",
+              "label": "Nguồn / Giả định cần kiểm chứng"
+            }
+          ],
+          "rows": null,
+          "min_rows": 3,
+          "hint": "VD: khảo sát mặt bằng giá thuê khu vực mới; tìm nguyên nhân chi phí vận hành tăng; gom nhóm phàn nàn khách thuê."
+        },
+        {
+          "type": "textarea",
+          "key": "gioi_han_du_bao",
+          "label": "Theo Anh/Chị, vì sao lãnh đạo không nên chỉ hỏi AI 'Tôi có nên giảm giá thuê 10% không?' mà nên yêu cầu AI dựng mô hình kịch bản?",
+          "hint": "Gợi ý: so sánh giữa lời khuyên chung chung bằng văn bản vs mô hình có biến số, điểm hòa vốn và chi phí ẩn."
+        }
+      ]
     },
     {
-     "type": "textarea",
-     "key": "quyet_dinh_ceo",
-     "label": "Khuyến nghị quyết định cuối cùng của Giám đốc cho Tòa nhà C (tối đa 6 dòng)",
-     "hint": "Nêu rõ chọn phương án nào, điều kiện kiểm soát kèm theo và mốc rà soát sau 60 ngày."
+      "id": "ex03-review",
+      "type": "open",
+      "scope": "student",
+      "title": "Câu hỏi ôn tập",
+      "intro": "Câu hỏi đúc kết theo góc nhìn lãnh đạo về bản chất và năng lực AI. Phần gợi ý hiện ra khi giảng viên công bố.",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Nêu 4 cấp độ phân tích dữ liệu (Descriptive, Diagnostic, Predictive, Prescriptive) và cách AI hỗ trợ ở từng cấp độ.",
+          "answer": "Descriptive: tự tổng hợp KPI, vẽ biểu đồ; Diagnostic: phát hiện điểm bất thường, phân tích Pareto nguyên nhân; Predictive: xây 3 kịch bản xu hướng kèm giả định; Prescriptive: dựng mô hình mô phỏng so sánh phương án và điểm hòa vốn."
+        },
+        {
+          "id": "q2",
+          "text": "Phân biệt sự khác nhau về cơ chế và độ tin cậy giữa 'hỏi LLM chay' và 'AI nối Code Interpreter (Python Sandbox)'.",
+          "answer": "Hỏi LLM chay dựa vào dự đoán token nên dễ cộng nhầm hoặc sai tỷ lệ %. Python Sandbox cho phép AI tự viết và thực thi mã Python thật trong hộp cát bảo mật để tính toán chính xác tuyệt đối, sau đó AI mới diễn giải kết quả."
+        },
+        {
+          "id": "q3",
+          "text": "Nêu 3 giới hạn lớn nhất khi dùng AI để nghiên cứu thị trường và dự báo.",
+          "answer": "(1) Nguồn web trong Deep Research có thể cũ hoặc thiếu kiểm chứng nên phải mở link gốc; (2) Dữ liệu quá ngắn hoặc có điểm bất thường làm méo đường xu hướng; (3) AI không biết các yếu tố bên ngoài bảng dữ liệu (đối thủ mới, thay đổi chính sách, khách lớn thu hẹp)."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "ex03-review",
-   "type": "open",
-   "scope": "student",
-   "title": "Câu hỏi ôn tập",
-   "intro": "Tự trả lời từng câu bằng ngôn ngữ quản trị của bạn. Gợi ý đáp án hiện ra khi giảng viên công bố.",
-   "questions": [
-    {
-     "id": "q1",
-     "text": "Trình bày ngắn gọn 4 cấp độ phân tích dữ liệu và lấy ví dụ cho mỗi cấp độ trong hoạt động cho thuê văn phòng.",
-     "answer": "Descriptive: Tòa C lấp đầy 74%, công nợ 85 tr; Diagnostic: do trần cũ, giá chưa cạnh tranh và 2 khách lớn chậm trả; Predictive: có 5 HĐ sắp hết hạn trong 30 ngày nguy cơ giảm lấp đầy xuống <65%; Prescriptive: ưu tiên cải tạo Tầng 5 + chính sách giữ khách tái ký chọn lọc thay vì giảm giá đại trà."
-    },
-    {
-     "id": "q2",
-     "text": "Vì sao nên yêu cầu AI xây dựng công cụ mô phỏng có biến số (Excel/Web tương tác) thay vì chỉ hỏi AI 'Tôi có nên giảm giá 10% không?'?",
-     "answer": "Vì câu trả lời văn bản chỉ mang tính định tính; mô hình có tham số cho phép Giám đốc tự thay đổi mức giảm giá, tỷ lệ lấp đầy kỳ vọng và chi phí cải tạo để nhìn thấy ngay điểm hòa vốn và rủi ro định lượng."
-    }
-   ]
-  }
- ]
+  ]
 }

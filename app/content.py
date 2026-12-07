@@ -15,8 +15,8 @@ COURSES = {
     "atdl": {"title": "An toàn ứng dụng & Dữ liệu", "subtitle": "dành cho cán bộ vận hành", "dir": CONTENT_DIR},
     "ai-agent": {"title": "AI Agent – Nhân sự ảo cho doanh nghiệp", "subtitle": "từ kiến trúc đến đội hình Multi-Agent",
                  "dir": CONTENT_DIR / "ai_agent"},
-    "ai-exec": {"title": "AI for Executives – Quản trị cho thuê văn phòng",
-                "subtitle": "bóc tách tài liệu, kiểm soát, phân tích & tự động hóa",
+    "ai-exec": {"title": "AI for Executives – Bản chất & Năng lực ứng dụng AI",
+                "subtitle": "hiểu AI, đa phương thức, phân tích, RAG, Agent & chiến lược",
                 "dir": CONTENT_DIR / "ai_exec"},
 }
 

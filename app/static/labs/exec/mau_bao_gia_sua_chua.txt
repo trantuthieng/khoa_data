@@ -1,0 +1,17 @@
+# MẪU BÁO GIÁ BẢO TRÌ ĐIỀU HÒA (MINH HỌA BUỔI 2 – BÓC TÁCH & KIỂM SỐ HỌC)
+Đơn vị báo giá: Công ty Kỹ thuật Lạnh Mẫu (Giả lập) | Ngày: 05/11/2026
+
+STT | Hạng mục công việc                          | ĐVT  | KL | Đơn giá (đ) | Thành tiền (đ)
+----|---------------------------------------------|------|----|-------------|---------------
+1   | Vệ sinh dàn lạnh FCU khu vực văn phòng      | máy  | 24 |     450.000 |     10.800.000
+2   | Kiểm tra áp suất gas và bổ sung gas R410A   | gói  |  1 |   8.500.000 |      8.500.000
+3   | Vệ sinh, cân chỉnh cụm AHU trung tâm        | máy  | 12 |   1.800.000 |     25.600.000
+4   | Thay lọc gió thô và khử khuẩn đường ống     | bộ   | 12 |     650.000 |      7.800.000
+5   | Kiểm tra tủ điện điều khiển & chạy thử tải  | gói  |  1 |   4.500.000 |      4.500.000
+----------------------------------------------------------------------------------------------
+TỔNG CỘNG (CHƯA BAO GỒM VAT):                                                       57.200.000 đ
+
+Ghi chú ở cuối trang:
+- Đơn giá trên chưa bao gồm thuế VAT 10%.
+- Chưa bao gồm vật tư linh kiện thay thế nếu phát hiện hư hỏng khi tháo máy.
+- Thời gian bảo hành vệ sinh: 03 tháng; thi công ngoài giờ hành chính cộng thêm 15% nhân công.

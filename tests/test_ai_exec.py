@@ -1,5 +1,6 @@
 """Kiểm tra khóa học AI for Executives (ai-exec): danh mục khóa, phân lập lớp học,
-file luyện tập tải được, đáp án giảng viên khớp schema & board, ẩn/hiện gợi ý và chấm điểm tự động.
+tệp mẫu độc lập tải được, đáp án giảng viên khớp schema & board, ẩn/hiện gợi ý,
+4 chế độ ExecLab AI-centric và không còn cốt truyện dự án đơn lẻ cũ.
 """
 import os
 import re
@@ -37,9 +38,10 @@ class AiExecCourse(unittest.TestCase):
         self.assertIn('ai-exec', courses)
         self.assertEqual([m['no'] for m in courses['ai-exec']['modules']], [0, 1, 2, 3, 4, 5, 6])
         self.assertIn('AI for Executives', courses['ai-exec']['title'])
+        self.assertIn('AI', courses['ai-exec']['title'])
 
     def test_exec_class_lifecycle_and_isolation(self):
-        room = self.post('/api/t/classes', {'name': 'AI Giám đốc – An Phát', 'course': 'ai-exec'}).json()
+        room = self.post('/api/t/classes', {'name': 'AI Giám đốc – Khóa 01', 'course': 'ai-exec'}).json()
         cid = room['id']
         self.assertEqual(room['course'], 'ai-exec')
 
@@ -55,7 +57,7 @@ class AiExecCourse(unittest.TestCase):
         self.assertEqual(self.post(f'/api/t/classes/{cid}/activities/ai01-th1', {'status': 'open'}).status_code, 404)
         self.assertEqual(self.post(f'/api/t/classes/{cid}/activities/m01-th1', {'status': 'open'}).status_code, 404)
 
-        # Chuyển sang Buổi 2 (Bóc tách & Kiểm soát), mở toàn bộ, nộp bài ex02-th2 và kiểm tra cổng công bố đáp án
+        # Chuyển sang Buổi 2 (AI Đa phương thức), mở toàn bộ, nộp bài ex02-th2 và kiểm tra cổng công bố đáp án
         self.client.patch(f'/api/t/classes/{cid}', json={'active_module': 2}, headers=self.headers).raise_for_status()
         self.post(f'/api/t/classes/{cid}/view', {'module': 2, 'unlocked': 99}).raise_for_status()
         self.post(f'/api/t/classes/{cid}/activities/ex02-th2', {'status': 'open'}).raise_for_status()
@@ -65,7 +67,7 @@ class AiExecCourse(unittest.TestCase):
         self.assertEqual(act['fields'][1]['type'], 'table')
         r = self.client.post(
             '/api/s/activity/ex02-th2',
-            json={'payload': {'fields': {'cau_hoi_lam_ro': 'Yêu cầu Minh Quân sửa lỗi nhân dòng 4 dư 10 triệu'}}},
+            json={'payload': {'fields': {'nguyen_tac_kiem_soat': 'AI bóc tách, Excel kiểm số học, người mở đúng trang gốc để duyệt'}}},
             headers=auth,
         )
         self.assertEqual(r.status_code, 200)
@@ -78,12 +80,12 @@ class AiExecCourse(unittest.TestCase):
         self.post(f'/api/t/classes/{cid}/activities/ex02-th2', {'status': 'revealed'}).raise_for_status()
         self.assertTrue(has_reveal())
 
-        # Trắc nghiệm tự chấm Buổi 2
+        # Trắc nghiệm tự chấm Buổi 2 (đáp án đúng: B, B, B, A)
         self.post(f'/api/t/classes/{cid}/activities/ex02-check', {'status': 'open'}).raise_for_status()
         r = self.client.post(
             '/api/s/activity/ex02-check',
             headers=auth,
-            json={'payload': {'answers': {'q1': 'C', 'q2': 'B', 'q3': 'B', 'q4': 'C'}}},
+            json={'payload': {'answers': {'q1': 'B', 'q2': 'B', 'q3': 'B', 'q4': 'A'}}},
         ).json()
         self.assertEqual(r['response']['version'], 1)
         res = self.client.get(f'/api/t/classes/{cid}/activities/ex02-check/results').json()
@@ -113,14 +115,22 @@ class AiExecCourse(unittest.TestCase):
             ans_board = ans_fields[board_field['key']]
             self.assertEqual({n['id'] for n in ans_board['nodes']}, {n['id'] for n in board_field['nodes']}, aid)
 
-        # Mọi link file tải về trong tất cả 7 module đều trả 200 OK
+        # Mọi link file tải về trong tất cả 7 module đều trả 200 OK (11 tệp mẫu độc lập)
         raw = str(mods)
         links = set(re.findall(r'/static/labs/exec/[^"\'<> ]+', raw))
         self.assertEqual(len(links), 11)
         for url in links:
             self.assertEqual(self.client.get(url).status_code, 200, url)
 
-        # Kiểm tra 4 chế độ ExecLab widget được gắn đủ trong giáo trình và execlab.js được nạp trên cả 2 trang
+        # Khóa mới tập trung vào AI, không còn cốt truyện dự án đơn lẻ cũ
+        for legacy in ('An Phát Office', 'Minh Quân', 'Hưng Thịnh', 'C-501', 'AP-CS-2026-01'):
+            self.assertNotIn(legacy, raw, legacy)
+
+        # Đảm bảo 6 mảng năng lực AI cốt lõi đều có mặt
+        for pillar in ('Multimodal', 'Deep Research', 'Python Sandbox', 'RAG', 'MCP', 'Vibe Coding', 'Claude Code'):
+            self.assertIn(pillar, raw, pillar)
+
+        # Kiểm tra 4 chế độ ExecLab widget mới được gắn đủ trong giáo trình và execlab.js được nạp trên cả 2 trang
         modes = {
             b['spec']['mode']
             for m in mods.values()
@@ -128,7 +138,7 @@ class AiExecCourse(unittest.TestCase):
             for b in s['blocks']
             if b.get('t') == 'widget' and b.get('name') == 'execlab'
         }
-        self.assertEqual(modes, {'bidlevel', 'dashboard', 'simulator', 'miniapp'})
+        self.assertEqual(modes, {'modelpicker', 'datademo', 'simulator', 'miniapp'})
         self.assertEqual(self.client.get('/static/execlab.js').status_code, 200)
         for page in ('learn.html', 'teacher.html'):
             self.assertIn('/static/execlab.js', Path(f'app/static/{page}').read_text(encoding='utf-8'))

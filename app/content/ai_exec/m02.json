@@ -1,1349 +1,1491 @@
 {
- "no": 2,
- "title": "Buổi 2 – Bóc tách tài liệu & Kiểm soát công việc",
- "short": "Bóc tách & Kiểm soát",
- "sections": [
-  {
-   "title": "Mở đầu & Tư duy kiểm soát của Giám đốc",
-   "kind": "content",
-   "blocks": [
+  "no": 2,
+  "title": "Buổi 2 – AI Đọc hiểu, Đa phương thức & Sáng tạo nội dung",
+  "short": "Đa phương thức & Sáng tạo",
+  "sections": [
     {
-     "t": "p",
-     "html": "<strong>Phân bổ thời gian:</strong> 30% lý thuyết (54 phút) | 70% thực hành (126 phút).",
-     "plain": "Phân bổ thời gian: 30% lý thuyết (54 phút) | 70% thực hành (126 phút)."
-    },
-    {
-     "t": "quote",
-     "html": "<strong>Tư duy trọng tâm:</strong> Giám đốc không cần AI làm thay tất cả công việc của nhân viên, mà cần AI giúp <strong>bóc tách nhanh dữ liệu từ các hồ sơ phức tạp</strong> (báo giá công trình, hồ sơ đấu thầu, hợp đồng) và <strong>kiểm tra công việc có hệ thống</strong>, hạn chế bỏ sót rủi ro.",
-     "plain": "Tư duy trọng tâm: Giám đốc không cần AI làm thay tất cả công việc của nhân viên, mà cần AI giúp bóc tách nhanh dữ liệu từ các hồ sơ phức tạp (báo giá công trình, hồ sơ đấu thầu, hợp đồng) và kiểm tra công việc có hệ thống, hạn chế bỏ sót rủi ro."
-    },
-    {
-     "t": "activity",
-     "id": "ex02-opening",
-     "title": "Câu hỏi mở đầu buổi học",
-     "inline": true,
-     "questions": [
-      "Khi nhận 3 bảng báo giá cải tạo/bảo trì từ 3 nhà thầu khác nhau (PDF, Excel khác mẫu), bạn thường mất bao lâu để so sánh và hay lo bỏ sót điều gì nhất?",
-      "Nếu nhân viên trình một bản hợp đồng thuê mà khách hàng đã sửa vài chi tiết nhỏ bên trong, hiện nay bạn kiểm tra bằng cách nào?"
-     ]
-    }
-   ],
-   "id": "s0"
-  },
-  {
-   "title": "A. Lý thuyết – Bóc tách tài liệu (BOQ/Thầu) & Kiểm soát 2 lớp",
-   "kind": "content",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "Trong doanh nghiệp cho thuê văn phòng, tài liệu rủi ro nhất không phải là email mà là <strong>báo giá thi công cải tạo/fit-out, bảo trì hệ thống MEP, hồ sơ đấu thầu và hợp đồng thuê</strong> — thường ở dạng PDF, ảnh scan hoặc Excel mỗi nhà thầu một kiểu.",
-     "plain": "Trong doanh nghiệp cho thuê văn phòng, tài liệu rủi ro nhất không phải là email mà là báo giá thi công cải tạo/fit-out, bảo trì hệ thống MEP, hồ sơ đấu thầu và hợp đồng thuê — thường ở dạng PDF, ảnh scan hoặc Excel mỗi nhà thầu một kiểu."
-    },
-    {
-     "t": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "<strong>Phân biệt 3 vai trò của AI:</strong> <em>Generator</em> (tạo nội dung mới) · <em>Extractor</em> (bóc tách dữ liệu có cấu trúc ra bảng chuẩn) · <em>Reviewer</em> (kiểm tra, phản biện, tìm mâu thuẫn).",
-       "level": 0,
-       "plain": "Phân biệt 3 vai trò của AI: Generator (tạo nội dung mới) · Extractor (bóc tách dữ liệu có cấu trúc ra bảng chuẩn) · Reviewer (kiểm tra, phản biện, tìm mâu thuẫn)."
-      },
-      {
-       "html": "<strong>Kỹ thuật Structured Extraction:</strong> Ép AI xuất bảng/CSV theo đúng danh sách cột cố định kèm cột <code>Trang/Dòng nguồn</code> để đối chiếu.",
-       "level": 0,
-       "plain": "Kỹ thuật Structured Extraction: Ép AI xuất bảng/CSV theo đúng danh sách cột cố định kèm cột Trang/Dòng nguồn để đối chiếu."
-      },
-      {
-       "html": "<strong>Kỹ thuật kiểm tra chéo (Cross-check):</strong> Dùng AI 1 (VD ChatGPT) bóc tách và kiểm tra lần đầu, dùng AI 2 (VD Claude) phản biện độc lập để phát hiện điểm mù.",
-       "level": 0,
-       "plain": "Kỹ thuật kiểm tra chéo (Cross-check): Dùng AI 1 (VD ChatGPT) bóc tách và kiểm tra lần đầu, dùng AI 2 (VD Claude) phản biện độc lập để phát hiện điểm mù."
-      },
-      {
-       "html": "<strong>Xây dựng bộ tiêu chí đánh giá (Rubric):</strong> Không hỏi chung chung 'xem hộ có ổn không' mà chấm theo từng điều khoản bắt buộc của công ty/HSMT.",
-       "level": 0,
-       "plain": "Xây dựng bộ tiêu chí đánh giá (Rubric): Không hỏi chung chung 'xem hộ có ổn không' mà chấm theo từng điều khoản bắt buộc của công ty/HSMT."
-      },
-      {
-       "html": "<strong>Human-in-the-loop:</strong> AI phát hiện và trích dẫn trang/dòng gốc; Giám đốc xác minh trực tiếp rồi mới yêu cầu giải trình hoặc phê duyệt.",
-       "level": 0,
-       "plain": "Human-in-the-loop: AI phát hiện và trích dẫn trang/dòng gốc; Giám đốc xác minh trực tiếp rồi mới yêu cầu giải trình hoặc phê duyệt."
-      }
-     ]
-    },
-    {
-     "t": "h3",
-     "text": "Hiểu sâu cơ chế AI khi bóc tách hồ sơ dài (PDF, ảnh chụp, BOQ)"
-    },
-    {
-     "t": "table",
-     "rows": [
-      [
-       {
-        "html": "Khía cạnh kỹ thuật",
-        "plain": "Khía cạnh kỹ thuật"
-       },
-       {
-        "html": "AI xử lý ra sao?",
-        "plain": "AI xử lý ra sao?"
-       },
-       {
-        "html": "Áp dụng ngay khi bóc tách báo giá / hồ sơ thầu",
-        "plain": "Áp dụng ngay khi bóc tách báo giá / hồ sơ thầu"
-       }
-      ],
-      [
-       {
-        "html": "<strong>PDF có lớp chữ vs PDF scan/ảnh</strong>",
-        "plain": "PDF có lớp chữ vs PDF scan/ảnh"
-       },
-       {
-        "html": "PDF xuất từ Word/Excel có sẵn văn bản số; PDF scan đóng dấu là ảnh chụp nên AI phải chạy nhận dạng chữ (<em>Multimodal OCR</em>), dễ đọc nhầm số <code>6/8</code> hoặc lệch cột.",
-        "plain": "PDF xuất từ Word/Excel có sẵn văn bản số; PDF scan đóng dấu là ảnh chụp nên AI phải chạy nhận dạng chữ (Multimodal OCR), dễ đọc nhầm số 6/8 hoặc lệch cột."
-       },
-       {
-        "html": "Với báo giá scan mờ, luôn kiểm tra lại cột <em>Khối lượng</em> và <em>Đơn giá</em> bằng cách đối chiếu tổng cộng trên Excel.",
-        "plain": "Với báo giá scan mờ, luôn kiểm tra lại cột Khối lượng và Đơn giá bằng cách đối chiếu tổng cộng trên Excel."
-       }
-      ],
-      [
-       {
-        "html": "<strong>Structured Output &amp; Temperature thấp</strong>",
-        "plain": "Structured Output &amp; Temperature thấp"
-       },
-       {
-        "html": "Ép đầu ra thành bảng CSV/JSON cố định ở mức <code>Temperature ≈ 0–0,1</code> giúp AI không thêm bớt chữ và trích đúng trường.",
-        "plain": "Ép đầu ra thành bảng CSV/JSON cố định ở mức Temperature ≈ 0–0,1 giúp AI không thêm bớt chữ và trích đúng trường."
-       },
-       {
-        "html": "Yêu cầu giữ nguyên <code>STT gốc</code> của nhà thầu để phát hiện ngay nếu AI nhảy cóc dòng.",
-        "plain": "Yêu cầu giữ nguyên STT gốc của nhà thầu để phát hiện ngay nếu AI nhảy cóc dòng."
-       }
-      ],
-      [
-       {
-        "html": "<strong>Kết nối Code Interpreter (Python)</strong>",
-        "plain": "Kết nối Code Interpreter (Python)"
-       },
-       {
-        "html": "Khi bảng BOQ dài 100–500 dòng, AI có thể tự viết đoạn mã Python trích xuất từng dòng và chạy phép kiểm tra <code>KL × Đơn giá == Thành tiền</code>.",
-        "plain": "Khi bảng BOQ dài 100–500 dòng, AI có thể tự viết đoạn mã Python trích xuất từng dòng và chạy phép kiểm tra KL × Đơn giá == Thành tiền."
-       },
-       {
-        "html": "Kết hợp <strong>Tầng 1 (Chat UI) + Tầng 4 (Python Sandbox)</strong> bắt chính xác lỗi nhân dòng #4 của Minh Quân (dư 10 triệu).",
-        "plain": "Kết hợp Tầng 1 (Chat UI) + Tầng 4 (Python Sandbox) bắt chính xác lỗi nhân dòng #4 của Minh Quân (dư 10 triệu)."
-       }
-      ],
-      [
-       {
-        "html": "<strong>Chống Lost in the Middle</strong>",
-        "plain": "Chống Lost in the Middle"
-       },
-       {
-        "html": "Đưa cả bộ HSMT 40 trang + 3 báo giá cùng lúc khiến AI dễ bỏ sót điều kiện phạt ở trang giữa.",
-        "plain": "Đưa cả bộ HSMT 40 trang + 3 báo giá cùng lúc khiến AI dễ bỏ sót điều kiện phạt ở trang giữa."
-       },
-       {
-        "html": "Tách thành 2 bước: Bước 1 bóc tách từng nhà thầu riêng; Bước 2 ghép 2 bảng chuẩn rồi mới đối chiếu ngang (Bid Leveling).",
-        "plain": "Tách thành 2 bước: Bước 1 bóc tách từng nhà thầu riêng; Bước 2 ghép 2 bảng chuẩn rồi mới đối chiếu ngang (Bid Leveling)."
-       }
-      ]
-     ]
-    },
-    {
-     "t": "figure",
-     "html": "<svg class=\"dg\" viewBox=\"0 0 720 206\" role=\"img\" aria-label=\"Ba rủi ro khi bóc tách bảng khối lượng BOQ bằng AI và cách kiểm soát\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-boq-risk-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-boq-risk-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-boq-risk-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-boq-risk-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-boq-risk-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"10\" y=\"10\" width=\"224\" height=\"54\" rx=\"8\" class=\"r-bad\"/><text x=\"122.0\" y=\"33.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\">1. Sót / gộp dòng</text><text x=\"122.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\">Bảng &gt; 50 dòng bị AI rút gọn</text><line x1=\"122\" y1=\"64\" x2=\"122\" y2=\"92\" class=\"l-brand\" marker-end=\"url(#ex-boq-risk-brand)\"/><rect x=\"10\" y=\"94\" width=\"224\" height=\"56\" rx=\"8\" class=\"r-ok\"/><text x=\"122.0\" y=\"110.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Cách kiểm soát</text><text x=\"122.0\" y=\"126.2\" font-size=\"10.5\" text-anchor=\"middle\">Ép đánh số STT gốc</text><text x=\"122.0\" y=\"142.0\" font-size=\"10.5\" text-anchor=\"middle\">Dùng Python trích xuất</text><rect x=\"248\" y=\"10\" width=\"224\" height=\"54\" rx=\"8\" class=\"r-acc\"/><text x=\"360.0\" y=\"33.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\">2. Lệch cột PDF</text><text x=\"360.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\">Ô gộp / scan mờ sai ĐVT, KL</text><line x1=\"360\" y1=\"64\" x2=\"360\" y2=\"92\" class=\"l-brand\" marker-end=\"url(#ex-boq-risk-brand)\"/><rect x=\"248\" y=\"94\" width=\"224\" height=\"56\" rx=\"8\" class=\"r-ok\"/><text x=\"360.0\" y=\"110.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Cách kiểm soát</text><text x=\"360.0\" y=\"126.2\" font-size=\"10.5\" text-anchor=\"middle\">Trích nguồn trang/dòng</text><text x=\"360.0\" y=\"142.0\" font-size=\"10.5\" text-anchor=\"middle\">Đối chiếu bản gốc</text><rect x=\"486\" y=\"10\" width=\"224\" height=\"54\" rx=\"8\" class=\"r-brand\"/><text x=\"598.0\" y=\"33.0\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"600\">3. AI cộng sai số</text><text x=\"598.0\" y=\"50.1\" font-size=\"11.5\" text-anchor=\"middle\">LLM đoán chữ, không bấm máy</text><line x1=\"598\" y1=\"64\" x2=\"598\" y2=\"92\" class=\"l-brand\" marker-end=\"url(#ex-boq-risk-brand)\"/><rect x=\"486\" y=\"94\" width=\"224\" height=\"56\" rx=\"8\" class=\"r-ok\"/><text x=\"598.0\" y=\"110.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Cách kiểm soát</text><text x=\"598.0\" y=\"126.2\" font-size=\"10.5\" text-anchor=\"middle\">AI chỉ bóc trường dữ liệu</text><text x=\"598.0\" y=\"142.0\" font-size=\"10.5\" text-anchor=\"middle\">Excel tính lại &amp; khớp tổng</text><rect x=\"10\" y=\"166\" width=\"700\" height=\"32\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"186.2\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Nguyên tắc vàng: AI đọc hiểu &amp; chuẩn hóa — Excel/Code kiểm tra chéo phép nhân và tổng tiền</text></svg>",
-     "caption": "3 rủi ro chết người khi bóc tách bảng khối lượng (BOQ) bằng AI và nguyên tắc kiểm soát",
-     "plain": "3 rủi ro chết người khi bóc tách bảng khối lượng (BOQ) bằng AI và nguyên tắc kiểm soát"
-    },
-    {
-     "t": "h3",
-     "text": "Tự kiểm tra nhanh"
-    },
-    {
-     "t": "list",
-     "ordered": true,
-     "items": [
-      {
-       "html": "Vì sao tuyệt đối không để LLM tự cộng tổng tiền trên bảng báo giá dài?",
-       "level": 0,
-       "plain": "Vì sao tuyệt đối không để LLM tự cộng tổng tiền trên bảng báo giá dài?"
-      },
-      {
-       "html": "Khi so sánh 2 nhà thầu, điều gì khiến báo giá thấp nhất trên giấy lại trở thành phương án đắt hoặc rủi ro nhất?",
-       "level": 0,
-       "plain": "Khi so sánh 2 nhà thầu, điều gì khiến báo giá thấp nhất trên giấy lại trở thành phương án đắt hoặc rủi ro nhất?"
-      }
-     ]
-    },
-    {
-     "t": "details",
-     "title": "Xem đáp án (tự trả lời trước rồi mới mở)",
-     "blocks": [
-      {
-       "t": "list",
-       "ordered": true,
-       "items": [
+      "title": "A. Công nghệ AI Đa phương thức & 3 vai trò xử lý",
+      "kind": "content",
+      "blocks": [
         {
-         "html": "Vì LLM dự đoán văn bản theo xác suất, không phải máy tính bảng tính; phải tách vai trò: AI bóc trường dữ liệu sang CSV/Excel, rồi Excel hoặc Python chạy công thức kiểm tra lại.",
-         "level": 0,
-         "plain": "Vì LLM dự đoán văn bản theo xác suất, không phải máy tính bảng tính; phải tách vai trò: AI bóc trường dữ liệu sang CSV/Excel, rồi Excel hoặc Python chạy công thức kiểm tra lại."
+          "t": "p",
+          "html": "Một trong những bước tiến lớn nhất của AI hiện đại là <strong>Đa phương thức (Multimodal)</strong>: mô hình không chỉ hiểu chữ gõ tay mà còn <strong>nhìn được hình ảnh, đọc được tài liệu scan, nghe được âm thanh cuộc họp và tạo ra hình ảnh/slide/video minh họa</strong>.",
+          "plain": "Một trong những bước tiến lớn nhất của AI hiện đại là Đa phương thức (Multimodal): mô hình không chỉ hiểu chữ gõ tay mà còn nhìn được hình ảnh, đọc được tài liệu scan, nghe được âm thanh cuộc họp và tạo ra hình ảnh/slide/video minh họa."
         },
         {
-         "html": "Nhà thầu bỏ sót hạng mục bắt buộc trong HSMT, báo giá chưa VAT, tách riêng chi phí nghiệm thu PCCC/vận chuyển phế thải hoặc dùng vật tư không rõ hãng, bảo hành ngắn.",
-         "level": 0,
-         "plain": "Nhà thầu bỏ sót hạng mục bắt buộc trong HSMT, báo giá chưa VAT, tách riêng chi phí nghiệm thu PCCC/vận chuyển phế thải hoặc dùng vật tư không rõ hãng, bảo hành ngắn."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "activity",
-     "id": "ex02-check",
-     "title": "Kiểm tra nhanh Buổi 2",
-     "inline": false
-    }
-   ],
-   "id": "s1"
-  },
-  {
-   "title": "B. Quy trình Bóc tách & Bid Leveling 2 lớp (Mô hình động)",
-   "kind": "content",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "Xem từng bước cách hệ thống AI 1 + Excel/Python + AI 2 vạch trần cả <strong>lỗi nhân dòng 10 triệu của Minh Quân</strong> lẫn <strong>bẫy 'rẻ ảo' 462 triệu của Hưng Thịnh</strong> trên cùng một gói thầu cải tạo Tầng 5 Tòa C:",
-     "plain": "Xem từng bước cách hệ thống AI 1 + Excel/Python + AI 2 vạch trần cả lỗi nhân dòng 10 triệu của Minh Quân lẫn bẫy 'rẻ ảo' 462 triệu của Hưng Thịnh trên cùng một gói thầu cải tạo Tầng 5 Tòa C:"
-    },
-    {
-     "t": "widget",
-     "name": "flow",
-     "spec": {
-      "label": "Quy trình bóc tách & kiểm chứng báo giá công trình 2 lớp",
-      "w": 670,
-      "h": 224,
-      "nodes": [
-       {
-        "id": "in",
-        "x": 10,
-        "y": 32,
-        "w": 130,
-        "h": 68,
-        "t": [
-         "Báo giá PDF",
-         "Minh Quân &",
-         "Hưng Thịnh"
-        ],
-        "k": "note"
-       },
-       {
-        "id": "ai1",
-        "x": 174,
-        "y": 32,
-        "w": 135,
-        "h": 68,
-        "t": [
-         "AI 1 – Extractor",
-         "Bóc tách BOQ",
-         "ra bảng chuẩn"
-        ],
-        "k": "brand"
-       },
-       {
-        "id": "chk",
-        "x": 344,
-        "y": 32,
-        "w": 135,
-        "h": 68,
-        "t": [
-         "Excel / Python",
-         "Kiểm tra nhân",
-         "& cộng tổng"
-        ],
-        "k": "acc"
-       },
-       {
-        "id": "ai2",
-        "x": 514,
-        "y": 32,
-        "w": 135,
-        "h": 68,
-        "t": [
-         "AI 2 – Reviewer",
-         "So sánh ngang",
-         "tìm bẫy thiếu"
-        ],
-        "k": "brand"
-       },
-       {
-        "id": "ceo",
-        "x": 514,
-        "y": 146,
-        "w": 135,
-        "h": 62,
-        "t": [
-         "Giám đốc duyệt",
-         "Hỏi làm rõ",
-         "trước thương thảo"
-        ],
-        "k": "ok"
-       },
-       {
-        "id": "orig",
-        "x": 174,
-        "y": 146,
-        "w": 260,
-        "h": 62,
-        "t": [
-         "Đối chiếu tài liệu gốc",
-         "Kiểm tra số trang, dòng nguồn",
-         "và yêu cầu HSMT"
-        ],
-        "k": "note"
-       }
-      ],
-      "edges": [
-       {
-        "id": "e1",
-        "a": "in",
-        "b": "ai1"
-       },
-       {
-        "id": "e2",
-        "a": "ai1",
-        "b": "chk"
-       },
-       {
-        "id": "e3",
-        "a": "chk",
-        "b": "ai2"
-       },
-       {
-        "id": "e4",
-        "a": "ai2",
-        "b": "orig",
-        "d": "M581,100 V124 H304 V146",
-        "lb": "trích nguồn trang/dòng"
-       },
-       {
-        "id": "e5",
-        "a": "orig",
-        "b": "ceo"
-       }
-      ],
-      "scenarios": [
-       {
-        "name": "Phát hiện lỗi nhân dòng (Minh Quân)",
-        "intro": "Minh Quân ghi tổng 555,8 triệu chưa VAT — nhìn rất đầy đủ, nhưng kiểm tra phép tính mới lộ sai số 10 triệu.",
-        "steps": [
-         {
-          "s": "Nhận báo giá",
-          "t": "Nạp báo giá Minh Quân & HSMT Tầng 5",
-          "on": [
-           "in"
-          ],
-          "go": [],
-          "x": "Đầu vào gồm 8 hạng mục cải tạo Tầng 5 (300 m²)."
-         },
-         {
-          "s": "Bóc tách chuẩn",
-          "t": "AI 1 tách đủ 8 dòng ra bảng CSV/Excel",
-          "on": [
-           "ai1"
-          ],
-          "go": [
-           "e1"
-          ],
-          "x": "Mỗi dòng giữ nguyên STT, ĐVT, KL, Đơn giá, Thành tiền và dòng gốc.",
-          "msg": "8 hạng mục",
-          "code": "Dòng 4: Sàn thảm | 260 m2 | 420.000 | Ghi: 119.200.000"
-         },
-         {
-          "s": "Kiểm tra số học",
-          "t": "Excel/Python phát hiện dòng #4 sai 10 triệu!",
-          "on": [
-           "chk"
-          ],
-          "go": [
-           "e2"
-          ],
-          "x": "260 × 420.000 = 109.200.000 đ, nhưng nhà thầu ghi 119.200.000 đ. Tổng đúng trước VAT là 545,8 triệu.",
-          "msg": "Lệch +10.000.000 đ",
-          "tag": {
-           "chk": "Sai phép nhân!"
+          "t": "activity",
+          "id": "ex02-opening",
+          "title": "Câu hỏi mở đầu buổi học",
+          "inline": true,
+          "questions": [
+            "Trong công việc hằng ngày, Anh/Chị đang xử lý nhiều nhất loại thông tin nào ngoài văn bản thuần: ảnh chụp hiện trường, PDF scan, hợp đồng dài, băng ghi âm cuộc họp hay tài liệu thuyết trình?",
+            "Theo Anh/Chị, khi giao cho AI đọc một bảng báo giá PDF dài hoặc đối chiếu 2 bản hợp đồng, đâu là điểm AI có thể làm sai nhất?"
+          ]
+        },
+        {
+          "t": "figure",
+          "html": "<svg class=\"dg\" viewBox=\"0 0 720 214\" role=\"img\" aria-label=\"AI Đa phương thức: tiếp nhận nhiều định dạng đầu vào và thực hiện ba nhóm vai trò\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-multimodal-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-multimodal-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-multimodal-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-multimodal-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-multimodal-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"10\" y=\"12\" width=\"186\" height=\"36\" rx=\"8\" class=\"box\"/><text x=\"103.0\" y=\"34.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Ảnh chụp &amp; PDF scan</text><rect x=\"10\" y=\"56\" width=\"186\" height=\"36\" rx=\"8\" class=\"box\"/><text x=\"103.0\" y=\"78.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Hợp đồng, báo giá dài</text><rect x=\"10\" y=\"100\" width=\"186\" height=\"36\" rx=\"8\" class=\"box\"/><text x=\"103.0\" y=\"122.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Ghi âm cuộc họp (Audio)</text><rect x=\"10\" y=\"144\" width=\"186\" height=\"36\" rx=\"8\" class=\"box\"/><text x=\"103.0\" y=\"166.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Ý tưởng hình ảnh / Slide</text><line x1=\"196\" y1=\"30\" x2=\"250\" y2=\"96\" class=\"l-brand\" marker-end=\"url(#ex-multimodal-brand)\"/><line x1=\"196\" y1=\"74\" x2=\"250\" y2=\"96\" class=\"l-brand\" marker-end=\"url(#ex-multimodal-brand)\"/><line x1=\"196\" y1=\"118\" x2=\"250\" y2=\"96\" class=\"l-brand\" marker-end=\"url(#ex-multimodal-brand)\"/><line x1=\"196\" y1=\"162\" x2=\"250\" y2=\"96\" class=\"l-brand\" marker-end=\"url(#ex-multimodal-brand)\"/><rect x=\"254\" y=\"48\" width=\"170\" height=\"96\" rx=\"8\" class=\"r-brand\"/><text x=\"339.0\" y=\"76.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">AI Đa phương thức</text><text x=\"339.0\" y=\"92.3\" font-size=\"10.5\" text-anchor=\"middle\">(Multimodal Model)</text><text x=\"339.0\" y=\"108.1\" font-size=\"10.5\" text-anchor=\"middle\">Hiểu đồng thời chữ,</text><text x=\"339.0\" y=\"124.0\" font-size=\"10.5\" text-anchor=\"middle\">ảnh, bảng &amp; âm thanh</text><line x1=\"424\" y1=\"72\" x2=\"478\" y2=\"38\" class=\"l-ok\" marker-end=\"url(#ex-multimodal-ok)\"/><line x1=\"424\" y1=\"96\" x2=\"478\" y2=\"96\" class=\"l-brand\" marker-end=\"url(#ex-multimodal-brand)\"/><line x1=\"424\" y1=\"120\" x2=\"478\" y2=\"154\" class=\"l-acc\" marker-end=\"url(#ex-multimodal-acc)\"/><rect x=\"482\" y=\"14\" width=\"228\" height=\"48\" rx=\"8\" class=\"r-ok\"/><text x=\"596.0\" y=\"34.4\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">1. Extractor (Bóc tách)</text><text x=\"596.0\" y=\"49.6\" font-size=\"10.0\" text-anchor=\"middle\">Chuyển sang bảng / JSON chuẩn</text><rect x=\"482\" y=\"72\" width=\"228\" height=\"48\" rx=\"8\" class=\"r-brand\"/><text x=\"596.0\" y=\"92.4\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">2. Reviewer (Đối chiếu)</text><text x=\"596.0\" y=\"107.6\" font-size=\"10.0\" text-anchor=\"middle\">Soi khác biệt, rủi ro theo Rubric</text><rect x=\"482\" y=\"130\" width=\"228\" height=\"48\" rx=\"8\" class=\"r-acc\"/><text x=\"596.0\" y=\"150.4\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">3. Generator (Sáng tạo)</text><text x=\"596.0\" y=\"165.6\" font-size=\"10.0\" text-anchor=\"middle\">Soạn văn bản, slide, ảnh minh họa</text><text x=\"360\" y=\"202\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Nguyên tắc tách vai: AI đọc hiểu &amp; chuẩn hóa — Excel/Python kiểm số học — Con người đối chiếu gốc</text></svg>",
+          "caption": "AI Đa phương thức: một mô hình hiểu nhiều định dạng đầu vào và đảm nhiệm 3 vai trò khác nhau",
+          "plain": "AI Đa phương thức: một mô hình hiểu nhiều định dạng đầu vào và đảm nhiệm 3 vai trò khác nhau"
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Vai trò của AI",
+                "plain": "Vai trò của AI"
+              },
+              {
+                "html": "Bản chất",
+                "plain": "Bản chất"
+              },
+              {
+                "html": "Khác biệt cốt lõi",
+                "plain": "Khác biệt cốt lõi"
+              }
+            ],
+            [
+              {
+                "html": "<strong>1. Extractor (Bóc tách)</strong>",
+                "plain": "1. Extractor (Bóc tách)"
+              },
+              {
+                "html": "Đọc tài liệu lộn xộn (PDF, ảnh, Word) → xuất bảng chuẩn cột / JSON",
+                "plain": "Đọc tài liệu lộn xộn (PDF, ảnh, Word) → xuất bảng chuẩn cột / JSON"
+              },
+              {
+                "html": "Không sáng tạo; ưu tiên đầy đủ từng dòng, đúng trường và giữ nguyên nguồn.",
+                "plain": "Không sáng tạo; ưu tiên đầy đủ từng dòng, đúng trường và giữ nguyên nguồn."
+              }
+            ],
+            [
+              {
+                "html": "<strong>2. Reviewer (Đối chiếu &amp; Phản biện)</strong>",
+                "plain": "2. Reviewer (Đối chiếu &amp; Phản biện)"
+              },
+              {
+                "html": "So sánh 2 tài liệu hoặc chấm 1 hồ sơ theo bộ tiêu chí (<em>Rubric</em>)",
+                "plain": "So sánh 2 tài liệu hoặc chấm 1 hồ sơ theo bộ tiêu chí (Rubric)"
+              },
+              {
+                "html": "Không viết lại từ đầu; tập trung chỉ ra điểm thiếu, điểm sửa và rủi ro.",
+                "plain": "Không viết lại từ đầu; tập trung chỉ ra điểm thiếu, điểm sửa và rủi ro."
+              }
+            ],
+            [
+              {
+                "html": "<strong>3. Generator (Sáng tạo đa phương tiện)</strong>",
+                "plain": "3. Generator (Sáng tạo đa phương tiện)"
+              },
+              {
+                "html": "Tạo văn bản, bản trình bày (slide), ảnh minh họa, giọng đọc, video ngắn",
+                "plain": "Tạo văn bản, bản trình bày (slide), ảnh minh họa, giọng đọc, video ngắn"
+              },
+              {
+                "html": "Hỗ trợ rút ngắn thời gian lên ý tưởng và sản xuất tài liệu truyền thông.",
+                "plain": "Hỗ trợ rút ngắn thời gian lên ý tưởng và sản xuất tài liệu truyền thông."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "widget",
+          "name": "flow",
+          "spec": {
+            "label": "Quy trình xử lý tài liệu bằng AI Đa phương thức kết hợp kiểm chứng 2 lớp",
+            "w": 670,
+            "h": 224,
+            "nodes": [
+              {
+                "id": "in",
+                "x": 10,
+                "y": 32,
+                "w": 130,
+                "h": 68,
+                "t": [
+                  "Đầu vào đa dạng",
+                  "Ảnh / PDF scan /",
+                  "Hợp đồng / Audio"
+                ],
+                "k": "note"
+              },
+              {
+                "id": "ai1",
+                "x": 174,
+                "y": 32,
+                "w": 135,
+                "h": 68,
+                "t": [
+                  "AI 1 – Đọc & Bóc",
+                  "Chuẩn hóa bảng",
+                  "hoặc trích yếu"
+                ],
+                "k": "brand"
+              },
+              {
+                "id": "chk",
+                "x": 344,
+                "y": 32,
+                "w": 135,
+                "h": 68,
+                "t": [
+                  "Excel / Python",
+                  "Kiểm phép tính",
+                  "& đủ số dòng"
+                ],
+                "k": "acc"
+              },
+              {
+                "id": "ai2",
+                "x": 514,
+                "y": 32,
+                "w": 135,
+                "h": 68,
+                "t": [
+                  "AI 2 – Phản biện",
+                  "Soi điểm thiếu",
+                  "theo tiêu chí"
+                ],
+                "k": "brand"
+              },
+              {
+                "id": "human",
+                "x": 514,
+                "y": 146,
+                "w": 135,
+                "h": 62,
+                "t": [
+                  "Con người duyệt",
+                  "Quyết định sau",
+                  "khi đối chiếu"
+                ],
+                "k": "ok"
+              },
+              {
+                "id": "orig",
+                "x": 174,
+                "y": 146,
+                "w": 260,
+                "h": 62,
+                "t": [
+                  "Đối chiếu bản gốc",
+                  "Mở đúng số trang / số điều",
+                  "hoặc ảnh gốc được trích dẫn"
+                ],
+                "k": "note"
+              }
+            ],
+            "edges": [
+              {
+                "id": "e1",
+                "a": "in",
+                "b": "ai1"
+              },
+              {
+                "id": "e2",
+                "a": "ai1",
+                "b": "chk"
+              },
+              {
+                "id": "e3",
+                "a": "chk",
+                "b": "ai2"
+              },
+              {
+                "id": "e4",
+                "a": "ai2",
+                "b": "orig",
+                "d": "M581,100 V124 H304 V146",
+                "lb": "trích trang / điều khoản"
+              },
+              {
+                "id": "e5",
+                "a": "orig",
+                "b": "human"
+              }
+            ],
+            "scenarios": [
+              {
+                "name": "Bóc tách báo giá PDF & kiểm số học",
+                "intro": "Ví dụ độc lập: nhận một bảng báo giá bảo trì hệ thống điều hòa dạng PDF có nhiều dòng và điều kiện loại trừ ở cuối trang.",
+                "steps": [
+                  {
+                    "s": "Đầu vào",
+                    "t": "Tải file PDF báo giá lên mô hình Multimodal",
+                    "on": [
+                      "in"
+                    ],
+                    "go": [],
+                    "x": "Tài liệu có bảng chi phí và phần ghi chú điều kiện thương mại ở chân trang."
+                  },
+                  {
+                    "s": "Bóc tách chuẩn",
+                    "t": "AI 1 trích xuất từng dòng sang bảng cột cố định",
+                    "on": [
+                      "ai1"
+                    ],
+                    "go": [
+                      "e1"
+                    ],
+                    "x": "Giữ nguyên STT, hạng mục, ĐVT, khối lượng, đơn giá, thành tiền và ghi chú trang nguồn.",
+                    "msg": "Bảng 6 dòng chuẩn",
+                    "code": "Dòng 3: Vệ sinh AHU | 12 máy | 1.800.000 | Ghi: 25.600.000"
+                  },
+                  {
+                    "s": "Kiểm tra số học",
+                    "t": "Excel / Python kiểm lại toàn bộ phép nhân",
+                    "on": [
+                      "chk"
+                    ],
+                    "go": [
+                      "e2"
+                    ],
+                    "x": "Phát hiện 12 × 1.800.000 = 21.600.000 đ (báo giá ghi nhầm 25.600.000 đ → lệch +4 triệu).",
+                    "msg": "Lệch +4.000.000 đ",
+                    "tag": {
+                      "chk": "Sai số học!"
+                    },
+                    "tone": {
+                      "chk": "bad"
+                    }
+                  },
+                  {
+                    "s": "Phản biện rủi ro",
+                    "t": "AI 2 đối chiếu điều kiện loại trừ ở chân trang",
+                    "on": [
+                      "ai2"
+                    ],
+                    "go": [
+                      "e3"
+                    ],
+                    "x": "Chỉ ra báo giá chưa gồm VAT 10%, chưa gồm vật tư thay thế và chỉ bảo hành 3 tháng.",
+                    "msg": "3 điểm cần làm rõ",
+                    "tone": {
+                      "ai2": "acc"
+                    }
+                  },
+                  {
+                    "s": "Đối chiếu gốc",
+                    "t": "Người phụ trách mở đúng dòng 3 và chân trang PDF",
+                    "on": [
+                      "orig"
+                    ],
+                    "go": [
+                      "e4"
+                    ],
+                    "x": "Xác nhận phát hiện chính xác chỉ trong 2 phút thay vì đọc dò toàn bộ từ đầu.",
+                    "msg": "Khớp bản gốc"
+                  },
+                  {
+                    "s": "Con người quyết định",
+                    "t": "Gửi yêu cầu nhà thầu hiệu chỉnh trước khi thương thảo",
+                    "on": [
+                      "human"
+                    ],
+                    "go": [
+                      "e5"
+                    ],
+                    "x": "AI xử lý phần nặng nhọc; con người chịu trách nhiệm quyết định cuối cùng.",
+                    "msg": "Kiểm soát chặt",
+                    "tone": {
+                      "human": "ok"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "Đối chiếu 2 phiên bản hợp đồng dài",
+                "intro": "Ví dụ độc lập: so sánh nhanh một bản hợp đồng thuê mẫu với bản đối tác vừa gửi lại có vài chỉnh sửa nhỏ rải rác.",
+                "steps": [
+                  {
+                    "s": "Đầu vào",
+                    "t": "Nạp song song 2 file Word/PDF (Bản gốc & Bản đối tác sửa)",
+                    "on": [
+                      "in"
+                    ],
+                    "go": [],
+                    "x": "Hai văn bản dài nhiều trang, rất khó rà hết bằng mắt thường khi gấp."
+                  },
+                  {
+                    "s": "Tách thay đổi",
+                    "t": "AI 1 liệt kê toàn bộ câu chữ bị thêm, sửa hoặc xóa",
+                    "on": [
+                      "ai1"
+                    ],
+                    "go": [
+                      "e1"
+                    ],
+                    "x": "Xuất thành bảng 4 cột: Điều khoản | Bản gốc | Bản sửa | Tác động.",
+                    "msg": "Phát hiện 4 điểm sửa"
+                  },
+                  {
+                    "s": "Kiểm đếm cấu trúc",
+                    "t": "Đảm bảo không bị sót điều khoản ở giữa (Lost in the Middle)",
+                    "on": [
+                      "chk"
+                    ],
+                    "go": [
+                      "e2"
+                    ],
+                    "x": "Kiểm tra danh sách điều từ Điều 1 đến Điều 12 đều đã được quét qua.",
+                    "msg": "Quét đủ 12/12 điều",
+                    "tone": {
+                      "chk": "ok"
+                    }
+                  },
+                  {
+                    "s": "Đánh giá theo Rubric",
+                    "t": "AI 2 chấm mức độ rủi ro pháp lý – tài chính",
+                    "on": [
+                      "ai2"
+                    ],
+                    "go": [
+                      "e3"
+                    ],
+                    "x": "Đánh dấu đỏ 2 sửa đổi lớn: giảm tiền đặt cọc và xóa điều khoản phạt chậm thanh toán.",
+                    "msg": "2 rủi ro cao",
+                    "tag": {
+                      "ai2": "Rủi ro cao"
+                    },
+                    "tone": {
+                      "ai2": "bad"
+                    }
+                  },
+                  {
+                    "s": "Đối chiếu gốc",
+                    "t": "Mở đúng Điều 4 và Điều 7 trên bản hợp đồng gốc",
+                    "on": [
+                      "orig"
+                    ],
+                    "go": [
+                      "e4"
+                    ],
+                    "x": "Xác minh chính xác câu chữ trước khi phản hồi đối tác.",
+                    "msg": "Khớp Điều 4 & 7"
+                  },
+                  {
+                    "s": "Con người quyết định",
+                    "t": "Lãnh đạo chốt điều khoản giữ cứng và điều khoản có thể nhượng",
+                    "on": [
+                      "human"
+                    ],
+                    "go": [
+                      "e5"
+                    ],
+                    "x": "Giảm từ 60 phút đọc dò xuống còn 10 phút tập trung vào quyết định đàm phán.",
+                    "msg": "Sẵn sàng đàm phán",
+                    "tone": {
+                      "human": "ok"
+                    }
+                  }
+                ]
+              }
+            ]
           },
-          "tone": {
-           "chk": "bad"
-          }
-         },
-         {
-          "s": "Soát bẫy loại trừ",
-          "t": "AI 2 phát hiện 3 khoản chưa gồm trong giá",
-          "on": [
-           "ai2"
-          ],
-          "go": [
-           "e3"
-          ],
-          "x": "Chưa VAT 10% (+54,58 tr), chưa vận chuyển phế thải (+15 tr), chưa phụ phí thi công ngoài giờ (+15% nhân công).",
-          "msg": "3 ngoại lệ",
-          "tone": {
-           "ai2": "acc"
-          }
-         },
-         {
-          "s": "Đối chiếu gốc",
-          "t": "Kiểm tra lại mục Điều kiện thương mại & HSMT",
-          "on": [
-           "orig"
-          ],
-          "go": [
-           "e4"
-          ],
-          "x": "HSMT bắt buộc khoan cắt ngoài giờ hành chính → phụ phí ngoài giờ chắc chắn phát sinh nếu không chốt trọn gói.",
-          "msg": "Khớp trang 1"
-         },
-         {
-          "s": "Quyết định",
-          "t": "Giám đốc gửi 3 yêu cầu làm rõ cho Minh Quân",
-          "on": [
-           "ceo"
-          ],
-          "go": [
-           "e5"
-          ],
-          "x": "Sửa lỗi cộng 10 triệu, báo trọn gói VAT + phế thải + thi công ngoài giờ trước khi chốt hợp đồng.",
-          "msg": "Đủ căn cứ đàm phán",
-          "tone": {
-           "ceo": "ok"
-          }
-         }
-        ]
-       },
-       {
-        "name": "Vạch trần báo giá 'rẻ ảo' (Hưng Thịnh)",
-        "intro": "Hưng Thịnh ghi tổng 462 triệu đã gồm VAT — trông rẻ hơn Minh Quân gần 140 triệu, nhưng thực tế lại không hề rẻ.",
-        "steps": [
-         {
-          "s": "Nhận báo giá",
-          "t": "Nạp báo giá Hưng Thịnh kèm HSMT 8 hạng mục",
-          "on": [
-           "in"
-          ],
-          "go": [],
-          "x": "Bảng giá Hưng Thịnh chỉ có 7 dòng."
-         },
-         {
-          "s": "Bóc tách chuẩn",
-          "t": "AI 1 tách 7 hạng mục & ghi nhận ĐVT khác biệt",
-          "on": [
-           "ai1"
-          ],
-          "go": [
-           "e1"
-          ],
-          "x": "Hạng mục 1 đổi sang '1 gói' thay vì '300 m²'; không ghi hãng khung vách thạch cao và loại đế thảm.",
-          "msg": "7/8 hạng mục"
-         },
-         {
-          "s": "Kiểm tra số học",
-          "t": "Phép cộng 420 tr + 10% VAT = 462 tr là đúng",
-          "on": [
-           "chk"
-          ],
-          "go": [
-           "e2"
-          ],
-          "x": "Không có lỗi cộng trừ, nhưng số dòng chỉ là 7 thay vì 8 mục bắt buộc của HSMT.",
-          "msg": "462 tr (đủ phép tính)",
-          "tone": {
-           "chk": "ok"
-          }
-         },
-         {
-          "s": "So sánh ngang",
-          "t": "AI 2 phát hiện 2 thiếu sót lớn & 2 điểm trượt HSMT",
-          "on": [
-           "ai2"
-          ],
-          "go": [
-           "e3"
-          ],
-          "x": "Thiếu hẳn Trần thạch cao 300 m² (~85,8 tr sau VAT) & Nghiệm thu PCCC (~38,5 tr sau VAT) → Tổng quy đổi lên 586,3 triệu! Bảo hành chỉ 6 tháng (HSMT đòi 12), tiến độ 35 ngày (HSMT đòi ≤ 30).",
-          "msg": "Giá thật: 586,3 tr",
-          "tag": {
-           "ai2": "Rẻ ảo + Trượt HSMT"
-          },
-          "tone": {
-           "ai2": "bad"
-          }
-         },
-         {
-          "s": "Đối chiếu gốc",
-          "t": "Xác minh tại phần Ghi chú của Hưng Thịnh",
-          "on": [
-           "orig"
-          ],
-          "go": [
-           "e4"
-          ],
-          "x": "Đúng như AI trích dẫn: nhà thầu tự ghi 'đề xuất giữ nguyên trần cũ' và 'không bao gồm thủ tục nghiệm thu PCCC'.",
-          "msg": "Khớp ghi chú"
-         },
-         {
-          "s": "Quyết định",
-          "t": "Giám đốc loại rủi ro phát sinh ngay từ vòng sơ tuyển",
-          "on": [
-           "ceo"
-          ],
-          "go": [
-           "e5"
-          ],
-          "x": "Không ký theo con số bề nổi 462 triệu; yêu cầu bổ sung đủ phạm vi HSMT, bảo hành 12 tháng, tiến độ 30 ngày mới xét tiếp.",
-          "msg": "Tránh bẫy +124 tr",
-          "tone": {
-           "ceo": "ok"
-          }
-         }
-        ]
-       }
+          "caption": "Mô phỏng quy trình AI Đa phương thức kết hợp kiểm chứng 2 lớp (chọn 2 kịch bản độc lập ở tab phía trên)",
+          "plain": "Mô phỏng quy trình AI Đa phương thức kết hợp kiểm chứng 2 lớp (chọn 2 kịch bản độc lập ở tab phía trên)"
+        }
+      ],
+      "id": "s1"
+    },
+    {
+      "title": "B. AI có thể làm được gì? – 5 ví dụ độc lập về Đa phương thức & Sáng tạo",
+      "kind": "content",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Năm ví dụ ngắn, <strong>hoàn toàn độc lập nhau</strong> dưới đây cho thấy AI đa phương thức xử lý từ ảnh chụp, báo giá, hợp đồng, băng ghi âm đến hình ảnh/slide như thế nào:",
+          "plain": "Năm ví dụ ngắn, hoàn toàn độc lập nhau dưới đây cho thấy AI đa phương thức xử lý từ ảnh chụp, báo giá, hợp đồng, băng ghi âm đến hình ảnh/slide như thế nào:"
+        },
+        {
+          "t": "h3",
+          "text": "Ví dụ minh họa: 1. Structured Extraction – Đọc báo giá PDF phi cấu trúc & kiểm chứng số học"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Đầu vào.</strong> Một bảng báo giá bảo trì điều hòa 5 hạng mục kèm 3 dòng ghi chú điều kiện loại trừ ở cuối trang.",
+          "plain": "Đầu vào. Một bảng báo giá bảo trì điều hòa 5 hạng mục kèm 3 dòng ghi chú điều kiện loại trừ ở cuối trang."
+        },
+        {
+          "t": "p",
+          "html": "<strong>AI thực hiện.</strong> AI đọc bảng và xuất thành bảng chuẩn cột, tách riêng phần điều kiện loại trừ ở chân trang; sau đó Excel/Python kiểm lại cột <code>Khối lượng × Đơn giá</code>.",
+          "plain": "AI thực hiện. AI đọc bảng và xuất thành bảng chuẩn cột, tách riêng phần điều kiện loại trừ ở chân trang; sau đó Excel/Python kiểm lại cột Khối lượng × Đơn giá."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Kết quả minh họa từ AI:</strong>",
+          "plain": "Kết quả minh họa từ AI:"
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "STT",
+                "plain": "STT"
+              },
+              {
+                "html": "Hạng mục",
+                "plain": "Hạng mục"
+              },
+              {
+                "html": "KL × Đơn giá",
+                "plain": "KL × Đơn giá"
+              },
+              {
+                "html": "Báo giá ghi",
+                "plain": "Báo giá ghi"
+              },
+              {
+                "html": "Kiểm chứng Excel",
+                "plain": "Kiểm chứng Excel"
+              }
+            ],
+            [
+              {
+                "html": "1–2, 4–5",
+                "plain": "1–2, 4–5"
+              },
+              {
+                "html": "4 hạng mục còn lại",
+                "plain": "4 hạng mục còn lại"
+              },
+              {
+                "html": "31.600.000",
+                "plain": "31.600.000"
+              },
+              {
+                "html": "31.600.000",
+                "plain": "31.600.000"
+              },
+              {
+                "html": "Khớp",
+                "plain": "Khớp"
+              }
+            ],
+            [
+              {
+                "html": "<strong>3</strong>",
+                "plain": "3"
+              },
+              {
+                "html": "Vệ sinh, cân chỉnh cụm AHU trung tâm",
+                "plain": "Vệ sinh, cân chỉnh cụm AHU trung tâm"
+              },
+              {
+                "html": "12 × 1.800.000 = <strong>21.600.000</strong>",
+                "plain": "12 × 1.800.000 = 21.600.000"
+              },
+              {
+                "html": "25.600.000",
+                "plain": "25.600.000"
+              },
+              {
+                "html": "<strong>Lệch +4.000.000 đ</strong>",
+                "plain": "Lệch +4.000.000 đ"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<strong>Điều kiện loại trừ AI tách từ chân trang:</strong> chưa gồm VAT 10%, chưa gồm vật tư thay thế, bảo hành chỉ 3 tháng và cộng thêm 15% nhân công ngoài giờ.",
+          "plain": "Điều kiện loại trừ AI tách từ chân trang: chưa gồm VAT 10%, chưa gồm vật tư thay thế, bảo hành chỉ 3 tháng và cộng thêm 15% nhân công ngoài giờ.",
+          "callout": "example"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Điều cần chú ý về năng lực AI này.</strong> Ví dụ cho thấy nguyên tắc vàng: AI rất giỏi đọc bảng lộn xộn và nhặt các điều kiện ẩn ở chân trang; còn phép nhân phải giao cho Excel/Python để bắt lỗi số học 100%.",
+          "plain": "Điều cần chú ý về năng lực AI này. Ví dụ cho thấy nguyên tắc vàng: AI rất giỏi đọc bảng lộn xộn và nhặt các điều kiện ẩn ở chân trang; còn phép nhân phải giao cho Excel/Python để bắt lỗi số học 100%.",
+          "callout": "apply"
+        },
+        {
+          "t": "details",
+          "title": "Tham khảo: câu lệnh & tệp mẫu của ví dụ",
+          "blocks": [
+            {
+              "t": "p",
+              "html": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):",
+              "plain": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):"
+            },
+            {
+              "t": "code",
+              "text": "Bóc tách toàn bộ hạng mục trong báo giá đính kèm ra bảng: STT | Hạng mục | ĐVT | KL | Đơn giá | Thành tiền nhà thầu ghi.\nSau đó dùng Python/công thức kiểm tra lại phép nhân KL × Đơn giá cho từng dòng và liệt kê riêng toàn bộ điều kiện loại trừ ở cuối trang."
+            },
+            {
+              "t": "p",
+              "html": "Tệp mẫu độc lập đi kèm ví dụ:",
+              "plain": "Tệp mẫu độc lập đi kèm ví dụ:"
+            },
+            {
+              "t": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "html": "<a href=\"/static/labs/exec/mau_bao_gia_sua_chua.txt\" download>mau_bao_gia_sua_chua.txt</a> – Buổi 2 · Mẫu báo giá có 1 lỗi phép nhân & điều kiện loại trừ để minh họa AI bóc tách + Excel kiểm số",
+                  "level": 0,
+                  "plain": "mau_bao_gia_sua_chua.txt – Buổi 2 · Mẫu báo giá có 1 lỗi phép nhân & điều kiện loại trừ để minh họa AI bóc tách + Excel kiểm số"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "Ví dụ minh họa: 2. Reviewer – Đối chiếu 2 phiên bản hợp đồng dài trong 30 giây"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Đầu vào.</strong> Hai văn bản độc lập: 5 điều khoản hợp đồng thuê văn phòng bản gốc và bản đối tác gửi lại có chỉnh sửa rải rác.",
+          "plain": "Đầu vào. Hai văn bản độc lập: 5 điều khoản hợp đồng thuê văn phòng bản gốc và bản đối tác gửi lại có chỉnh sửa rải rác."
+        },
+        {
+          "t": "p",
+          "html": "<strong>AI thực hiện.</strong> AI đối chiếu từng điều, liệt kê mọi điểm bị thêm/sửa/xóa thành bảng kèm đánh giá rủi ro tài chính – pháp lý.",
+          "plain": "AI thực hiện. AI đối chiếu từng điều, liệt kê mọi điểm bị thêm/sửa/xóa thành bảng kèm đánh giá rủi ro tài chính – pháp lý."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Kết quả minh họa từ AI:</strong>",
+          "plain": "Kết quả minh họa từ AI:"
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Điều khoản",
+                "plain": "Điều khoản"
+              },
+              {
+                "html": "Bản gốc",
+                "plain": "Bản gốc"
+              },
+              {
+                "html": "Bản đối tác sửa",
+                "plain": "Bản đối tác sửa"
+              },
+              {
+                "html": "Tác động",
+                "plain": "Tác động"
+              }
+            ],
+            [
+              {
+                "html": "Điều 1 – Fit-out",
+                "plain": "Điều 1 – Fit-out"
+              },
+              {
+                "html": "Miễn tiền thuê 15 ngày (vẫn đóng phí DV)",
+                "plain": "Miễn tiền thuê 15 ngày (vẫn đóng phí DV)"
+              },
+              {
+                "html": "Miễn 45 ngày cả tiền thuê &amp; phí DV",
+                "plain": "Miễn 45 ngày cả tiền thuê &amp; phí DV"
+              },
+              {
+                "html": "Rủi ro cao – mất 1 tháng doanh thu",
+                "plain": "Rủi ro cao – mất 1 tháng doanh thu"
+              }
+            ],
+            [
+              {
+                "html": "Điều 2 – Tăng giá",
+                "plain": "Điều 2 – Tăng giá"
+              },
+              {
+                "html": "Tăng 5%/năm từ năm 2",
+                "plain": "Tăng 5%/năm từ năm 2"
+              },
+              {
+                "html": "Cố định suốt 36 tháng",
+                "plain": "Cố định suốt 36 tháng"
+              },
+              {
+                "html": "Mất biên tăng trưởng năm 2–3",
+                "plain": "Mất biên tăng trưởng năm 2–3"
+              }
+            ],
+            [
+              {
+                "html": "Điều 3 – Ngoài giờ",
+                "plain": "Điều 3 – Ngoài giờ"
+              },
+              {
+                "html": "220.000 đ/giờ sau 18h00",
+                "plain": "220.000 đ/giờ sau 18h00"
+              },
+              {
+                "html": "Miễn phí đến 21h00 hằng ngày",
+                "plain": "Miễn phí đến 21h00 hằng ngày"
+              },
+              {
+                "html": "Tăng chi phí điện/vận hành",
+                "plain": "Tăng chi phí điện/vận hành"
+              }
+            ],
+            [
+              {
+                "html": "Điều 4 – Cọc &amp; phạt",
+                "plain": "Điều 4 – Cọc &amp; phạt"
+              },
+              {
+                "html": "Cọc 3 tháng nộp sau ký 5 ngày; phạt 0,05%/ngày",
+                "plain": "Cọc 3 tháng nộp sau ký 5 ngày; phạt 0,05%/ngày"
+              },
+              {
+                "html": "Cọc 1 tháng nộp khi bàn giao; bỏ lãi phạt",
+                "plain": "Cọc 1 tháng nộp khi bàn giao; bỏ lãi phạt"
+              },
+              {
+                "html": "Rủi ro dòng tiền &amp; chậm trả",
+                "plain": "Rủi ro dòng tiền &amp; chậm trả"
+              }
+            ],
+            [
+              {
+                "html": "Điều 5 – Chấm dứt",
+                "plain": "Điều 5 – Chấm dứt"
+              },
+              {
+                "html": "Báo 60 ngày, mất cọc; hoàn trả nguyên trạng",
+                "plain": "Báo 60 ngày, mất cọc; hoàn trả nguyên trạng"
+              },
+              {
+                "html": "Báo 30 ngày hoàn cọc; trả theo hiện trạng",
+                "plain": "Báo 30 ngày hoàn cọc; trả theo hiện trạng"
+              },
+              {
+                "html": "Mất chi phí tháo dỡ hoàn trả",
+                "plain": "Mất chi phí tháo dỡ hoàn trả"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<strong>Điều cần chú ý về năng lực AI này.</strong> Thay vì đọc dò từng câu chữ bằng mắt thường, AI chỉ ra trọn vẹn các sửa đổi tinh vi (nhất là những dòng bị <em>xóa</em> như lãi chậm trả hay hoàn trả mặt bằng) để lãnh đạo kiểm ngay tại đúng điều khoản gốc.",
+          "plain": "Điều cần chú ý về năng lực AI này. Thay vì đọc dò từng câu chữ bằng mắt thường, AI chỉ ra trọn vẹn các sửa đổi tinh vi (nhất là những dòng bị xóa như lãi chậm trả hay hoàn trả mặt bằng) để lãnh đạo kiểm ngay tại đúng điều khoản gốc.",
+          "callout": "apply"
+        },
+        {
+          "t": "details",
+          "title": "Tham khảo: câu lệnh & tệp mẫu của ví dụ",
+          "blocks": [
+            {
+              "t": "p",
+              "html": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):",
+              "plain": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):"
+            },
+            {
+              "t": "code",
+              "text": "So sánh 2 tệp hợp đồng đính kèm (bản gốc vs bản đối tác sửa).\nLập bảng toàn bộ các điểm thêm, sửa hoặc xóa: Điều khoản | Bản gốc | Bản sửa | Tác động tài chính/pháp lý | Mức rủi ro.\nTuyệt đối không bỏ sót chi tiết bị xóa; mọi phát hiện phải ghi đúng số Điều."
+            },
+            {
+              "t": "p",
+              "html": "Tệp mẫu độc lập đi kèm ví dụ:",
+              "plain": "Tệp mẫu độc lập đi kèm ví dụ:"
+            },
+            {
+              "t": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "html": "<a href=\"/static/labs/exec/mau_hop_dong_ban_goc.md\" download>mau_hop_dong_ban_goc.md</a> – Buổi 2 · Mẫu 5 điều khoản hợp đồng gốc (dùng đối chiếu với bản đối tác sửa)",
+                  "level": 0,
+                  "plain": "mau_hop_dong_ban_goc.md – Buổi 2 · Mẫu 5 điều khoản hợp đồng gốc (dùng đối chiếu với bản đối tác sửa)"
+                },
+                {
+                  "html": "<a href=\"/static/labs/exec/mau_hop_dong_ban_sua.md\" download>mau_hop_dong_ban_sua.md</a> – Buổi 2 · Bản đối tác chỉnh sửa rải rác để minh họa AI đối chiếu & soi rủi ro",
+                  "level": 0,
+                  "plain": "mau_hop_dong_ban_sua.md – Buổi 2 · Bản đối tác chỉnh sửa rải rác để minh họa AI đối chiếu & soi rủi ro"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "Ví dụ minh họa: 3. Audio & Meeting AI – Biến ghi âm cuộc họp thành danh sách đầu việc"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Đầu vào.</strong> Bản ghi âm / bản chép cuộc họp giao ban ngắn 15 phút có 3 người trao đổi đan xen nhiều chủ đề.",
+          "plain": "Đầu vào. Bản ghi âm / bản chép cuộc họp giao ban ngắn 15 phút có 3 người trao đổi đan xen nhiều chủ đề."
+        },
+        {
+          "t": "p",
+          "html": "<strong>AI thực hiện.</strong> AI nghe hiểu, tách riêng các quyết định đã chốt, lập bảng đầu việc theo người phụ trách + hạn chót và đánh dấu việc còn mở.",
+          "plain": "AI thực hiện. AI nghe hiểu, tách riêng các quyết định đã chốt, lập bảng đầu việc theo người phụ trách + hạn chót và đánh dấu việc còn mở."
+        },
+        {
+          "t": "p",
+          "html": "<strong>Kết quả minh họa từ AI:</strong>",
+          "plain": "Kết quả minh họa từ AI:"
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Đầu việc đã chốt",
+                "plain": "Đầu việc đã chốt"
+              },
+              {
+                "html": "Người phụ trách",
+                "plain": "Người phụ trách"
+              },
+              {
+                "html": "Hạn chót",
+                "plain": "Hạn chót"
+              },
+              {
+                "html": "Ghi chú",
+                "plain": "Ghi chú"
+              }
+            ],
+            [
+              {
+                "html": "Gửi đề xuất thay cảm biến cửa thang máy số 2 kèm 2 báo giá so sánh",
+                "plain": "Gửi đề xuất thay cảm biến cửa thang máy số 2 kèm 2 báo giá so sánh"
+              },
+              {
+                "html": "Anh Hùng (Kỹ thuật)",
+                "plain": "Anh Hùng (Kỹ thuật)"
+              },
+              {
+                "html": "Trước 16h hôm nay",
+                "plain": "Trước 16h hôm nay"
+              },
+              {
+                "html": "Dự kiến ~14 triệu",
+                "plain": "Dự kiến ~14 triệu"
+              }
+            ],
+            [
+              {
+                "html": "Lập bảng so sánh dòng tiền 2 phương án chào thuê tầng 7 (220 m²)",
+                "plain": "Lập bảng so sánh dòng tiền 2 phương án chào thuê tầng 7 (220 m²)"
+              },
+              {
+                "html": "Chị Lan (Kinh doanh)",
+                "plain": "Chị Lan (Kinh doanh)"
+              },
+              {
+                "html": "Sáng thứ Tư",
+                "plain": "Sáng thứ Tư"
+              },
+              {
+                "html": "Chia nhỏ 100 m² vs nguyên sàn",
+                "plain": "Chia nhỏ 100 m² vs nguyên sàn"
+              }
+            ],
+            [
+              {
+                "html": "Soạn thông báo lịch diễn tập PCCC (21/11) gửi toàn bộ khách thuê",
+                "plain": "Soạn thông báo lịch diễn tập PCCC (21/11) gửi toàn bộ khách thuê"
+              },
+              {
+                "html": "Bộ phận Hành chính",
+                "plain": "Bộ phận Hành chính"
+              },
+              {
+                "html": "Trước thứ Sáu tuần này",
+                "plain": "Trước thứ Sáu tuần này"
+              },
+              {
+                "html": "Cần báo trước ≥ 7 ngày",
+                "plain": "Cần báo trước ≥ 7 ngày"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<strong>Điều cần chú ý về năng lực AI này.</strong> Công cụ Meeting AI (ghi âm trực tiếp trên Teams/Zoom/điện thoại) loại bỏ gần như toàn bộ thời gian ghi chép thủ công; người chủ trì chỉ cần rà nhanh tên người và mốc hạn trước khi gửi nhóm.",
+          "plain": "Điều cần chú ý về năng lực AI này. Công cụ Meeting AI (ghi âm trực tiếp trên Teams/Zoom/điện thoại) loại bỏ gần như toàn bộ thời gian ghi chép thủ công; người chủ trì chỉ cần rà nhanh tên người và mốc hạn trước khi gửi nhóm.",
+          "callout": "apply"
+        },
+        {
+          "t": "details",
+          "title": "Tham khảo: câu lệnh & tệp mẫu của ví dụ",
+          "blocks": [
+            {
+              "t": "p",
+              "html": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):",
+              "plain": "Câu lệnh minh họa (có thể dùng thử ngay trên ChatGPT / Claude / Gemini):"
+            },
+            {
+              "t": "code",
+              "text": "Từ bản chép cuộc họp đính kèm, hãy tóm tắt theo 2 phần:\n1. Các quyết định chính (tối đa 3 gạch đầu dòng).\n2. Bảng đầu việc: Đầu việc | Người phụ trách | Hạn chót | Ghi chú.\nNếu có việc không rõ người phụ trách hoặc hạn chót, ghi rõ 'Chưa chốt trong cuộc họp'."
+            },
+            {
+              "t": "p",
+              "html": "Tệp mẫu độc lập đi kèm ví dụ:",
+              "plain": "Tệp mẫu độc lập đi kèm ví dụ:"
+            },
+            {
+              "t": "list",
+              "ordered": false,
+              "items": [
+                {
+                  "html": "<a href=\"/static/labs/exec/mau_bien_ban_hop_ghi_am.txt\" download>mau_bien_ban_hop_ghi_am.txt</a> – Buổi 2 · Bản chép âm thanh cuộc họp 15 phút để minh họa Meeting AI rút trích đầu việc",
+                  "level": 0,
+                  "plain": "mau_bien_ban_hop_ghi_am.txt – Buổi 2 · Bản chép âm thanh cuộc họp 15 phút để minh họa Meeting AI rút trích đầu việc"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "2 năng lực Đa phương thức &amp; Sáng tạo khác",
+                "plain": "2 năng lực Đa phương thức &amp; Sáng tạo khác"
+              },
+              {
+                "html": "Ví dụ độc lập AI làm được gì?",
+                "plain": "Ví dụ độc lập AI làm được gì?"
+              },
+              {
+                "html": "Lưu ý giới hạn",
+                "plain": "Lưu ý giới hạn"
+              }
+            ],
+            [
+              {
+                "html": "<strong>4. Vision – Đọc ảnh chụp thực tế &amp; PDF scan</strong>",
+                "plain": "4. Vision – Đọc ảnh chụp thực tế &amp; PDF scan"
+              },
+              {
+                "html": "Chụp ảnh bằng điện thoại một phiếu kiểm tra kỹ thuật viết tay, bảng chỉ số công tơ điện–nước hoặc giấy phép scan → AI nhận diện chữ và đổ ra bảng Excel sạch trong vài giây.",
+                "plain": "Chụp ảnh bằng điện thoại một phiếu kiểm tra kỹ thuật viết tay, bảng chỉ số công tơ điện–nước hoặc giấy phép scan → AI nhận diện chữ và đổ ra bảng Excel sạch trong vài giây."
+              },
+              {
+                "html": "Ảnh lóa sáng, chữ viết quá ẩu hoặc bảng gộp nhiều ô dễ bị lệch dòng — cần đối chiếu nhanh với ảnh gốc.",
+                "plain": "Ảnh lóa sáng, chữ viết quá ẩu hoặc bảng gộp nhiều ô dễ bị lệch dòng — cần đối chiếu nhanh với ảnh gốc."
+              }
+            ],
+            [
+              {
+                "html": "<strong>5. Visual &amp; Presentation AI – Ảnh minh họa &amp; Slide</strong>",
+                "plain": "5. Visual &amp; Presentation AI – Ảnh minh họa &amp; Slide"
+              },
+              {
+                "html": "Tải ảnh chụp một mặt bằng văn phòng đang trống (thô) → AI dựng ảnh minh họa 2 phong cách bố trí bàn ghế/phòng họp tham khảo; hoặc từ bản mô tả tòa nhà, AI tạo dàn ý và bộ slide giới thiệu trong 5 phút.",
+                "plain": "Tải ảnh chụp một mặt bằng văn phòng đang trống (thô) → AI dựng ảnh minh họa 2 phong cách bố trí bàn ghế/phòng họp tham khảo; hoặc từ bản mô tả tòa nhà, AI tạo dàn ý và bộ slide giới thiệu trong 5 phút."
+              },
+              {
+                "html": "Phù hợp trình bày ý tưởng nhanh; ghi rõ 'hình ảnh minh họa bằng AI' và không dùng thay bản vẽ thiết kế kỹ thuật.",
+                "plain": "Phù hợp trình bày ý tưởng nhanh; ghi rõ 'hình ảnh minh họa bằng AI' và không dùng thay bản vẽ thiết kế kỹ thuật."
+              }
+            ]
+          ]
+        }
+      ],
+      "id": "s2"
+    },
+    {
+      "title": "C. Giới hạn & Nguyên tắc kiểm soát AI Đa phương thức",
+      "kind": "content",
+      "blocks": [
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>1. Ba điểm dễ sai với tài liệu dài/bảng biểu:</strong> AI dễ gộp dòng khi bảng trên 50 dòng, dễ lệch cột khi PDF có ô gộp (<em>merged cells</em>) và dễ cộng trừ nhẩm sai.",
+              "level": 0,
+              "plain": "1. Ba điểm dễ sai với tài liệu dài/bảng biểu: AI dễ gộp dòng khi bảng trên 50 dòng, dễ lệch cột khi PDF có ô gộp (merged cells) và dễ cộng trừ nhẩm sai."
+            },
+            {
+              "html": "<strong>2. Ranh giới của ảnh/slide tạo bằng AI:</strong> Chữ tiếng Việt nhỏ nhúng trong ảnh đôi lúc bị lỗi chính tả; kích thước đồ vật chỉ mang tính ước lượng trực quan.",
+              "level": 0,
+              "plain": "2. Ranh giới của ảnh/slide tạo bằng AI: Chữ tiếng Việt nhỏ nhúng trong ảnh đôi lúc bị lỗi chính tả; kích thước đồ vật chỉ mang tính ước lượng trực quan."
+            },
+            {
+              "html": "<strong>3. Nguyên tắc Human-in-the-loop:</strong> AI là lớp đọc nhanh và soi lỗi ban đầu; con người luôn đối chiếu đúng trang/điều gốc trước khi ký duyệt hay gửi đối tác.",
+              "level": 0,
+              "plain": "3. Nguyên tắc Human-in-the-loop: AI là lớp đọc nhanh và soi lỗi ban đầu; con người luôn đối chiếu đúng trang/điều gốc trước khi ký duyệt hay gửi đối tác."
+            }
+          ]
+        },
+        {
+          "t": "activity",
+          "id": "ex02-check",
+          "title": "Kiểm tra nhanh Buổi 2",
+          "inline": false
+        }
+      ],
+      "id": "s3"
+    },
+    {
+      "title": "D. Phiếu trải nghiệm 2 – Bản đồ AI Đa phương thức",
+      "kind": "practice",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Sắp xếp các loại đầu vào đa phương thức sang đúng vai trò xử lý AI và đánh giá mảng năng lực nào mang lại giá trị rõ nhất cho tổ chức của Anh/Chị.",
+          "plain": "Sắp xếp các loại đầu vào đa phương thức sang đúng vai trò xử lý AI và đánh giá mảng năng lực nào mang lại giá trị rõ nhất cho tổ chức của Anh/Chị."
+        },
+        {
+          "t": "activity",
+          "id": "ex02-th2",
+          "title": "Phiếu trải nghiệm 2 – AI Đa phương thức",
+          "inline": false
+        },
+        {
+          "t": "h3",
+          "text": "Gợi ý tổng hợp từ giảng viên",
+          "reveal": "ex02-th2"
+        },
+        {
+          "t": "p",
+          "html": "<strong>Điểm đọng lại của Buổi 2:</strong> AI đa phương thức giúp doanh nghiệp mở khóa kho dữ liệu 'nằm chết' trong ảnh chụp, file scan, bản ghi âm và văn bản dài. Chỉ cần nhớ công thức kiểm soát 3 bước: <em>AI đọc hiểu &amp; bóc tách → Công cụ số học (Excel/Python) kiểm tính toán → Con người mở đúng trang gốc để duyệt</em>.",
+          "plain": "Điểm đọng lại của Buổi 2: AI đa phương thức giúp doanh nghiệp mở khóa kho dữ liệu 'nằm chết' trong ảnh chụp, file scan, bản ghi âm và văn bản dài. Chỉ cần nhớ công thức kiểm soát 3 bước: AI đọc hiểu &amp; bóc tách → Công cụ số học (Excel/Python) kiểm tính toán → Con người mở đúng trang gốc để duyệt.",
+          "reveal": "ex02-th2"
+        }
+      ],
+      "activity": "ex02-th2",
+      "id": "s4"
+    },
+    {
+      "title": "Tổng kết Buổi 2",
+      "kind": "content",
+      "blocks": [
+        {
+          "t": "p",
+          "html": "Sau Buổi 2, Giám đốc thấy rõ AI không chỉ gõ chữ mà còn <strong>nhìn ảnh, đọc PDF, nghe họp, đối chiếu văn bản dài và tạo nội dung trực quan</strong>. Ở Buổi 3, chúng ta khám phá năng lực <strong>AI Nghiên cứu thị trường (Deep Research), phân tích dữ liệu định lượng bằng Python và mô phỏng kịch bản.</strong>",
+          "plain": "Sau Buổi 2, Giám đốc thấy rõ AI không chỉ gõ chữ mà còn nhìn ảnh, đọc PDF, nghe họp, đối chiếu văn bản dài và tạo nội dung trực quan. Ở Buổi 3, chúng ta khám phá năng lực AI Nghiên cứu thị trường (Deep Research), phân tích dữ liệu định lượng bằng Python và mô phỏng kịch bản.",
+          "callout": "apply"
+        },
+        {
+          "t": "activity",
+          "id": "ex02-review",
+          "title": "Câu hỏi ôn tập Buổi 2",
+          "inline": false
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "title": "Ghi chú cho giảng viên",
+      "kind": "teacher",
+      "blocks": [
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Thời lượng",
+                "plain": "Thời lượng"
+              },
+              {
+                "html": "Nhịp triển khai Buổi 2 (180 phút)",
+                "plain": "Nhịp triển khai Buổi 2 (180 phút)"
+              }
+            ],
+            [
+              {
+                "html": "10 phút",
+                "plain": "10 phút"
+              },
+              {
+                "html": "Câu hỏi mở đầu: khảo sát loại tài liệu đa phương thức lớp đang xử lý nhiều nhất.",
+                "plain": "Câu hỏi mở đầu: khảo sát loại tài liệu đa phương thức lớp đang xử lý nhiều nhất."
+              }
+            ],
+            [
+              {
+                "html": "30 phút",
+                "plain": "30 phút"
+              },
+              {
+                "html": "Phần A: AI Đa phương thức, phân biệt Generator / Extractor / Reviewer & chạy FlowDemo kiểm chứng 2 lớp.",
+                "plain": "Phần A: AI Đa phương thức, phân biệt Generator / Extractor / Reviewer & chạy FlowDemo kiểm chứng 2 lớp."
+              }
+            ],
+            [
+              {
+                "html": "75 phút",
+                "plain": "75 phút"
+              },
+              {
+                "html": "Phần B: Demo trực tiếp 5 ví dụ độc lập (ảnh chụp hiện trường → bảng; báo giá PDF + Excel kiểm số; đối chiếu 2 bản hợp đồng; ghi âm họp → bảng đầu việc; dựng ảnh bố trí mặt bằng & slide).",
+                "plain": "Phần B: Demo trực tiếp 5 ví dụ độc lập (ảnh chụp hiện trường → bảng; báo giá PDF + Excel kiểm số; đối chiếu 2 bản hợp đồng; ghi âm họp → bảng đầu việc; dựng ảnh bố trí mặt bằng & slide)."
+              }
+            ],
+            [
+              {
+                "html": "15 phút",
+                "plain": "15 phút"
+              },
+              {
+                "html": "Phần C & Kiểm tra nhanh 4 câu.",
+                "plain": "Phần C & Kiểm tra nhanh 4 câu."
+              }
+            ],
+            [
+              {
+                "html": "50 phút",
+                "plain": "50 phút"
+              },
+              {
+                "html": "Phiếu trải nghiệm 2 & thảo luận cách áp dụng kiểm soát 2 lớp.",
+                "plain": "Phiếu trải nghiệm 2 & thảo luận cách áp dụng kiểm soát 2 lớp."
+              }
+            ]
+          ]
+        }
+      ],
+      "id": "s6"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ex02-opening",
+      "type": "open",
+      "scope": "student",
+      "title": "Câu hỏi mở đầu buổi học",
+      "intro": "Vài câu hỏi gợi mở để kết nối mảng năng lực AI của buổi học với góc nhìn điều hành của Anh/Chị.",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Trong công việc hằng ngày, Anh/Chị đang xử lý nhiều nhất loại thông tin nào ngoài văn bản thuần: ảnh chụp hiện trường, PDF scan, hợp đồng dài, băng ghi âm cuộc họp hay tài liệu thuyết trình?"
+        },
+        {
+          "id": "q2",
+          "text": "Theo Anh/Chị, khi giao cho AI đọc một bảng báo giá PDF dài hoặc đối chiếu 2 bản hợp đồng, đâu là điểm AI có thể làm sai nhất?"
+        }
       ]
-     },
-     "caption": "Bấm 'Bước tiếp' và chuyển qua lại 2 kịch bản (Minh Quân vs Hưng Thịnh) để xem cơ chế kiểm soát 2 lớp",
-     "plain": "Bấm 'Bước tiếp' và chuyển qua lại 2 kịch bản (Minh Quân vs Hưng Thịnh) để xem cơ chế kiểm soát 2 lớp"
     },
     {
-     "t": "widget",
-     "name": "execlab",
-     "spec": {
-      "mode": "bidlevel"
-     },
-     "caption": "Mô hình tương tác Bid Leveling: bật từng lớp kiểm soát để xem chi phí thực tế của 2 nhà thầu",
-     "plain": "Mô hình tương tác Bid Leveling: bật từng lớp kiểm soát để xem chi phí thực tế của 2 nhà thầu"
-    }
-   ],
-   "id": "s2"
-  },
-  {
-   "title": "C. Làm ngay – Bóc tách Báo giá Công trình & Hồ sơ Thầu",
-   "kind": "content",
-   "blocks": [
-    {
-     "t": "h3",
-     "text": "🛠 Làm ngay (35 phút) – Bóc tách & So sánh chéo Báo giá gói cải tạo Tầng 5 Tòa C"
-    },
-    {
-     "t": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "<a href=\"/static/labs/exec/bao_gia_nha_thau_A_minh_quan.txt\" download>bao_gia_nha_thau_A_minh_quan.txt</a> – Báo giá gói cải tạo Tầng 5 – Nhà thầu Minh Quân (cài lỗi nhân dòng #4, chưa VAT, chưa vận chuyển phế thải)",
-       "level": 0,
-       "plain": "bao_gia_nha_thau_A_minh_quan.txt – Báo giá gói cải tạo Tầng 5 – Nhà thầu Minh Quân (cài lỗi nhân dòng #4, chưa VAT, chưa vận chuyển phế thải)"
-      },
-      {
-       "html": "<a href=\"/static/labs/exec/bao_gia_nha_thau_B_hung_thinh.txt\" download>bao_gia_nha_thau_B_hung_thinh.txt</a> – Báo giá gói cải tạo Tầng 5 – Nhà thầu Hưng Thịnh (tổng rẻ hơn nhưng thiếu trần thạch cao, thiếu nghiệm thu PCCC, bảo hành 6 tháng)",
-       "level": 0,
-       "plain": "bao_gia_nha_thau_B_hung_thinh.txt – Báo giá gói cải tạo Tầng 5 – Nhà thầu Hưng Thịnh (tổng rẻ hơn nhưng thiếu trần thạch cao, thiếu nghiệm thu PCCC, bảo hành 6 tháng)"
-      },
-      {
-       "html": "<a href=\"/static/labs/exec/ho_so_moi_thau_fitout_tang5.md\" download>ho_so_moi_thau_fitout_tang5.md</a> – Hồ sơ mời thầu rút gọn gói cải tạo Tầng 5 Tòa C (8 hạng mục bắt buộc và điều kiện tiên quyết)",
-       "level": 0,
-       "plain": "ho_so_moi_thau_fitout_tang5.md – Hồ sơ mời thầu rút gọn gói cải tạo Tầng 5 Tòa C (8 hạng mục bắt buộc và điều kiện tiên quyết)"
-      }
-     ]
-    },
-    {
-     "t": "list",
-     "ordered": true,
-     "items": [
-      {
-       "html": "Tải 3 file bên dưới về máy: 2 báo giá nhà thầu và Hồ sơ mời thầu rút gọn.",
-       "level": 0,
-       "plain": "Tải 3 file bên dưới về máy: 2 báo giá nhà thầu và Hồ sơ mời thầu rút gọn."
-      },
-      {
-       "html": "Mở <strong>ChatGPT</strong> (hoặc <strong>Claude</strong>), tải cả 3 file lên cùng lúc và dán Prompt mẫu bóc tách & so sánh báo giá bên dưới.",
-       "level": 0,
-       "plain": "Mở ChatGPT (hoặc Claude), tải cả 3 file lên cùng lúc và dán Prompt mẫu bóc tách & so sánh báo giá bên dưới."
-      },
-      {
-       "html": "Xuất bảng bóc tách của Minh Quân sang <strong>Excel</strong> (hoặc bật Code Interpreter trên ChatGPT) để chạy công thức <code>=Khối_lượng * Đơn_giá</code> kiểm tra từng dòng.",
-       "level": 0,
-       "plain": "Xuất bảng bóc tách của Minh Quân sang Excel (hoặc bật Code Interpreter trên ChatGPT) để chạy công thức =Khối_lượng * Đơn_giá kiểm tra từng dòng."
-      },
-      {
-       "html": "Lấy kết quả lần 1 đưa sang công cụ AI thứ hai (nếu làm trên ChatGPT thì đưa sang Claude) kèm câu lệnh phản biện: <em>'Hãy đối chiếu bảng so sánh này với HSMT và 2 báo giá gốc xem còn bỏ sót bẫy phát sinh hoặc điều kiện tiên quyết nào không?'</em>",
-       "level": 0,
-       "plain": "Lấy kết quả lần 1 đưa sang công cụ AI thứ hai (nếu làm trên ChatGPT thì đưa sang Claude) kèm câu lệnh phản biện: 'Hãy đối chiếu bảng so sánh này với HSMT và 2 báo giá gốc xem còn bỏ sót bẫy phát sinh hoặc điều kiện tiên quyết nào không?'"
-      }
-     ]
-    },
-    {
-     "t": "code",
-     "text": "Bạn đóng vai trò kỹ sư kinh tế xây dựng kiêm chuyên viên thẩm định đấu thầu của An Phát Office.\nĐọc 2 file báo giá (Minh Quân, Hưng Thịnh) và Hồ sơ mời thầu gói cải tạo Tầng 5 Tòa C đính kèm.\n\nHãy thực hiện:\n1. Bóc tách đủ từng hạng mục ra bảng so sánh ngang giữa 2 nhà thầu theo đúng 8 hạng mục bắt buộc của HSMT (ghi rõ ĐVT, Khối lượng, Đơn giá, Thành tiền của từng bên; hạng mục nào thiếu ghi rõ \"BỎ SÓT\").\n2. Kiểm tra phép nhân Khối lượng × Đơn giá của từng dòng và đối chiếu với con số Tổng cộng nhà thầu ghi.\n3. Quy đổi 2 báo giá về cùng mặt bằng (đã VAT 10%, đủ 8 hạng mục HSMT) và chỉ ra tất cả các điều kiện loại trừ dễ gây phát sinh.\n4. Chấm Đạt / Không đạt theo từng điều kiện tiên quyết của HSMT (Tiến độ ≤ 30 ngày, Bảo hành ≥ 12 tháng, Bảo lãnh 5%, Tạm ứng ≤ 30%, quy cách vật tư).\n5. Lập danh sách câu hỏi làm rõ cần gửi từng nhà thầu.\n\nQuy tắc: Không tự suy diễn. Mọi phát hiện phải trích dẫn đúng mục/dòng trong file gốc."
-    },
-    {
-     "t": "details",
-     "title": "Kết quả chuẩn cần đạt (làm xong rồi mới mở đối chiếu)",
-     "blocks": [
-      {
-       "t": "p",
-       "html": "Minh Quân: sai phép nhân dòng #4 (260 × 420.000 = 109,2 tr chứ không phải 119,2 tr → dư 10 tr); tổng đúng trước VAT = 545,8 tr (sau VAT 10% = 600,38 tr), chưa gồm vận chuyển phế thải (+15 tr) và phụ phí làm ngoài giờ (+15% nhân công). Hưng Thịnh: ghi 462 tr đã VAT nhưng BỎ SÓT Trần thạch cao 300 m² (~85,8 tr sau VAT) và Hồ sơ nghiệm thu PCCC (~38,5 tr sau VAT) → chi phí quy đổi ~586,3 tr; đồng thời TRƯỢT HSMT ở 4 điểm (tiến độ 35/30 ngày, bảo hành 6/12 tháng, tạm ứng 50%/30%, không bảo lãnh 5%, thiếu hãng vật tư).",
-       "plain": "Minh Quân: sai phép nhân dòng #4 (260 × 420.000 = 109,2 tr chứ không phải 119,2 tr → dư 10 tr); tổng đúng trước VAT = 545,8 tr (sau VAT 10% = 600,38 tr), chưa gồm vận chuyển phế thải (+15 tr) và phụ phí làm ngoài giờ (+15% nhân công). Hưng Thịnh: ghi 462 tr đã VAT nhưng BỎ SÓT Trần thạch cao 300 m² (~85,8 tr sau VAT) và Hồ sơ nghiệm thu PCCC (~38,5 tr sau VAT) → chi phí quy đổi ~586,3 tr; đồng thời TRƯỢT HSMT ở 4 điểm (tiến độ 35/30 ngày, bảo hành 6/12 tháng, tạm ứng 50%/30%, không bảo lãnh 5%, thiếu hãng vật tư)."
-      }
-     ]
-    }
-   ],
-   "id": "s3"
-  },
-  {
-   "title": "D. Làm ngay – So sánh 2 phiên bản Hợp đồng Thuê & Soát Công nợ",
-   "kind": "content",
-   "blocks": [
-    {
-     "t": "h3",
-     "text": "🛠 Làm ngay (25 phút) – Phát hiện 5 bẫy ẩn khi khách hàng tự sửa Hợp đồng thuê phòng C-501"
-    },
-    {
-     "t": "list",
-     "ordered": false,
-     "items": [
-      {
-       "html": "<a href=\"/static/labs/exec/hop_dong_thue_v1.md\" download>hop_dong_thue_v1.md</a> – Hợp đồng thuê văn phòng phòng C-501 – Bản chuẩn công ty (V1)",
-       "level": 0,
-       "plain": "hop_dong_thue_v1.md – Hợp đồng thuê văn phòng phòng C-501 – Bản chuẩn công ty (V1)"
-      },
-      {
-       "html": "<a href=\"/static/labs/exec/hop_dong_thue_v2.md\" download>hop_dong_thue_v2.md</a> – Hợp đồng thuê văn phòng phòng C-501 – Bản khách hàng đề xuất sửa (V2, cài 5 thay đổi rủi ro)",
-       "level": 0,
-       "plain": "hop_dong_thue_v2.md – Hợp đồng thuê văn phòng phòng C-501 – Bản khách hàng đề xuất sửa (V2, cài 5 thay đổi rủi ro)"
-      }
-     ]
-    },
-    {
-     "t": "list",
-     "ordered": true,
-     "items": [
-      {
-       "html": "Tải 2 file hợp đồng V1 (bản chuẩn công ty) và V2 (bản khách đề xuất sửa).",
-       "level": 0,
-       "plain": "Tải 2 file hợp đồng V1 (bản chuẩn công ty) và V2 (bản khách đề xuất sửa)."
-      },
-      {
-       "html": "Tải cả 2 file lên ChatGPT hoặc Claude và chạy Prompt kiểm soát hợp đồng bên dưới.",
-       "level": 0,
-       "plain": "Tải cả 2 file lên ChatGPT hoặc Claude và chạy Prompt kiểm soát hợp đồng bên dưới."
-      },
-      {
-       "html": "Đối chiếu từng phát hiện về đúng Điều 1–4 trên bản gốc và ghi vào bảng trong Phiếu Thực hành 2.",
-       "level": 0,
-       "plain": "Đối chiếu từng phát hiện về đúng Điều 1–4 trên bản gốc và ghi vào bảng trong Phiếu Thực hành 2."
-      }
-     ]
-    },
-    {
-     "t": "code",
-     "text": "Bạn là chuyên viên pháp chế và kiểm soát nội bộ của bên cho thuê (An Phát Office).\nSo sánh bản hợp đồng chuẩn V1 và bản khách hàng sửa V2 đính kèm.\nLiệt kê TẤT CẢ các điểm bị thêm, sửa hoặc xóa trong V2 theo bảng:\nĐiều khoản | Quy định bản V1 | Quy định bản V2 | Tác động tài chính/pháp lý cho Bên A | Mức rủi ro | Đề xuất đàm phán.\nChú ý đặc biệt: thời gian fit-out, điều chỉnh giá hàng năm, phí điều hòa ngoài giờ, tiền đặt cọc, phạt chậm trả, chấm dứt trước hạn và hoàn trả mặt bằng."
-    },
-    {
-     "t": "details",
-     "title": "Kết quả chuẩn cần đạt (làm xong rồi mới mở đối chiếu)",
-     "blocks": [
-      {
-       "t": "p",
-       "html": "5 rủi ro trọng yếu trong V2: (1) Fit-out tăng từ 15 lên 45 ngày và miễn cả phí dịch vụ; (2) Bỏ tăng giá 5%/năm suốt 36 tháng; (3) Ép Bên A miễn phí điều hòa ngoài giờ đến 21h hằng ngày; (4) Giảm tiền cọc từ 3 tháng (189 tr) xuống 1 tháng (52,5 tr), dời hạn thanh toán từ ngày 5 sang ngày 15 và xóa lãi phạt chậm trả 0,05%/ngày; (5) Xóa điều khoản mất cọc khi chấm dứt trước hạn (rút báo trước còn 30 ngày) và xóa nghĩa vụ hoàn trả mặt bằng nguyên trạng.",
-       "plain": "5 rủi ro trọng yếu trong V2: (1) Fit-out tăng từ 15 lên 45 ngày và miễn cả phí dịch vụ; (2) Bỏ tăng giá 5%/năm suốt 36 tháng; (3) Ép Bên A miễn phí điều hòa ngoài giờ đến 21h hằng ngày; (4) Giảm tiền cọc từ 3 tháng (189 tr) xuống 1 tháng (52,5 tr), dời hạn thanh toán từ ngày 5 sang ngày 15 và xóa lãi phạt chậm trả 0,05%/ngày; (5) Xóa điều khoản mất cọc khi chấm dứt trước hạn (rút báo trước còn 30 ngày) và xóa nghĩa vụ hoàn trả mặt bằng nguyên trạng."
-      }
-     ]
-    }
-   ],
-   "id": "s4"
-  },
-  {
-   "title": "E. Phiếu Thực hành 2 – Nộp kết quả Bóc tách & Kiểm soát",
-   "kind": "practice",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "Tổng hợp kết quả bóc tách báo giá công trình, đối chiếu HSMT và so sánh hợp đồng V1/V2 vào phiếu dưới đây để giảng viên nhận xét.",
-     "plain": "Tổng hợp kết quả bóc tách báo giá công trình, đối chiếu HSMT và so sánh hợp đồng V1/V2 vào phiếu dưới đây để giảng viên nhận xét."
-    },
-    {
-     "t": "activity",
-     "id": "ex02-th2",
-     "title": "Phiếu Thực hành 2 – Bóc tách & Kiểm soát tài liệu",
-     "inline": false
-    },
-    {
-     "t": "h3",
-     "text": "Gợi ý chữa bài Thực hành 2",
-     "reveal": "ex02-th2"
-    },
-    {
-     "t": "table",
-     "rows": [
-      [
-       {
-        "html": "Hạng mục kiểm soát",
-        "plain": "Hạng mục kiểm soát"
-       },
-       {
-        "html": "Kết quả chuẩn cần phát hiện",
-        "plain": "Kết quả chuẩn cần phát hiện"
-       }
-      ],
-      [
-       {
-        "html": "Minh Quân (NT-A)",
-        "plain": "Minh Quân (NT-A)"
-       },
-       {
-        "html": "Lỗi nhân dòng #4 dư 10 tr (109,2 tr thay vì 119,2 tr) → tổng trước VAT 545,8 tr, sau VAT 600,38 tr; cần chốt trọn gói phế thải (+15 tr) và làm ngoài giờ (HSMT cấm khoan cắt ban ngày). Đạt HSMT về tiến độ, bảo hành, bảo lãnh.",
-        "plain": "Lỗi nhân dòng #4 dư 10 tr (109,2 tr thay vì 119,2 tr) → tổng trước VAT 545,8 tr, sau VAT 600,38 tr; cần chốt trọn gói phế thải (+15 tr) và làm ngoài giờ (HSMT cấm khoan cắt ban ngày). Đạt HSMT về tiến độ, bảo hành, bảo lãnh."
-       }
-      ],
-      [
-       {
-        "html": "Hưng Thịnh (NT-B)",
-        "plain": "Hưng Thịnh (NT-B)"
-       },
-       {
-        "html": "462 tr đã VAT là 'rẻ ảo': bỏ sót Trần thạch cao 300 m² & Nghiệm thu PCCC (+124,3 tr sau VAT → ~586,3 tr); đơn giá miệng gió cao hơn +31,4%; TRƯỢT HSMT (tiến độ 35 ngày, bảo hành 6 tháng, tạm ứng 50%, không bảo lãnh, vật tư không rõ hãng).",
-        "plain": "462 tr đã VAT là 'rẻ ảo': bỏ sót Trần thạch cao 300 m² & Nghiệm thu PCCC (+124,3 tr sau VAT → ~586,3 tr); đơn giá miệng gió cao hơn +31,4%; TRƯỢT HSMT (tiến độ 35 ngày, bảo hành 6 tháng, tạm ứng 50%, không bảo lãnh, vật tư không rõ hãng)."
-       }
-      ],
-      [
-       {
-        "html": "Hợp đồng V2 vs V1",
-        "plain": "Hợp đồng V2 vs V1"
-       },
-       {
-        "html": "Phát hiện đủ 5 nhóm thay đổi bất lợi (fit-out 45 ngày + miễn DV; bỏ tăng giá 5%/năm; miễn ĐH ngoài giờ đến 21h; giảm cọc 3→1 tháng + bỏ lãi chậm trả; bỏ mất cọc & bỏ hoàn trả mặt bằng nguyên trạng).",
-        "plain": "Phát hiện đủ 5 nhóm thay đổi bất lợi (fit-out 45 ngày + miễn DV; bỏ tăng giá 5%/năm; miễn ĐH ngoài giờ đến 21h; giảm cọc 3→1 tháng + bỏ lãi chậm trả; bỏ mất cọc & bỏ hoàn trả mặt bằng nguyên trạng)."
-       }
+      "id": "ex02-check",
+      "type": "mcq",
+      "scope": "student",
+      "title": "Kiểm tra nhanh Buổi 2",
+      "intro": "4 câu về năng lực AI Đa phương thức (Vision, Audio, Document) và kiểm soát sai sót.",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Năng lực 'AI Đa phương thức' (Multimodal AI) có nghĩa là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "AI chỉ chạy được trên nhiều trình duyệt khác nhau"
+            },
+            {
+              "key": "B",
+              "text": "AI có khả năng tiếp nhận và xử lý đồng thời nhiều định dạng: văn bản, hình ảnh, PDF scan, biểu đồ, âm thanh và video"
+            },
+            {
+              "key": "C",
+              "text": "AI tự động kết nối ngân hàng để thanh toán"
+            },
+            {
+              "key": "D",
+              "text": "AI chỉ dùng để vẽ tranh nghệ thuật"
+            }
+          ],
+          "correct": "B",
+          "explain": "Multimodal mở rộng AI vượt xa khung gõ chữ: đọc ảnh chụp hiện trường, bóc bảng scan, nghe hiểu cuộc họp và tạo nội dung trực quan."
+        },
+        {
+          "id": "q2",
+          "text": "Khi dùng AI bóc tách một bảng báo giá PDF dài để so sánh, cách phân vai nào là AN TOÀN và CHÍNH XÁC nhất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Để AI đọc PDF rồi tự cộng nhẩm tổng tiền và tin luôn kết quả"
+            },
+            {
+              "key": "B",
+              "text": "AI chịu trách nhiệm bóc tách từng dòng sang bảng chuẩn kèm nguồn; Excel hoặc Python chịu trách nhiệm kiểm tra lại phép nhân và tổng tiền"
+            },
+            {
+              "key": "C",
+              "text": "Chỉ yêu cầu AI đọc dòng tổng cộng cuối trang"
+            },
+            {
+              "key": "D",
+              "text": "Bỏ qua các ghi chú nhỏ ở chân trang cho đỡ rối"
+            }
+          ],
+          "correct": "B",
+          "explain": "Tách rõ năng lực: AI rất mạnh về đọc hiểu & chuẩn hóa văn bản phi cấu trúc; công thức Excel/Python đảm bảo độ chính xác số học 100%."
+        },
+        {
+          "id": "q3",
+          "text": "Khi giao AI đối chiếu 2 phiên bản hợp đồng dài nhiều trang, yêu cầu nào giúp lãnh đạo kiểm chứng nhanh và tránh bỏ sót?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hỏi ngắn gọn: 'Hợp đồng này có ổn không?'"
+            },
+            {
+              "key": "B",
+              "text": "Yêu cầu lập bảng đối chiếu từng điểm thêm/sửa/xóa, bắt buộc trích rõ số điều/số trang gốc và đánh giá mức độ rủi ro theo bộ tiêu chí (Rubric)"
+            },
+            {
+              "key": "C",
+              "text": "Để AI tự viết lại toàn bộ hợp đồng mới"
+            },
+            {
+              "key": "D",
+              "text": "Chỉ đọc trang đầu và trang cuối"
+            }
+          ],
+          "correct": "B",
+          "explain": "Ép trích số điều/số trang giúp lãnh đạo mở đúng chỗ để xác minh trong vài phút và hạn chế hiệu ứng Lost in the Middle."
+        },
+        {
+          "id": "q4",
+          "text": "Khi dùng AI tạo hình ảnh minh họa phương án bố trí nội thất cho một mặt bằng văn phòng đang trống, giới hạn nào cần lưu ý?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hình ảnh AI dùng để gợi ý ý tưởng và giúp khách hình dung nhanh; KHÔNG thay thế bản vẽ kỹ thuật thi công và cần ghi rõ là ảnh minh họa"
+            },
+            {
+              "key": "B",
+              "text": "Có thể đưa ảnh AI trực tiếp cho nhà thầu thi công mà không cần kiến trúc sư"
+            },
+            {
+              "key": "C",
+              "text": "AI không bao giờ vẽ sai tỷ lệ kích thước phòng"
+            },
+            {
+              "key": "D",
+              "text": "Ảnh AI tự động xin được giấy phép PCCC"
+            }
+          ],
+          "correct": "A",
+          "explain": "AI sáng tạo hình ảnh rất mạnh cho giai đoạn ý tưởng và truyền thông, nhưng không có năng lực thiết kế kỹ thuật chuẩn xác theo kết cấu thật."
+        }
       ]
-     ],
-     "reveal": "ex02-th2"
-    }
-   ],
-   "activity": "ex02-th2",
-   "id": "s5"
-  },
-  {
-   "title": "Tổng kết Buổi 2",
-   "kind": "content",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "Sản phẩm mang về sau Buổi 2: <strong>Bộ quy trình 2 lớp + 2 bộ Prompt chuẩn</strong> để Giám đốc bóc tách báo giá công trình/hồ sơ thầu và kiểm tra hợp đồng, công nợ, báo cáo chỉ trong 10–15 phút thay vì nửa ngày.",
-     "plain": "Sản phẩm mang về sau Buổi 2: Bộ quy trình 2 lớp + 2 bộ Prompt chuẩn để Giám đốc bóc tách báo giá công trình/hồ sơ thầu và kiểm tra hợp đồng, công nợ, báo cáo chỉ trong 10–15 phút thay vì nửa ngày.",
-     "callout": "apply"
     },
     {
-     "t": "activity",
-     "id": "ex02-review",
-     "title": "Câu hỏi ôn tập Buổi 2",
-     "inline": false
-    }
-   ],
-   "id": "s6"
-  },
-  {
-   "title": "Ghi chú cho giảng viên",
-   "kind": "teacher",
-   "blocks": [
-    {
-     "t": "table",
-     "rows": [
-      [
-       {
-        "html": "Thời lượng",
-        "plain": "Thời lượng"
-       },
-       {
-        "html": "Nhịp triển khai (180 phút)",
-        "plain": "Nhịp triển khai (180 phút)"
-       }
-      ],
-      [
-       {
-        "html": "10 phút",
-        "plain": "10 phút"
-       },
-       {
-        "html": "Câu hỏi mở đầu & kết nối nỗi đau bóc tách báo giá, soát hợp đồng của Giám đốc.",
-        "plain": "Câu hỏi mở đầu & kết nối nỗi đau bóc tách báo giá, soát hợp đồng của Giám đốc."
-       }
-      ],
-      [
-       {
-        "html": "44 phút",
-        "plain": "44 phút"
-       },
-       {
-        "html": "Lý thuyết: Extractor vs Reviewer, 3 rủi ro BOQ, kiểm tra 2 lớp, chạy FlowDemo & mô hình Bid Leveling.",
-        "plain": "Lý thuyết: Extractor vs Reviewer, 3 rủi ro BOQ, kiểm tra 2 lớp, chạy FlowDemo & mô hình Bid Leveling."
-       }
-      ],
-      [
-       {
-        "html": "10 phút",
-        "plain": "10 phút"
-       },
-       {
-        "html": "Kiểm tra nhanh 4 câu & chữa ngắn.",
-        "plain": "Kiểm tra nhanh 4 câu & chữa ngắn."
-       }
-      ],
-      [
-       {
-        "html": "45 phút",
-        "plain": "45 phút"
-       },
-       {
-        "html": "Thực hành 1: Học viên tải 2 báo giá + HSMT, chạy bóc tách trên ChatGPT/Claude + kiểm dòng #4 trên Excel.",
-        "plain": "Thực hành 1: Học viên tải 2 báo giá + HSMT, chạy bóc tách trên ChatGPT/Claude + kiểm dòng #4 trên Excel."
-       }
-      ],
-      [
-       {
-        "html": "30 phút",
-        "plain": "30 phút"
-       },
-       {
-        "html": "Thực hành 2: So sánh hợp đồng V1 vs V2 phát hiện 5 bẫy ẩn.",
-        "plain": "Thực hành 2: So sánh hợp đồng V1 vs V2 phát hiện 5 bẫy ẩn."
-       }
-      ],
-      [
-       {
-        "html": "41 phút",
-        "plain": "41 phút"
-       },
-       {
-        "html": "Hoàn thiện phiếu Thực hành 2, đóng bài, chấm/chữa trực tiếp lỗi hay gặp và công bố gợi ý.",
-        "plain": "Hoàn thiện phiếu Thực hành 2, đóng bài, chấm/chữa trực tiếp lỗi hay gặp và công bố gợi ý."
-       }
+      "id": "ex02-th2",
+      "type": "practice",
+      "scope": "student",
+      "title": "Phiếu trải nghiệm 2 – Bản đồ AI Đa phương thức",
+      "section": "s4",
+      "intro": "Hệ thống hóa 3 vai trò của AI (Extractor, Reviewer, Generator) trên các đầu vào đa phương thức và xác định các điểm kiểm chứng cần thiết.",
+      "fields": [
+        {
+          "type": "board",
+          "key": "ban_do_da_phuong_thuc",
+          "size": [
+            1680,
+            720
+          ],
+          "label": "Bản đồ AI Đa phương thức: Đầu vào → Vai trò xử lý → Chốt kiểm chứng",
+          "hint": "Nối các dạng đầu vào đa phương thức (ảnh/PDF, văn bản dài, âm thanh họp) sang đúng vai trò AI (Extractor, Reviewer, Generator) và chốt kiểm chứng của con người.",
+          "steps": [
+            "Ở cột ①, mô tả 1 ví dụ thực tế cho từng loại đầu vào (ảnh chụp/PDF, hợp đồng/tài liệu dài, ghi âm họp).",
+            "Ở cột ②, chọn đúng vai trò xử lý AI và ghi định dạng đầu ra mong muốn.",
+            "Ở cột ③, ghi cách kiểm chứng gốc (Excel kiểm số, mở đúng điều khoản, duyệt nội dung) và nối dây toàn bộ luồng."
+          ],
+          "zones": [
+            {
+              "x": 20,
+              "y": 20,
+              "w": 480,
+              "h": 680,
+              "label": "① Đầu vào Đa phương thức",
+              "color": "amber",
+              "hint": "Không chỉ văn bản — AI đọc ảnh, PDF scan, âm thanh"
+            },
+            {
+              "x": 530,
+              "y": 20,
+              "w": 600,
+              "h": 680,
+              "label": "② Vai trò xử lý của AI",
+              "color": "blue",
+              "hint": "Extractor · Reviewer · Generator"
+            },
+            {
+              "x": 1160,
+              "y": 20,
+              "w": 500,
+              "h": 680,
+              "label": "③ Kiểm chứng & Human-in-the-loop",
+              "color": "green",
+              "hint": "Con người xác minh bản gốc trước khi dùng"
+            }
+          ],
+          "kinds": [
+            {
+              "kind": "inp",
+              "label": "Đầu vào đa phương thức",
+              "color": "amber",
+              "icon": "📎",
+              "add": false,
+              "hint": "Ví dụ loại tài liệu/ảnh/âm thanh thực tế"
+            },
+            {
+              "kind": "role",
+              "label": "Vai trò của AI",
+              "color": "blue",
+              "icon": "✨",
+              "add": false,
+              "options": [
+                "Extractor (Bóc tách bảng)",
+                "Reviewer (Đối chiếu/Soi lỗi)",
+                "Generator (Tạo nội dung/Slide/Ảnh)"
+              ],
+              "optionLabel": "Vai trò AI…",
+              "tones": {
+                "Extractor (Bóc tách bảng)": "ok",
+                "Reviewer (Đối chiếu/Soi lỗi)": "info",
+                "Generator (Tạo nội dung/Slide/Ảnh)": "warn"
+              },
+              "props": [
+                {
+                  "key": "dau_ra",
+                  "label": "Đầu ra chuẩn",
+                  "placeholder": "VD: Bảng CSV / Bảng rủi ro / Biên bản họp"
+                }
+              ],
+              "hint": "AI thực hiện bước nào trên đầu vào này?"
+            },
+            {
+              "kind": "guard",
+              "label": "Chốt kiểm chứng",
+              "color": "green",
+              "icon": "✅",
+              "add": false,
+              "hint": "Ai kiểm tra, kiểm tra điểm dễ sai nào?"
+            },
+            {
+              "kind": "note",
+              "label": "Ghi chú",
+              "color": "slate",
+              "icon": "📝",
+              "add": true,
+              "hint": "Ý tưởng hoặc câu hỏi cần trao đổi thêm…"
+            }
+          ],
+          "nodes": [
+            {
+              "id": "i_img",
+              "kind": "inp",
+              "x": 42,
+              "y": 70,
+              "locked": true,
+              "title": "Ảnh chụp biên bản / Báo giá PDF scan"
+            },
+            {
+              "id": "i_doc",
+              "kind": "inp",
+              "x": 42,
+              "y": 280,
+              "locked": true,
+              "title": "Tài liệu dài / 2 phiên bản hợp đồng"
+            },
+            {
+              "id": "i_audio",
+              "kind": "inp",
+              "x": 42,
+              "y": 490,
+              "locked": true,
+              "title": "Ghi âm cuộc họp / Ý tưởng brochure"
+            },
+            {
+              "id": "r_ext",
+              "kind": "role",
+              "x": 554,
+              "y": 70,
+              "locked": true,
+              "title": "Bóc tách sang bảng cột chuẩn"
+            },
+            {
+              "id": "r_rev",
+              "kind": "role",
+              "x": 554,
+              "y": 280,
+              "locked": true,
+              "title": "Đối chiếu thay đổi & chấm theo Rubric"
+            },
+            {
+              "id": "r_gen",
+              "kind": "role",
+              "x": 554,
+              "y": 490,
+              "locked": true,
+              "title": "Rút trích biên bản / Dựng slide & ảnh minh họa"
+            },
+            {
+              "id": "g_check",
+              "kind": "guard",
+              "x": 1184,
+              "y": 260,
+              "locked": true,
+              "title": "Kiểm chứng 2 lớp: Excel kiểm số + Mở đúng trang gốc + Duyệt"
+            }
+          ],
+          "links": [
+            {
+              "a": "inp",
+              "b": "role",
+              "fields": [
+                {
+                  "key": "cach_lam",
+                  "label": "Yêu cầu giao AI",
+                  "placeholder": "VD: Trích từng dòng kèm số trang nguồn"
+                }
+              ]
+            },
+            {
+              "a": "role",
+              "b": "guard",
+              "fields": [
+                {
+                  "key": "kiem_tra",
+                  "label": "Điểm cần kiểm lại",
+                  "placeholder": "VD: Kiểm phép nhân & tên riêng/số tiền"
+                }
+              ]
+            }
+          ],
+          "goals": [
+            {
+              "type": "tagged",
+              "kind": "role",
+              "text": "Chọn đúng vai trò cho cả 3 khối xử lý AI"
+            },
+            {
+              "type": "filled",
+              "kind": [
+                "inp",
+                "role",
+                "guard"
+              ],
+              "text": "Điền nội dung cho cả 7 thẻ trên bảng"
+            },
+            {
+              "type": "each",
+              "kind": "inp",
+              "to": [
+                "role"
+              ],
+              "text": "Nối mỗi loại đầu vào tới vai trò AI phù hợp"
+            },
+            {
+              "type": "each",
+              "kind": "role",
+              "to": [
+                "guard"
+              ],
+              "text": "Nối cả 3 vai trò AI sang chốt kiểm chứng"
+            }
+          ],
+          "summary": {
+            "type": "cards",
+            "kind": [
+              "inp",
+              "role",
+              "guard"
+            ],
+            "title": "Bản đồ AI Đa phương thức & Kiểm chứng (Buổi 2)",
+            "cols": [
+              {
+                "key": "title",
+                "label": "Khối"
+              },
+              {
+                "key": "tag",
+                "label": "Vai trò"
+              },
+              {
+                "key": "dau_ra",
+                "label": "Đầu ra"
+              },
+              {
+                "key": "text",
+                "label": "Nội dung"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "key": "bang_nang_luc_b2",
+          "label": "Đánh giá 4 năng lực AI Đa phương thức: năng lực nào hữu ích nhất với doanh nghiệp của Anh/Chị?",
+          "columns": [
+            {
+              "key": "nang_luc",
+              "label": "Năng lực AI Đa phương thức"
+            },
+            {
+              "key": "ung_dung",
+              "label": "Ví dụ loại tài liệu/việc có thể áp dụng"
+            },
+            {
+              "key": "muc_do",
+              "label": "Mức độ ưu tiên thử nghiệm",
+              "options": [
+                "Thử ngay",
+                "Cân nhắc sau",
+                "Chưa cần"
+              ]
+            },
+            {
+              "key": "rui_ro",
+              "label": "Rủi ro cần kiểm soát"
+            }
+          ],
+          "rows": [
+            {
+              "nang_luc": "Vision – Đọc ảnh chụp / PDF scan sang bảng"
+            },
+            {
+              "nang_luc": "Reviewer – Đối chiếu văn bản dài / hợp đồng"
+            },
+            {
+              "nang_luc": "Audio / Meeting AI – Tóm tắt cuộc họp & đầu việc"
+            },
+            {
+              "nang_luc": "Visual / Slide AI – Dựng slide & ảnh minh họa"
+            }
+          ],
+          "min_rows": 3
+        },
+        {
+          "type": "textarea",
+          "key": "nguyen_tac_kiem_soat",
+          "label": "3 nguyên tắc kiểm soát khi cho đội ngũ dùng AI xử lý tài liệu & nội dung đa phương thức",
+          "hint": "Gợi ý: tách AI bóc tách vs Excel tính toán, trích dẫn trang nguồn, minh bạch ảnh/nội dung AI tạo."
+        }
       ]
-     ]
-    }
-   ],
-   "id": "s7"
-  }
- ],
- "activities": [
-  {
-   "id": "ex02-opening",
-   "type": "open",
-   "scope": "student",
-   "title": "Câu hỏi mở đầu buổi học",
-   "intro": "Trả lời dựa trên trải nghiệm điều hành thực tế của bạn trước khi vào bài.",
-   "questions": [
-    {
-     "id": "q1",
-     "text": "Khi nhận 3 bảng báo giá cải tạo/bảo trì từ 3 nhà thầu khác nhau (PDF, Excel khác mẫu), bạn thường mất bao lâu để so sánh và hay lo bỏ sót điều gì nhất?"
     },
     {
-     "id": "q2",
-     "text": "Nếu nhân viên trình một bản hợp đồng thuê mà khách hàng đã sửa vài chi tiết nhỏ bên trong, hiện nay bạn kiểm tra bằng cách nào?"
-    }
-   ]
-  },
-  {
-   "id": "ex02-check",
-   "type": "mcq",
-   "scope": "student",
-   "title": "Kiểm tra nhanh Buổi 2",
-   "intro": "4 câu tình huống về bóc tách báo giá công trình (BOQ) và kiểm soát tài liệu 2 lớp.",
-   "questions": [
-    {
-     "id": "q1",
-     "text": "Khi bóc tách bảng khối lượng (BOQ) dài 120 dòng từ file PDF, cách làm nào ĐÚNG nhất để đảm bảo không sai tổng tiền?",
-     "options": [
-      {
-       "key": "A",
-       "text": "Để AI đọc PDF rồi tự cộng nhẩm và tin luôn con số tổng AI báo"
-      },
-      {
-       "key": "B",
-       "text": "Yêu cầu AI chỉ tóm tắt 5 hạng mục lớn nhất để đọc cho nhanh"
-      },
-      {
-       "key": "C",
-       "text": "Dùng AI/Python bóc tách đủ từng dòng theo STT gốc sang Excel, rồi dùng công thức Excel kiểm tra lại Khối lượng × Đơn giá và đối chiếu Tổng cộng bản gốc"
-      },
-      {
-       "key": "D",
-       "text": "Chụp ảnh màn hình từng trang rồi nhờ AI đoán xem nhà thầu nào rẻ hơn"
-      }
-     ],
-     "correct": "C",
-     "explain": "LLM giỏi đọc hiểu & chuẩn hóa văn bản nhưng dễ cộng sai hoặc gộp dòng ở bảng dài. Luôn tách rõ: AI bóc tách trường dữ liệu — Excel/Python kiểm chứng số học."
-    },
-    {
-     "id": "q2",
-     "text": "Nhà thầu Hưng Thịnh báo giá 462 triệu (đã VAT), thấp hơn Minh Quân (555,8 triệu chưa VAT). Bước nào bắt buộc phải làm trước khi kết luận Hưng Thịnh rẻ hơn?",
-     "options": [
-      {
-       "key": "A",
-       "text": "Chọn ngay Hưng Thịnh để tiết kiệm gần 140 triệu"
-      },
-      {
-       "key": "B",
-       "text": "Thực hiện Bid Leveling: quy đổi cùng mặt bằng VAT, cộng bù các hạng mục bị bỏ sót (trần thạch cao, nghiệm thu PCCC) và đối chiếu điều kiện tiên quyết HSMT"
-      },
-      {
-       "key": "C",
-       "text": "Yêu cầu Minh Quân giảm thẳng xuống 460 triệu mà không cần đọc chi tiết"
-      },
-      {
-       "key": "D",
-       "text": "Chia đôi gói thầu cho cả hai nhà thầu"
-      }
-     ],
-     "correct": "B",
-     "explain": "Báo giá 'rẻ ảo' thường đến từ việc bỏ sót hạng mục bắt buộc hoặc loại trừ chi phí nghiệm thu/VAT. Bid Leveling giúp so sánh trên cùng một phạm vi công việc."
-    },
-    {
-     "id": "q3",
-     "text": "Kỹ thuật kiểm tra chéo (2 lớp AI) khi soát hợp đồng hoặc hồ sơ thầu có tác dụng chính là gì?",
-     "options": [
-      {
-       "key": "A",
-       "text": "Để thay thế hoàn toàn việc Giám đốc phải đọc lại tài liệu gốc"
-      },
-      {
-       "key": "B",
-       "text": "Dùng một mô hình AI thứ hai đóng vai phản biện độc lập để tìm các lỗi, mâu thuẫn hoặc điều khoản bất lợi mà lần kiểm tra đầu bị sót"
-      },
-      {
-       "key": "C",
-       "text": "Để làm tăng dung lượng file báo cáo"
-      },
-      {
-       "key": "D",
-       "text": "Để tự động ký duyệt hợp đồng không cần người kiểm tra"
-      }
-     ],
-     "correct": "B",
-     "explain": "Kiểm tra 2 lớp (vd ChatGPT kiểm lần 1, Claude phản biện lần 2) giúp giảm mạnh điểm mù, nhưng Giám đốc vẫn phải đối chiếu trực tiếp tại trang/mục được trích dẫn."
-    },
-    {
-     "id": "q4",
-     "text": "Trong Prompt kiểm soát nội bộ, câu ràng buộc nào giúp ngăn hiện tượng AI 'nói cho đủ ý' (Hallucination)?",
-     "options": [
-      {
-       "key": "A",
-       "text": "\"Hãy viết thật thuyết phục và chuyên nghiệp\""
-      },
-      {
-       "key": "B",
-       "text": "\"Nếu thiếu thông tin, hãy tự ước lượng theo mặt bằng thị trường\""
-      },
-      {
-       "key": "C",
-       "text": "\"Mọi phát hiện phải ghi rõ trích dẫn trang/mục gốc; nếu không đủ căn cứ trong tài liệu, ghi rõ 'Chưa thể xác minh'\""
-      },
-      {
-       "key": "D",
-       "text": "\"Trả lời trong đúng 100 từ\""
-      }
-     ],
-     "correct": "C",
-     "explain": "Ép trích dẫn vị trí gốc và cho phép AI trả lời 'Chưa thể xác minh' là cách hiệu quả nhất để triệt tiêu suy diễn."
-    }
-   ]
-  },
-  {
-   "id": "ex02-th2",
-   "type": "practice",
-   "scope": "student",
-   "title": "Thực hành 2 – Bóc tách Báo giá Công trình, HSMT & Soát Hợp đồng",
-   "section": "s5",
-   "intro": "Tải bộ file giả lập gói Cải tạo Tầng 5 Tòa C và Hợp đồng phòng C-501 (V1/V2), thực hành bóc tách trên ChatGPT/Claude + Excel rồi nộp kết quả kiểm soát.",
-   "fields": [
-    {
-     "type": "board",
-     "key": "quy_trinh_kiem_soat",
-     "size": [
-      1680,
-      740
-     ],
-     "label": "Sơ đồ Bóc tách Báo giá Công trình / Hồ sơ Thầu & Kiểm soát 2 lớp",
-     "hint": "Điền vai trò của từng bước từ tài liệu đầu vào (báo giá/HSMT/hợp đồng) → AI 1 bóc tách → Excel kiểm số học → AI 2 phản biện → Giám đốc duyệt, rồi nối luồng xử lý.",
-     "steps": [
-      "Ở cột ①, điền rủi ro/bẫy đặc trưng cần phát hiện trên Báo giá công trình và Hợp đồng thuê.",
-      "Ở cột ②, chọn vai trò đúng cho AI 1, Excel/Python và AI 2; ghi rõ thông số kiểm chứng.",
-      "Ở cột ③, ghi quyết định cuối cùng của Giám đốc và kéo dây nối toàn bộ quy trình kiểm soát."
-     ],
-     "zones": [
-      {
-       "x": 20,
-       "y": 20,
-       "w": 480,
-       "h": 700,
-       "label": "① Hồ sơ cần bóc tách & kiểm soát",
-       "color": "amber",
-       "hint": "Báo giá BOQ, HSMT/HSDT, Hợp đồng v1/v2"
-      },
-      {
-       "x": 530,
-       "y": 20,
-       "w": 600,
-       "h": 700,
-       "label": "② Xử lý & Kiểm soát nhiều lớp",
-       "color": "blue",
-       "hint": "AI Extractor + Excel/Python + AI Reviewer"
-      },
-      {
-       "x": 1160,
-       "y": 20,
-       "w": 500,
-       "h": 700,
-       "label": "③ Đối chiếu gốc & Phê duyệt",
-       "color": "green",
-       "hint": "Human-in-the-loop: Giám đốc chốt phương án"
-      }
-     ],
-     "kinds": [
-      {
-       "kind": "doc",
-       "label": "Hồ sơ đầu vào",
-       "color": "amber",
-       "icon": "📑",
-       "add": false,
-       "hint": "Các bẫy/rủi ro cần soi trên tài liệu này"
-      },
-      {
-       "kind": "layer",
-       "label": "Lớp xử lý / Kiểm soát",
-       "color": "blue",
-       "icon": "🔎",
-       "add": false,
-       "options": [
-        "AI Extractor (Bóc tách)",
-        "Excel / Python (Tính toán)",
-        "AI Reviewer (Phản biện)"
-       ],
-       "optionLabel": "Vai trò lớp…",
-       "tones": {
-        "AI Extractor (Bóc tách)": "info",
-        "Excel / Python (Tính toán)": "ok",
-        "AI Reviewer (Phản biện)": "warn"
-       },
-       "props": [
+      "id": "ex02-review",
+      "type": "open",
+      "scope": "student",
+      "title": "Câu hỏi ôn tập",
+      "intro": "Câu hỏi đúc kết theo góc nhìn lãnh đạo về bản chất và năng lực AI. Phần gợi ý hiện ra khi giảng viên công bố.",
+      "questions": [
         {
-         "key": "dau_ra",
-         "label": "Đầu ra chuẩn",
-         "placeholder": "VD: Bảng CSV 8 cột có trang nguồn"
-        }
-       ],
-       "hint": "Nhiệm vụ cụ thể của lớp này"
-      },
-      {
-       "kind": "decide",
-       "label": "Quyết định Giám đốc",
-       "color": "green",
-       "icon": "🏛️",
-       "add": false,
-       "hint": "Yêu cầu giải trình & quyết định đàm phán"
-      },
-      {
-       "kind": "note",
-       "label": "Ghi chú",
-       "color": "slate",
-       "icon": "📝",
-       "add": true,
-       "hint": "Ý tưởng hoặc câu hỏi cần trao đổi thêm…"
-      }
-     ],
-     "nodes": [
-      {
-       "id": "d_boq",
-       "kind": "doc",
-       "x": 42,
-       "y": 90,
-       "locked": true,
-       "title": "Báo giá công trình & HSMT (Minh Quân vs Hưng Thịnh)"
-      },
-      {
-       "id": "d_hd",
-       "kind": "doc",
-       "x": 42,
-       "y": 410,
-       "locked": true,
-       "title": "Hợp đồng thuê văn phòng (So sánh V1 vs V2)"
-      },
-      {
-       "id": "l_ai1",
-       "kind": "layer",
-       "x": 554,
-       "y": 70,
-       "locked": true,
-       "title": "Bước 1 – Bóc tách dữ liệu có cấu trúc"
-      },
-      {
-       "id": "l_xls",
-       "kind": "layer",
-       "x": 554,
-       "y": 290,
-       "locked": true,
-       "title": "Bước 2 – Kiểm chứng số học & tổng dòng"
-      },
-      {
-       "id": "l_ai2",
-       "kind": "layer",
-       "x": 554,
-       "y": 510,
-       "locked": true,
-       "title": "Bước 3 – Phản biện chéo & tìm bẫy loại trừ"
-      },
-      {
-       "id": "g_orig",
-       "kind": "decide",
-       "x": 1184,
-       "y": 130,
-       "locked": true,
-       "title": "Đối chiếu trang/dòng gốc tài liệu"
-      },
-      {
-       "id": "g_ceo",
-       "kind": "decide",
-       "x": 1184,
-       "y": 430,
-       "locked": true,
-       "title": "Giám đốc chốt yêu cầu giải trình & phê duyệt"
-      }
-     ],
-     "links": [
-      {
-       "a": "doc",
-       "b": "layer",
-       "fields": [
+          "id": "q1",
+          "text": "Phân biệt 3 vai trò khác nhau của AI trên tài liệu: Generator, Extractor và Reviewer.",
+          "answer": "Generator tạo nội dung mới (văn bản, slide, ảnh); Extractor rút trích dữ liệu phi cấu trúc (PDF, ảnh chụp) ra bảng/JSON chuẩn; Reviewer đối chiếu, tìm mâu thuẫn và đánh giá rủi ro dựa trên bộ tiêu chí (Rubric)."
+        },
         {
-         "key": "yeu_cau",
-         "label": "Yêu cầu xử lý",
-         "placeholder": "VD: Trích đủ 8 hạng mục, không gộp dòng"
-        }
-       ]
-      },
-      {
-       "a": "layer",
-       "b": "layer",
-       "fields": [
+          "id": "q2",
+          "text": "Nêu 3 lỗi đặc trưng khi AI đọc bảng biểu/tài liệu dài và nguyên tắc kiểm chứng 2 lớp để khắc phục.",
+          "answer": "3 lỗi: sót hoặc tự gộp dòng khi bảng dài; lệch cột ở ảnh mờ/ô gộp; cộng nhân nhẩm sai. Khắc phục: AI 1 bóc tách có số trang nguồn → Excel/Python kiểm số học → AI 2 phản biện theo tiêu chí → con người đối chiếu bản gốc."
+        },
         {
-         "key": "chuyen_tiep",
-         "label": "Dữ liệu bàn giao",
-         "placeholder": "VD: Bảng CSV chuẩn + cột sai lệch"
+          "id": "q3",
+          "text": "AI nghe hiểu cuộc họp (Meeting AI) làm được gì và con người cần rà lại điểm nào trước khi ban hành biên bản?",
+          "answer": "AI chuyển băng ghi âm thành bản tóm tắt theo chủ đề, tách danh sách đầu việc, người phụ trách và hạn chót. Con người cần rà lại tên riêng, con số tiền/ngày cam kết và các đầu việc bị nói bóng gió chưa chốt người làm."
         }
-       ]
-      },
-      {
-       "a": "layer",
-       "b": "decide",
-       "fields": [
-        {
-         "key": "can_cu",
-         "label": "Căn cứ đối chiếu",
-         "placeholder": "VD: Trang 1 mục Điều kiện thương mại"
-        }
-       ]
-      },
-      {
-       "a": "decide",
-       "b": "decide",
-       "fields": [
-        {
-         "key": "hanh_dong",
-         "label": "Hành động",
-         "placeholder": "VD: Gửi danh sách 4 câu hỏi làm rõ"
-        }
-       ]
-      }
-     ],
-     "goals": [
-      {
-       "type": "tagged",
-       "kind": "layer",
-       "text": "Chọn đúng vai trò cho cả 3 lớp xử lý (AI 1, Excel/Python, AI 2)"
-      },
-      {
-       "type": "filled",
-       "kind": [
-        "doc",
-        "layer",
-        "decide"
-       ],
-       "text": "Điền đầy đủ nội dung cho cả 7 thẻ trên bảng"
-      },
-      {
-       "type": "props",
-       "kind": "layer",
-       "fields": [
-        "dau_ra"
-       ],
-       "text": "Ghi đầu ra chuẩn cho 3 lớp xử lý"
-      },
-      {
-       "type": "links",
-       "min": 5,
-       "text": "Nối đầy đủ mạch từ Hồ sơ → 3 lớp kiểm soát → Đối chiếu gốc → Giám đốc"
-      }
-     ],
-     "warnings": [
-      {
-       "type": "tag",
-       "node": "l_xls",
-       "value": "AI Extractor (Bóc tách)",
-       "text": "Kiểm chứng phép nhân và cộng tổng phải làm bằng Excel/Python, không để AI cộng nhẩm."
-      },
-      {
-       "type": "tag",
-       "node": "l_xls",
-       "value": "AI Reviewer (Phản biện)",
-       "text": "Bước kiểm tra số học thuộc lớp Excel / Python (Tính toán)."
-      }
-     ],
-     "summary": {
-      "type": "cards",
-      "kind": [
-       "doc",
-       "layer",
-       "decide"
-      ],
-      "title": "Sơ đồ Kiểm soát & Bóc tách Tài liệu 2 lớp",
-      "cols": [
-       {
-        "key": "title",
-        "label": "Bước"
-       },
-       {
-        "key": "tag",
-        "label": "Vai trò"
-       },
-       {
-        "key": "dau_ra",
-        "label": "Đầu ra"
-       },
-       {
-        "key": "text",
-        "label": "Nội dung"
-       }
       ]
-     }
-    },
-    {
-     "type": "table",
-     "key": "bang_so_sanh_thau",
-     "label": "Bảng đối chiếu báo giá & phát hiện rủi ro (Minh Quân vs Hưng Thịnh)",
-     "columns": [
-      {
-       "key": "nha_thau",
-       "label": "Nhà thầu",
-       "options": [
-        "Minh Quân (NT-A)",
-        "Hưng Thịnh (NT-B)"
-       ]
-      },
-      {
-       "key": "gia_giay",
-       "label": "Tổng giá ghi trên giấy"
-      },
-      {
-       "key": "loi_sai_sot",
-       "label": "Lỗi phép tính / Hạng mục bỏ sót / Bẫy loại trừ phát hiện được"
-      },
-      {
-       "key": "gia_quy_doi",
-       "label": "Chi phí ước tính sau quy đổi (đã VAT + đủ phạm vi)"
-      },
-      {
-       "key": "dat_hsmt",
-       "label": "Đánh giá HSMT",
-       "options": [
-        "Đạt (cần đàm phán ngoại lệ)",
-        "Không đạt HSMT"
-       ]
-      }
-     ],
-     "rows": [
-      {
-       "nha_thau": "Minh Quân (NT-A)"
-      },
-      {
-       "nha_thau": "Hưng Thịnh (NT-B)"
-      }
-     ],
-     "min_rows": 3,
-     "hint": "Đối chiếu 2 báo giá với ho_so_moi_thau_fitout_tang5.md và kiểm tra phép nhân dòng #4 của Minh Quân."
-    },
-    {
-     "type": "table",
-     "key": "bang_hop_dong",
-     "label": "Bảng phát hiện 5 thay đổi rủi ro trong Hợp đồng thuê V2 so với V1",
-     "columns": [
-      {
-       "key": "dieu",
-       "label": "Điều khoản"
-      },
-      {
-       "key": "ban_v1",
-       "label": "Bản chuẩn V1 (Công ty)"
-      },
-      {
-       "key": "ban_v2",
-       "label": "Bản khách sửa V2"
-      },
-      {
-       "key": "rui_ro",
-       "label": "Mức rủi ro",
-       "options": [
-        "Cao",
-        "Trung bình",
-        "Thấp"
-       ]
-      },
-      {
-       "key": "xu_ly",
-       "label": "Phương án đàm phán đề xuất"
-      }
-     ],
-     "rows": null,
-     "min_rows": 5,
-     "hint": "So sánh hop_dong_thue_v1.md và hop_dong_thue_v2.md (fit-out, tăng giá, ngoài giờ, cọc, hoàn trả mặt bằng)."
-    },
-    {
-     "type": "textarea",
-     "key": "cau_hoi_lam_ro",
-     "label": "Danh sách 4–5 câu hỏi làm rõ Giám đốc cần gửi nhà thầu trước khi thương thảo",
-     "hint": "Ghi câu hỏi cụ thể gắn với số liệu và điều khoản đã phát hiện."
     }
-   ]
-  },
-  {
-   "id": "ex02-review",
-   "type": "open",
-   "scope": "student",
-   "title": "Câu hỏi ôn tập",
-   "intro": "Tự trả lời từng câu bằng ngôn ngữ quản trị của bạn. Gợi ý đáp án hiện ra khi giảng viên công bố.",
-   "questions": [
-    {
-     "id": "q1",
-     "text": "Nêu 3 rủi ro lớn nhất khi dùng AI bóc tách bảng khối lượng (BOQ) hoặc báo giá công trình dài, và cách kiểm soát từng rủi ro.",
-     "answer": "(1) Bỏ sót/gộp dòng → ép đánh STT gốc, dùng Python/Code Interpreter trích xuất từng dòng; (2) Lệch cột do PDF scan/ô gộp → trích số trang/dòng gốc và đối chiếu mẫu; (3) AI cộng trừ sai → AI chỉ bóc tách trường dữ liệu, Excel/Python tính lại Khối lượng × Đơn giá và đối chiếu Tổng cộng bản gốc."
-    },
-    {
-     "id": "q2",
-     "text": "Bid Leveling (quy đổi báo giá về cùng mặt bằng) cần kiểm tra những yếu tố nào ngoài con số tổng cuối trang?",
-     "answer": "Thuế VAT, sự đồng nhất đơn vị tính (m² vs gói), hạng mục bị bỏ sót so với HSMT, quy cách/thương hiệu vật tư, các điều kiện loại trừ (vận chuyển phế thải, làm ngoài giờ, nghiệm thu PCCC), tiến độ, bảo hành và bảo lãnh thực hiện."
-    },
-    {
-     "id": "q3",
-     "text": "Trong hợp đồng thuê văn phòng, 4 điều khoản đặc thù nào Giám đốc bắt buộc phải đưa vào Rubric kiểm tra tự động?",
-     "answer": "Thời gian miễn tiền thuê fit-out (có miễn phí dịch vụ không), tỷ lệ tăng giá thuê định kỳ hằng năm, phí điều hòa làm việc ngoài giờ, mức tiền đặt cọc và nghĩa vụ hoàn trả mặt bằng nguyên trạng khi chấm dứt."
-    }
-   ]
-  }
- ]
+  ]
 }

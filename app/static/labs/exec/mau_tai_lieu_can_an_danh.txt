@@ -1,0 +1,15 @@
+# MẪU HỒ SƠ CHỨA THÔNG TIN NHẠY CẢM (MINH HỌA BUỔI 4 – ẨN DANH HÓA DỮ LIỆU CẤP 3)
+(Toàn bộ tên, số giấy tờ và tài khoản dưới đây đều là dữ liệu giả lập)
+
+BÊN THUÊ: Công ty TNHH Thương mại Minh Tâm (MST: 0109998887)
+Người đại diện: Ông Nguyễn Văn A – Chức vụ: Giám đốc
+Số CCCD: 001085012345 – Cấp ngày: 12/05/2021 – SĐT cá nhân: 0901.234.567
+Email cá nhân: nguyenvana.director@example.vn
+Số tài khoản doanh nghiệp: 1903.8888.9999 tại Ngân hàng Mẫu – Chi nhánh Hà Nội
+
+[GHI CHÚ NỘI BỘ – KHÔNG CHIA SẺ RA NGOÀI]
+- Giá niêm yết đang chào: 360.000 đ/m²/tháng.
+- Giá sàn mật Giám đốc duyệt tối thiểu để chốt bằng được khách này: 315.000 đ/m²/tháng.
+
+ĐIỀU KHOẢN CẦN RÀ SOÁT RỦI RO PHÁP LÝ:
+- Bên thuê đề nghị chỉ đặt cọc 01 tháng tiền thuê, được chấm dứt hợp đồng bất kỳ lúc nào với báo trước 15 ngày và không chịu phạt nếu doanh thu công ty giảm.

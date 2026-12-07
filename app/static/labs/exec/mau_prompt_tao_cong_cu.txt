@@ -1,0 +1,22 @@
+# MẪU ĐẶC TẢ VIBE CODING (MINH HỌA BUỔI 6 – TẠO CÔNG CỤ TỪ NGÔN NGỮ TỰ NHIÊN)
+
+Vai trò: Bạn là kỹ sư phát triển ứng dụng web nội bộ.
+Mục tiêu: Tạo một ứng dụng web 1 trang (HTML/CSS/JS) gọn gàng, chạy được ngay trên trình duyệt máy tính và điện thoại, dùng làm "Công cụ tính nhanh Báo giá thuê văn phòng".
+
+Các ô nhập liệu:
+1. Diện tích thuê (m²)
+2. Đơn giá thuê niêm yết (đ/m²/tháng)
+3. Phí dịch vụ (đ/m²/tháng)
+4. Mức ưu đãi giảm giá (%)
+5. Số tháng đặt cọc (mặc định 3 tháng)
+6. Số ngày miễn tiền thuê thi công (Fit-out)
+
+Kết quả tự động tính và hiển thị ngay:
+- Tổng chi phí hàng tháng (tiền thuê sau ưu đãi + phí dịch vụ + VAT 10%)
+- Tổng tiền đặt cọc ban đầu
+- Giá thuê thực tế bình quân sau khi quy đổi ưu đãi miễn tiền thuê trên kỳ hạn 24 tháng
+- Nút "Sao chép bản tóm tắt báo giá" để dán thẳng vào Zalo/Email gửi khách.
+
+Yêu cầu kỹ thuật & kiểm soát:
+- Toàn bộ phép tính chạy bằng JavaScript thuần (0 đồng chi phí AI API khi vận hành).
+- Hiển thị định dạng tiền Việt Nam dễ đọc, có kiểm tra đầu vào hợp lệ (không nhận số âm).
