@@ -165,7 +165,7 @@
           "inline": false
         }
       ],
-      "id": "s1"
+      "id": "s0"
     },
     {
       "title": "B. AI có thể làm được gì? – Demo trực tiếp 2 dạng sản phẩm Vibe Coding",
@@ -254,7 +254,7 @@
           ]
         }
       ],
-      "id": "s2"
+      "id": "s1"
     },
     {
       "title": "C. Chiến lược triển khai AI cho Doanh nghiệp (AI Adoption Playbook 90 ngày)",
@@ -333,7 +333,7 @@
           "callout": "misconception"
         }
       ],
-      "id": "s3"
+      "id": "s2"
     },
     {
       "title": "D. Phiếu trải nghiệm 6 – Vibe Coding & Bản đồ AI 90 ngày",
@@ -363,7 +363,7 @@
         }
       ],
       "activity": "ex06-th6",
-      "id": "s4"
+      "id": "s3"
     },
     {
       "title": "Tổng kết khóa học & Bài kiểm tra 18 câu",
@@ -388,7 +388,7 @@
           "inline": false
         }
       ],
-      "id": "s5"
+      "id": "s4"
     },
     {
       "title": "Ghi chú cho giảng viên",
@@ -470,7 +470,7 @@
           ]
         }
       ],
-      "id": "s6"
+      "id": "s5"
     }
   ],
   "activities": [
@@ -601,7 +601,7 @@
       "type": "practice",
       "scope": "student",
       "title": "Phiếu trải nghiệm 6 – Vibe Coding & Lộ trình AI 90 ngày",
-      "section": "s4",
+      "section": "s3",
       "intro": "Hệ thống hóa 3 mức tạo công cụ bằng AI, chốt tiêu chí nghiệm thu bảo mật và phác thảo Bản đồ hành động AI 90 ngày cho doanh nghiệp Anh/Chị.",
       "fields": [
         {

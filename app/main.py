@@ -32,6 +32,7 @@ PROD = bool(os.environ.get("RENDER") or os.environ.get("PRODUCTION"))
 ONLINE_SECONDS = 20
 MAX_PAYLOAD = 100_000
 OPEN_ALL = 9999  # giá trị unlocked khi giảng viên mở toàn bộ buổi
+OPEN_BY_DEFAULT_COURSES = {"ai-exec"}  # khóa tự mở sẵn toàn bộ buổi, nội dung và hoạt động
 VN_TZ = timezone(timedelta(hours=7))
 
 app = FastAPI(title="Lớp học An toàn dữ liệu", docs_url=None, redoc_url=None, openapi_url=None)
@@ -41,12 +42,36 @@ app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
 app.include_router(mock_ts_router)
 
 
+def open_full_course(class_id, course):
+    """Mở sẵn toàn bộ buổi học, toàn bộ phần nội dung và toàn bộ hoạt động cho một lớp."""
+    t = now()
+    for no in sorted(course_modules(course)):
+        if no == 0:
+            continue
+        db.x("""INSERT INTO class_modules (class_id, module_no, current_section, unlocked, follow, stage, updated_at)
+                VALUES (:c, :m, 's0', :u, 0, 1, :t)
+                ON CONFLICT (class_id, module_no) DO UPDATE SET unlocked=:u, follow=0, updated_at=:t""",
+             c=class_id, m=no, u=OPEN_ALL, t=t)
+    for a in ACTIVITIES.values():
+        if a["course"] != course:
+            continue
+        db.x("""INSERT INTO activity_states (class_id, activity_id, status, updated_at)
+                VALUES (:c, :a, 'open', :t) ON CONFLICT (class_id, activity_id) DO NOTHING""",
+             c=class_id, a=a["id"], t=t)
+        db.x("""UPDATE activity_states SET status='open', updated_at=:t
+                WHERE class_id=:c AND activity_id=:a AND status='hidden'""",
+             c=class_id, a=a["id"], t=t)
+
+
 @app.on_event("startup")
 def _startup():
     db.init_db()
     # Buổi 7 có thêm phần Phòng thí nghiệm RLS ở cuối: lớp đã mở đến phần cuối cũ (28) thì mở luôn phần mới
     db.x("""UPDATE class_modules SET unlocked=:a WHERE module_no=7 AND unlocked=28
             AND class_id IN (SELECT id FROM classes WHERE course=:c)""", a=OPEN_ALL, c=DEFAULT_COURSE)
+    for course in OPEN_BY_DEFAULT_COURSES:
+        for r in db.q("SELECT id FROM classes WHERE course=:c", c=course):
+            open_full_course(r["id"], course)
 
 
 @app.middleware("http")
@@ -517,8 +542,12 @@ def create_class(body: ClassIn, _=Depends(teacher)):
     rows = db.x("""INSERT INTO classes (name, code, active_module, archived, created_at, course)
                    VALUES (:n, :c, 1, 0, :t, :k) RETURNING id""",
                 n=body.name.strip(), c=code, t=now(), k=body.course)
-    view_row(rows[0]["id"], 1, create=True)
-    return get_class(rows[0]["id"])
+    cid = rows[0]["id"]
+    if body.course in OPEN_BY_DEFAULT_COURSES:
+        open_full_course(cid, body.course)
+    else:
+        view_row(cid, 1, create=True)
+    return get_class(cid)
 
 
 class ClassPatch(BaseModel):

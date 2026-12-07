@@ -293,7 +293,7 @@
           "plain": "Mô phỏng Trợ lý AI nội bộ (RAG): xử lý câu hỏi đúng phạm vi và từ chối câu hỏi bẫy ngoài tài liệu"
         }
       ],
-      "id": "s1"
+      "id": "s0"
     },
     {
       "title": "B. Khung An toàn & Bảo mật AI (4 cấp dữ liệu · Luật VN · Prompt Injection)",
@@ -338,7 +338,7 @@
           "inline": false
         }
       ],
-      "id": "s2"
+      "id": "s1"
     },
     {
       "title": "C. AI có thể làm được gì? – 4 ví dụ độc lập về Tri thức nội bộ & Bảo mật",
@@ -536,7 +536,7 @@
           ]
         }
       ],
-      "id": "s3"
+      "id": "s2"
     },
     {
       "title": "D. Phiếu trải nghiệm 4 – Kho tri thức & Quy chế bảo mật AI",
@@ -566,7 +566,7 @@
         }
       ],
       "activity": "ex04-th4",
-      "id": "s4"
+      "id": "s3"
     },
     {
       "title": "Tổng kết Buổi 4",
@@ -585,7 +585,7 @@
           "inline": false
         }
       ],
-      "id": "s5"
+      "id": "s4"
     },
     {
       "title": "Ghi chú cho giảng viên",
@@ -657,7 +657,7 @@
           ]
         }
       ],
-      "id": "s6"
+      "id": "s5"
     }
   ],
   "activities": [
@@ -788,7 +788,7 @@
       "type": "practice",
       "scope": "student",
       "title": "Phiếu trải nghiệm 4 – Kho tri thức RAG & Quy chế bảo mật AI",
-      "section": "s4",
+      "section": "s3",
       "intro": "Phân loại 4 cấp độ bảo mật dữ liệu, thiết kế bộ câu hỏi kiểm thử trợ lý RAG (gồm cả câu hỏi bẫy) và phác thảo bản quy chế 1 trang cho doanh nghiệp.",
       "fields": [
         {

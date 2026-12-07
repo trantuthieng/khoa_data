@@ -30,7 +30,7 @@
           "plain": "Sáu mảng năng lực cốt lõi của AI xuyên suốt 6 buổi học dành cho Giám đốc"
         }
       ],
-      "id": "s1"
+      "id": "s0"
     },
     {
       "title": "Nền tảng 1 – Bên trong AI hiện đại (AI hoạt động ra sao?)",
@@ -349,7 +349,7 @@
           "plain": "Mô phỏng cơ chế dự đoán token: vì sao AI trả lời đúng kiến thức phổ thông nhưng lại bịa con số nội bộ khi thiếu ngữ cảnh"
         }
       ],
-      "id": "s2"
+      "id": "s1"
     },
     {
       "title": "Nền tảng 2 – Điểm mạnh vượt trội & 5 giới hạn bản chất của AI",
@@ -520,7 +520,7 @@
           ]
         }
       ],
-      "id": "s3"
+      "id": "s2"
     },
     {
       "title": "Nền tảng 3 – Bản đồ 7 tầng kết nối AI với công việc",
@@ -641,7 +641,7 @@
           ]
         }
       ],
-      "id": "s4"
+      "id": "s3"
     },
     {
       "title": "Hệ sinh thái công cụ tham khảo & Bộ tệp mẫu độc lập",
@@ -817,7 +817,7 @@
           ]
         }
       ],
-      "id": "s5"
+      "id": "s4"
     }
   ],
   "activities": []

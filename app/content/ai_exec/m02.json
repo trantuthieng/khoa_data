@@ -387,7 +387,7 @@
           "plain": "Mô phỏng quy trình AI Đa phương thức kết hợp kiểm chứng 2 lớp (chọn 2 kịch bản độc lập ở tab phía trên)"
         }
       ],
-      "id": "s1"
+      "id": "s0"
     },
     {
       "title": "B. AI có thể làm được gì? – 5 ví dụ độc lập về Đa phương thức & Sáng tạo",
@@ -886,7 +886,7 @@
           ]
         }
       ],
-      "id": "s2"
+      "id": "s1"
     },
     {
       "title": "C. Giới hạn & Nguyên tắc kiểm soát AI Đa phương thức",
@@ -920,7 +920,7 @@
           "inline": false
         }
       ],
-      "id": "s3"
+      "id": "s2"
     },
     {
       "title": "D. Phiếu trải nghiệm 2 – Bản đồ AI Đa phương thức",
@@ -950,7 +950,7 @@
         }
       ],
       "activity": "ex02-th2",
-      "id": "s4"
+      "id": "s3"
     },
     {
       "title": "Tổng kết Buổi 2",
@@ -969,7 +969,7 @@
           "inline": false
         }
       ],
-      "id": "s5"
+      "id": "s4"
     },
     {
       "title": "Ghi chú cho giảng viên",
@@ -1041,7 +1041,7 @@
           ]
         }
       ],
-      "id": "s6"
+      "id": "s5"
     }
   ],
   "activities": [
@@ -1172,7 +1172,7 @@
       "type": "practice",
       "scope": "student",
       "title": "Phiếu trải nghiệm 2 – Bản đồ AI Đa phương thức",
-      "section": "s4",
+      "section": "s3",
       "intro": "Hệ thống hóa 3 vai trò của AI (Extractor, Reviewer, Generator) trên các đầu vào đa phương thức và xác định các điểm kiểm chứng cần thiết.",
       "fields": [
         {

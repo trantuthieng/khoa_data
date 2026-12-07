@@ -320,7 +320,7 @@
           "inline": false
         }
       ],
-      "id": "s1"
+      "id": "s0"
     },
     {
       "title": "B. AI có thể làm được gì? – 5 ví dụ độc lập về Tự động hóa & AI Agent",
@@ -571,7 +571,7 @@
           ]
         }
       ],
-      "id": "s2"
+      "id": "s1"
     },
     {
       "title": "C. Nền tảng tham khảo & Nguyên tắc thiết kế an toàn",
@@ -645,7 +645,7 @@
           "callout": "misconception"
         }
       ],
-      "id": "s3"
+      "id": "s2"
     },
     {
       "title": "D. Phiếu trải nghiệm 5 – Phân vai Tự động hóa & AI Agent",
@@ -675,7 +675,7 @@
         }
       ],
       "activity": "ex05-th5",
-      "id": "s4"
+      "id": "s3"
     },
     {
       "title": "Tổng kết Buổi 5",
@@ -694,7 +694,7 @@
           "inline": false
         }
       ],
-      "id": "s5"
+      "id": "s4"
     },
     {
       "title": "Ghi chú cho giảng viên",
@@ -766,7 +766,7 @@
           ]
         }
       ],
-      "id": "s6"
+      "id": "s5"
     }
   ],
   "activities": [
@@ -897,7 +897,7 @@
       "type": "practice",
       "scope": "student",
       "title": "Phiếu trải nghiệm 5 – Phân vai Tự động hóa & AI Agent",
-      "section": "s4",
+      "section": "s3",
       "intro": "Phân biệt việc nào nên làm bằng Quy tắc thuần, AI Automation hay AI Agent và thiết kế chốt kiểm soát cho một quy trình mẫu.",
       "fields": [
         {

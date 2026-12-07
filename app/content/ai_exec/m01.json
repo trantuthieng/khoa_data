@@ -398,7 +398,7 @@
           "plain": "Chạy mô phỏng 2 kịch bản: vì sao AI trả lời rất chuẩn câu hỏi phổ thông nhưng lại bịa con số nội bộ khi thiếu ngữ cảnh"
         }
       ],
-      "id": "s1"
+      "id": "s0"
     },
     {
       "title": "B. Cách điều khiển AI (Hệ phân cấp 3 tầng & 4 kỹ thuật cốt lõi)",
@@ -533,7 +533,7 @@
           ]
         }
       ],
-      "id": "s2"
+      "id": "s1"
     },
     {
       "title": "C. AI có thể làm được gì? – 4 ví dụ độc lập ở nền tảng giao tiếp",
@@ -698,7 +698,7 @@
           "inline": false
         }
       ],
-      "id": "s3"
+      "id": "s2"
     },
     {
       "title": "D. Phiếu trải nghiệm 1 – Chọn mô hình & Điều khiển AI",
@@ -728,7 +728,7 @@
         }
       ],
       "activity": "ex01-th1",
-      "id": "s4"
+      "id": "s3"
     },
     {
       "title": "Tổng kết Buổi 1",
@@ -747,7 +747,7 @@
           "inline": false
         }
       ],
-      "id": "s5"
+      "id": "s4"
     },
     {
       "title": "Ghi chú cho giảng viên",
@@ -819,7 +819,7 @@
           ]
         }
       ],
-      "id": "s6"
+      "id": "s5"
     }
   ],
   "activities": [
@@ -933,7 +933,7 @@
       "type": "practice",
       "scope": "student",
       "title": "Phiếu trải nghiệm 1 – Chọn mô hình & Điều khiển AI",
-      "section": "s4",
+      "section": "s3",
       "intro": "Nhìn lại các cơ chế AI của Buổi 1: phân biệt khi nào dùng dòng mô hình nào, thử viết 1 yêu cầu giao việc đủ 6 thành phần và liệt kê 3 năng lực AI Anh/Chị muốn khám phá sâu hơn.",
       "fields": [
         {

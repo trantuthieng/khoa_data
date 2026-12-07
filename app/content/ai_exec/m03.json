@@ -96,7 +96,7 @@
           "inline": false
         }
       ],
-      "id": "s1"
+      "id": "s0"
     },
     {
       "title": "B. AI có thể làm được gì? – 4 ví dụ độc lập về Nghiên cứu, Dữ liệu & Mô phỏng",
@@ -414,7 +414,7 @@
           "plain": "Mô hình mô phỏng tương tác do AI tạo ra: thử thay đổi giá, công suất và chi phí nâng cấp để thấy điểm hòa vốn tức thì"
         }
       ],
-      "id": "s2"
+      "id": "s1"
     },
     {
       "title": "C. Giới hạn của dự báo & Nguyên tắc kiểm định",
@@ -442,7 +442,7 @@
           ]
         }
       ],
-      "id": "s3"
+      "id": "s2"
     },
     {
       "title": "D. Phiếu trải nghiệm 3 – AI Nghiên cứu, Phân tích & Mô phỏng",
@@ -472,7 +472,7 @@
         }
       ],
       "activity": "ex03-th3",
-      "id": "s4"
+      "id": "s3"
     },
     {
       "title": "Tổng kết Buổi 3",
@@ -491,7 +491,7 @@
           "inline": false
         }
       ],
-      "id": "s5"
+      "id": "s4"
     },
     {
       "title": "Ghi chú cho giảng viên",
@@ -563,7 +563,7 @@
           ]
         }
       ],
-      "id": "s6"
+      "id": "s5"
     }
   ],
   "activities": [
@@ -694,7 +694,7 @@
       "type": "practice",
       "scope": "student",
       "title": "Phiếu trải nghiệm 3 – AI Nghiên cứu, Phân tích & Mô phỏng",
-      "section": "s4",
+      "section": "s3",
       "intro": "Phân biệt khi nào dùng Deep Research, Python Sandbox hay Mô phỏng kịch bản; thử đặt câu hỏi phân tích và nêu giới hạn dự báo cần lưu ý.",
       "fields": [
         {

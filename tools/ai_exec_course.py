@@ -465,7 +465,7 @@ BOARD_EX06 = {
 
 
 def module(no, title, short, sections, activities):
-    for i, s in enumerate(sections, 1):
+    for i, s in enumerate(sections, 0):
         s["id"] = f"s{i}"
     for a in activities:
         if a["type"] == "practice":

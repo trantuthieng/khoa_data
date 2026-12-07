@@ -50,18 +50,21 @@ class AiExecCourse(unittest.TestCase):
 
         state = self.client.get('/api/s/state', headers=auth).json()
         self.assertEqual(state['cls']['course'], 'ai-exec')
-        self.assertEqual([m['no'] for m in state['modules']], [0, 1])
+        # Khóa ai-exec mở sẵn toàn bộ 6 buổi, toàn bộ nội dung và toàn bộ bài tập/trắc nghiệm ngay khi tạo lớp
+        self.assertEqual([m['no'] for m in state['modules']], [0, 1, 2, 3, 4, 5, 6])
+        self.assertTrue(state['activities'])
+        self.assertTrue(all(a['status'] == 'open' for a in state['activities']))
+        for no in range(1, 7):
+            mod = self.client.get(f'/api/s/module/{no}', headers=auth).json()
+            self.assertEqual(mod['sections'][0]['id'], 's0')
+            self.assertGreaterEqual(len(mod['sections']), 4)
 
         # Buổi 7+ và hoạt động khóa khác bị từ chối
         self.assertEqual(self.client.patch(f'/api/t/classes/{cid}', json={'active_module': 7}, headers=self.headers).status_code, 400)
         self.assertEqual(self.post(f'/api/t/classes/{cid}/activities/ai01-th1', {'status': 'open'}).status_code, 404)
         self.assertEqual(self.post(f'/api/t/classes/{cid}/activities/m01-th1', {'status': 'open'}).status_code, 404)
 
-        # Chuyển sang Buổi 2 (AI Đa phương thức), mở toàn bộ, nộp bài ex02-th2 và kiểm tra cổng công bố đáp án
-        self.client.patch(f'/api/t/classes/{cid}', json={'active_module': 2}, headers=self.headers).raise_for_status()
-        self.post(f'/api/t/classes/{cid}/view', {'module': 2, 'unlocked': 99}).raise_for_status()
-        self.post(f'/api/t/classes/{cid}/activities/ex02-th2', {'status': 'open'}).raise_for_status()
-
+        # Học viên làm ngay bài Buổi 2 (đã mở sẵn), và gợi ý đáp án chỉ hiện khi giảng viên công bố
         act = self.client.get('/api/s/activity/ex02-th2', headers=auth).json()
         self.assertEqual(act['fields'][0]['type'], 'board')
         self.assertEqual(act['fields'][1]['type'], 'table')
@@ -80,8 +83,7 @@ class AiExecCourse(unittest.TestCase):
         self.post(f'/api/t/classes/{cid}/activities/ex02-th2', {'status': 'revealed'}).raise_for_status()
         self.assertTrue(has_reveal())
 
-        # Trắc nghiệm tự chấm Buổi 2 (đáp án đúng: B, B, B, A)
-        self.post(f'/api/t/classes/{cid}/activities/ex02-check', {'status': 'open'}).raise_for_status()
+        # Trắc nghiệm tự chấm Buổi 2 (đã mở sẵn, đáp án đúng: B, B, B, A)
         r = self.client.post(
             '/api/s/activity/ex02-check',
             headers=auth,
