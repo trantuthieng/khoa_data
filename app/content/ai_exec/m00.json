@@ -33,13 +33,19 @@
       "id": "s0"
     },
     {
-      "title": "Nền tảng 1 – Bên trong AI hiện đại (AI hoạt động ra sao?)",
+      "title": "Nền tảng 1 – Bên trong AI hiện đại (Tiến hóa, Huấn luyện & Cơ chế vận hành)",
       "kind": "content",
       "blocks": [
         {
           "t": "p",
-          "html": "Cả những lúc AI gây ấn tượng mạnh lẫn những lúc AI trả lời sai một cách đầy thuyết phục đều bắt nguồn từ <strong>5 cơ chế cốt lõi</strong> bên trong mô hình ngôn ngữ lớn (LLM):",
-          "plain": "Cả những lúc AI gây ấn tượng mạnh lẫn những lúc AI trả lời sai một cách đầy thuyết phục đều bắt nguồn từ 5 cơ chế cốt lõi bên trong mô hình ngôn ngữ lớn (LLM):"
+          "html": "Cả những lúc AI gây ấn tượng mạnh lẫn những lúc AI trả lời sai đầy thuyết phục đều có thể giải thích mạch lạc nếu lãnh đạo nắm <strong>3 giai đoạn huấn luyện</strong> và <strong>6 cơ chế cốt lõi</strong> bên trong mô hình ngôn ngữ lớn (LLM):",
+          "plain": "Cả những lúc AI gây ấn tượng mạnh lẫn những lúc AI trả lời sai đầy thuyết phục đều có thể giải thích mạch lạc nếu lãnh đạo nắm 3 giai đoạn huấn luyện và 6 cơ chế cốt lõi bên trong mô hình ngôn ngữ lớn (LLM):"
+        },
+        {
+          "t": "figure",
+          "html": "<svg class=\"dg\" viewBox=\"0 0 720 186\" role=\"img\" aria-label=\"Ba giai đoạn huấn luyện tạo nên một mô hình AI tạo sinh (Pre-training → SFT → RLHF &amp; Reasoning)\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-llm-train-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-llm-train-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-llm-train-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-llm-train-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-llm-train-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><polygon points=\"10,16 226,16 242,73.0 226,130 10,130\" class=\"box\"/><text x=\"118.0\" y=\"54.6\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">1. Pre-training</text><text x=\"118.0\" y=\"69.5\" font-size=\"11.5\" text-anchor=\"middle\">Đọc hàng nghìn tỷ</text><text x=\"118.0\" y=\"84.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">token web &amp; sách</text><text x=\"118.0\" y=\"99.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">→ Nắm ngôn ngữ</text><polygon points=\"246,16 462,16 478,73.0 462,130 246,130 262,73.0\" class=\"r-brand\"/><text x=\"362.0\" y=\"54.6\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">2. SFT (Tinh chỉnh)</text><text x=\"362.0\" y=\"69.5\" font-size=\"11.5\" text-anchor=\"middle\">Học cặp hỏi–đáp</text><text x=\"362.0\" y=\"84.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">của chuyên gia</text><text x=\"362.0\" y=\"99.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">→ Biết làm trợ lý</text><polygon points=\"482,16 698,16 714,73.0 698,130 482,130 498,73.0\" class=\"r-ok\"/><text x=\"598.0\" y=\"54.6\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">3. RLHF &amp; Reasoning</text><text x=\"598.0\" y=\"69.5\" font-size=\"11.5\" text-anchor=\"middle\">Học phản hồi người</text><text x=\"598.0\" y=\"84.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">&amp; tự lập luận nháp</text><text x=\"598.0\" y=\"99.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">→ An toàn, sâu hơn</text><rect x=\"10\" y=\"144\" width=\"700\" height=\"32\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"163.8\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">Kiến thức của 3 giai đoạn trên đóng băng tại mốc huấn luyện — dữ liệu riêng của công ty chỉ đi vào qua Prompt, RAG hoặc Tool</text></svg>",
+          "caption": "Ba giai đoạn tạo nên một mô hình AI tạo sinh hiện đại: Pre-training → SFT → RLHF & Reasoning",
+          "plain": "Ba giai đoạn tạo nên một mô hình AI tạo sinh hiện đại: Pre-training → SFT → RLHF & Reasoning"
         },
         {
           "t": "figure",
@@ -66,12 +72,12 @@
             ],
             [
               {
-                "html": "<strong>1. Token &amp; Dự đoán chữ tiếp theo</strong>",
-                "plain": "1. Token &amp; Dự đoán chữ tiếp theo"
+                "html": "<strong>1. Token, Chi phí &amp; Dự đoán chữ tiếp theo</strong>",
+                "plain": "1. Token, Chi phí &amp; Dự đoán chữ tiếp theo"
               },
               {
-                "html": "LLM không 'tra sổ sách' hay 'suy nghĩ' như người. Nó tách chữ thành mảnh nhỏ (<em>token</em>; 1 từ tiếng Việt ≈ 1–2 token) rồi tính xác suất chọn mảnh tiếp theo hợp lý nhất.",
-                "plain": "LLM không 'tra sổ sách' hay 'suy nghĩ' như người. Nó tách chữ thành mảnh nhỏ (token; 1 từ tiếng Việt ≈ 1–2 token) rồi tính xác suất chọn mảnh tiếp theo hợp lý nhất."
+                "html": "LLM không 'tra sổ sách' hay 'suy nghĩ' như người. Nó tách chữ thành mảnh nhỏ (<em>token</em>; tiếng Việt có dấu ≈ 1,5–2 token/từ) rồi tính xác suất chọn mảnh tiếp theo. <em>Output token</em> chậm và đắt hơn <em>Input token</em> 3–5 lần vì phải sinh tuần tự từng chữ.",
+                "plain": "LLM không 'tra sổ sách' hay 'suy nghĩ' như người. Nó tách chữ thành mảnh nhỏ (token; tiếng Việt có dấu ≈ 1,5–2 token/từ) rồi tính xác suất chọn mảnh tiếp theo. Output token chậm và đắt hơn Input token 3–5 lần vì phải sinh tuần tự từng chữ."
               },
               {
                 "html": "Hỏi thuật ngữ hợp đồng quốc tế → trả lời ngay và chính xác. Hỏi một mức phí nội bộ chưa từng cung cấp → AI vẫn đoán ra một con số nghe rất tự tin (<strong>Ảo giác – Hallucination</strong>).",
@@ -80,26 +86,40 @@
             ],
             [
               {
-                "html": "<strong>2. Kiến thức đóng băng (Pre-training) vs Tuân lệnh (RLHF)</strong>",
-                "plain": "2. Kiến thức đóng băng (Pre-training) vs Tuân lệnh (RLHF)"
+                "html": "<strong>2. Kiến trúc Transformer &amp; Self-Attention</strong>",
+                "plain": "2. Kiến trúc Transformer &amp; Self-Attention"
               },
               {
-                "html": "AI biết kiến thức phổ thông đến mốc cắt huấn luyện và học cách giao tiếp lịch sự, nhưng <strong>hoàn toàn không biết</strong> dữ liệu riêng hôm nay của doanh nghiệp bạn.",
-                "plain": "AI biết kiến thức phổ thông đến mốc cắt huấn luyện và học cách giao tiếp lịch sự, nhưng hoàn toàn không biết dữ liệu riêng hôm nay của doanh nghiệp bạn."
+                "html": "Bước ngoặt tạo ra AI hiện đại: cơ chế <em>Chú ý (Self-Attention)</em> cho phép AI nhìn đồng thời mối liên hệ giữa mọi từ trong câu/đoạn để nắm đúng nghĩa theo văn cảnh.",
+                "plain": "Bước ngoặt tạo ra AI hiện đại: cơ chế Chú ý (Self-Attention) cho phép AI nhìn đồng thời mối liên hệ giữa mọi từ trong câu/đoạn để nắm đúng nghĩa theo văn cảnh."
               },
               {
-                "html": "AI biết khung luật dân sự hay quy chuẩn PCCC chung, nhưng không biết giá thuê, công suất hay quy định riêng của tòa nhà trừ khi được cấp tài liệu.",
-                "plain": "AI biết khung luật dân sự hay quy chuẩn PCCC chung, nhưng không biết giá thuê, công suất hay quy định riêng của tòa nhà trừ khi được cấp tài liệu."
+                "html": "AI tự phân biệt chính xác từ <em>'đồng'</em> trong <em>'hợp đồng'</em>, <em>'triệu đồng'</em> và <em>'đồng thuận'</em> nhờ các từ đứng xung quanh.",
+                "plain": "AI tự phân biệt chính xác từ 'đồng' trong 'hợp đồng', 'triệu đồng' và 'đồng thuận' nhờ các từ đứng xung quanh."
               }
             ],
             [
               {
-                "html": "<strong>3. Context Window &amp; <em>Lost in the Middle</em></strong>",
-                "plain": "3. Context Window &amp; Lost in the Middle"
+                "html": "<strong>3. Pre-training · SFT · RLHF &amp; Test-time Compute</strong>",
+                "plain": "3. Pre-training · SFT · RLHF &amp; Test-time Compute"
               },
               {
-                "html": "Cửa sổ ngữ cảnh là 'bộ nhớ ngắn hạn' trong một phiên trò chuyện. Nhồi quá nhiều trang hỗn độn cùng lúc khiến AI nhớ rõ đầu–cuối nhưng <strong>dễ bỏ sót chi tiết nằm ở giữa</strong>.",
-                "plain": "Cửa sổ ngữ cảnh là 'bộ nhớ ngắn hạn' trong một phiên trò chuyện. Nhồi quá nhiều trang hỗn độn cùng lúc khiến AI nhớ rõ đầu–cuối nhưng dễ bỏ sót chi tiết nằm ở giữa."
+                "html": "<em>Pre-training</em> tạo kiến thức nền (đóng băng tại mốc huấn luyện); <em>SFT &amp; RLHF</em> dạy cách làm trợ lý an toàn; <em>Reasoning Model</em> được học tăng cường để tự lập luận nháp lâu hơn trước khi chốt đáp án.",
+                "plain": "Pre-training tạo kiến thức nền (đóng băng tại mốc huấn luyện); SFT &amp; RLHF dạy cách làm trợ lý an toàn; Reasoning Model được học tăng cường để tự lập luận nháp lâu hơn trước khi chốt đáp án."
+              },
+              {
+                "html": "AI biết khung luật dân sự hay quy chuẩn PCCC chung, nhưng <strong>mù hoàn toàn</strong> trước giá thuê hay quy định hôm nay của công ty trừ khi được cung cấp tài liệu.",
+                "plain": "AI biết khung luật dân sự hay quy chuẩn PCCC chung, nhưng mù hoàn toàn trước giá thuê hay quy định hôm nay của công ty trừ khi được cung cấp tài liệu."
+              }
+            ],
+            [
+              {
+                "html": "<strong>4. Context Window, <em>Context Rot</em> &amp; <em>Lost in the Middle</em></strong>",
+                "plain": "4. Context Window, Context Rot &amp; Lost in the Middle"
+              },
+              {
+                "html": "Cửa sổ ngữ cảnh (128K–1M token) là 'bộ nhớ ngắn hạn' trong 1 phiên chat. Nhồi quá nhiều trang nhiễu làm giảm độ sắc bén (<em>Context Rot</em>) và <strong>dễ bỏ sót chi tiết kẹp ở giữa</strong>.",
+                "plain": "Cửa sổ ngữ cảnh (128K–1M token) là 'bộ nhớ ngắn hạn' trong 1 phiên chat. Nhồi quá nhiều trang nhiễu làm giảm độ sắc bén (Context Rot) và dễ bỏ sót chi tiết kẹp ở giữa."
               },
               {
                 "html": "Nạp tập hồ sơ dài cả trăm trang mà hỏi chung chung rất dễ bỏ sót điều khoản kẹp giữa → cần chia bước, ép trích số trang hoặc dùng RAG.",
@@ -108,12 +128,12 @@
             ],
             [
               {
-                "html": "<strong>4. Temperature (Độ ổn định vs Sáng tạo)</strong>",
-                "plain": "4. Temperature (Độ ổn định vs Sáng tạo)"
+                "html": "<strong>5. Temperature &amp; Top-p (Ổn định vs Sáng tạo)</strong>",
+                "plain": "5. Temperature &amp; Top-p (Ổn định vs Sáng tạo)"
               },
               {
-                "html": "Thấp (<code>0,0–0,1</code>): chọn phương án chắc chắn nhất, lặp lại nhất quán. Cao (<code>0,7–0,9</code>): ngôn từ đa dạng, giàu ý tưởng hơn.",
-                "plain": "Thấp (0,0–0,1): chọn phương án chắc chắn nhất, lặp lại nhất quán. Cao (0,7–0,9): ngôn từ đa dạng, giàu ý tưởng hơn."
+                "html": "Điều chỉnh độ 'mạo hiểm' trên phân phối xác suất token: mức thấp (<code>0,0–0,1</code>) chọn phương án chắc chắn nhất, nhất quán; mức cao (<code>0,7–0,9</code>) mở rộng từ ngữ đa dạng hơn.",
+                "plain": "Điều chỉnh độ 'mạo hiểm' trên phân phối xác suất token: mức thấp (0,0–0,1) chọn phương án chắc chắn nhất, nhất quán; mức cao (0,7–0,9) mở rộng từ ngữ đa dạng hơn."
               },
               {
                 "html": "Soát lỗi, bóc tách bảng biểu, phân loại → cần Temperature thấp. Viết ý tưởng truyền thông, thư chào thuê nhiều giọng văn → hợp Temperature cao hơn.",
@@ -122,16 +142,16 @@
             ],
             [
               {
-                "html": "<strong>5. Đa phương thức (Multimodal) &amp; Suy luận (Reasoning)</strong>",
-                "plain": "5. Đa phương thức (Multimodal) &amp; Suy luận (Reasoning)"
+                "html": "<strong>6. Ba nguyên nhân gốc gây Ảo giác</strong>",
+                "plain": "6. Ba nguyên nhân gốc gây Ảo giác"
               },
               {
-                "html": "<em>Multimodal</em> cho phép AI nhìn ảnh, đọc PDF scan, nghe âm thanh, xem biểu đồ. <em>Reasoning Model</em> tự lập luận nháp nhiều bước trước khi trả lời.",
-                "plain": "Multimodal cho phép AI nhìn ảnh, đọc PDF scan, nghe âm thanh, xem biểu đồ. Reasoning Model tự lập luận nháp nhiều bước trước khi trả lời."
+                "html": "(a) Thiếu dữ kiện nhưng vẫn chịu áp lực phải trả lời trôi chảy; (b) Nhầm lẫn giữa 2 thực thể gần giống nhau; (c) <em>Sycophancy</em> — xu hướng hùa theo câu hỏi dẫn dắt của người dùng.",
+                "plain": "(a) Thiếu dữ kiện nhưng vẫn chịu áp lực phải trả lời trôi chảy; (b) Nhầm lẫn giữa 2 thực thể gần giống nhau; (c) Sycophancy — xu hướng hùa theo câu hỏi dẫn dắt của người dùng."
               },
               {
-                "html": "Phân loại nhanh hàng trăm tin nhắn → dùng mô hình nhanh/rẻ. Đối chiếu mâu thuẫn pháp lý phức tạp nhiều ràng buộc → dùng mô hình suy luận sâu.",
-                "plain": "Phân loại nhanh hàng trăm tin nhắn → dùng mô hình nhanh/rẻ. Đối chiếu mâu thuẫn pháp lý phức tạp nhiều ràng buộc → dùng mô hình suy luận sâu."
+                "html": "Hỏi dẫn dắt <em>'Đúng là năm nay bỏ kiểm định PCCC phải không?'</em> → AI dễ đồng tình nếu không có nguồn kiểm chứng và luật yêu cầu phản biện thẳng.",
+                "plain": "Hỏi dẫn dắt 'Đúng là năm nay bỏ kiểm định PCCC phải không?' → AI dễ đồng tình nếu không có nguồn kiểm chứng và luật yêu cầu phản biện thẳng."
               }
             ]
           ]

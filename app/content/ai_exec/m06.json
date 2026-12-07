@@ -4,13 +4,13 @@
   "short": "Vibe Coding & Chiến lược AI",
   "sections": [
     {
-      "title": "A. Vibe Coding, Coding Agent & 10 khái niệm cần biết khi làm việc với IT",
+      "title": "A. Lý thuyết Vibe Coding, Coding Agent & Rủi ro ẩn của Mã AI sinh",
       "kind": "content",
       "blocks": [
         {
           "t": "p",
-          "html": "Mảng năng lực cuối cùng — và cũng đang thay đổi cách làm phần mềm nhanh nhất — là khả năng <strong>AI tự viết mã nguồn từ ngôn ngữ tự nhiên (Vibe Coding)</strong>.",
-          "plain": "Mảng năng lực cuối cùng — và cũng đang thay đổi cách làm phần mềm nhanh nhất — là khả năng AI tự viết mã nguồn từ ngôn ngữ tự nhiên (Vibe Coding)."
+          "html": "Mảng năng lực cuối cùng — và cũng đang làm thay đổi sâu sắc nhất cách tạo phần mềm — là <strong>Vibe Coding (Phát triển phần mềm theo đặc tả ý định bằng ngôn ngữ tự nhiên)</strong>. Giám đốc không cần tự học cú pháp lập trình, nhưng cần hiểu rõ cơ chế vận hành, giới hạn kỹ thuật và cách kiểm soát rủi ro khi AI tham gia viết mã.",
+          "plain": "Mảng năng lực cuối cùng — và cũng đang làm thay đổi sâu sắc nhất cách tạo phần mềm — là Vibe Coding (Phát triển phần mềm theo đặc tả ý định bằng ngôn ngữ tự nhiên). Giám đốc không cần tự học cú pháp lập trình, nhưng cần hiểu rõ cơ chế vận hành, giới hạn kỹ thuật và cách kiểm soát rủi ro khi AI tham gia viết mã."
         },
         {
           "t": "activity",
@@ -29,6 +29,15 @@
           "plain": "Kiến trúc công cụ / Mini App tạo bằng Vibe Coding: tách rõ Build-time AI và Run-time AI"
         },
         {
+          "t": "h3",
+          "text": "1. Chu trình 4 bước của Vibe Coding & 10 khái niệm tối thiểu để làm việc với IT"
+        },
+        {
+          "t": "p",
+          "html": "Vibe Coding không phải 'gõ 1 câu là xong phần mềm hoàn hảo', mà là vòng lặp đối thoại 4 bước: <strong>(1) Đặc tả rõ mục tiêu, cột dữ liệu và màn hình (Spec)</strong> → <strong>(2) AI sinh mã (Generate)</strong> → <strong>(3) Chạy thử &amp; đưa nguyên thông báo lỗi/ảnh chụp lại cho AI (Run &amp; Observe)</strong> → <strong>(4) Tinh chỉnh &amp; kiểm thử bảo mật (Refine)</strong>.",
+          "plain": "Vibe Coding không phải 'gõ 1 câu là xong phần mềm hoàn hảo', mà là vòng lặp đối thoại 4 bước: (1) Đặc tả rõ mục tiêu, cột dữ liệu và màn hình (Spec) → (2) AI sinh mã (Generate) → (3) Chạy thử &amp; đưa nguyên thông báo lỗi/ảnh chụp lại cho AI (Run &amp; Observe) → (4) Tinh chỉnh &amp; kiểm thử bảo mật (Refine)."
+        },
+        {
           "t": "table",
           "rows": [
             [
@@ -37,18 +46,8 @@
                 "plain": "Khái niệm tối thiểu cho lãnh đạo"
               },
               {
-                "html": "Hiểu nhanh trong 1 câu",
-                "plain": "Hiểu nhanh trong 1 câu"
-              }
-            ],
-            [
-              {
-                "html": "<strong>Vibe Coding</strong>",
-                "plain": "Vibe Coding"
-              },
-              {
-                "html": "Tạo công cụ/phần mềm bằng cách mô tả yêu cầu bằng tiếng Việt/Anh để AI sinh mã và sửa lỗi qua đối thoại.",
-                "plain": "Tạo công cụ/phần mềm bằng cách mô tả yêu cầu bằng tiếng Việt/Anh để AI sinh mã và sửa lỗi qua đối thoại."
+                "html": "Hiểu nhanh bản chất kỹ thuật",
+                "plain": "Hiểu nhanh bản chất kỹ thuật"
               }
             ],
             [
@@ -57,18 +56,18 @@
                 "plain": "Build-time AI vs Run-time AI"
               },
               {
-                "html": "<em>Build-time:</em> AI viết mã lúc xây app (lúc chạy thật 0đ phí API, ổn định 100%). <em>Run-time:</em> gọi AI API lúc đang dùng app (chỉ gắn khi thật sự cần).",
-                "plain": "Build-time: AI viết mã lúc xây app (lúc chạy thật 0đ phí API, ổn định 100%). Run-time: gọi AI API lúc đang dùng app (chỉ gắn khi thật sự cần)."
+                "html": "<em>Build-time:</em> AI viết mã lúc xây app — khi vận hành chạy bằng logic xác định (tức thì, ổn định 100%, 0đ phí API). <em>Run-time:</em> gọi AI API trực tiếp trong lúc người dùng thao tác (chỉ gắn khi thật sự cần đọc hiểu ngôn ngữ).",
+                "plain": "Build-time: AI viết mã lúc xây app — khi vận hành chạy bằng logic xác định (tức thì, ổn định 100%, 0đ phí API). Run-time: gọi AI API trực tiếp trong lúc người dùng thao tác (chỉ gắn khi thật sự cần đọc hiểu ngôn ngữ)."
               }
             ],
             [
               {
-                "html": "<strong>Frontend / Backend / Database</strong>",
-                "plain": "Frontend / Backend / Database"
+                "html": "<strong>Frontend · Backend · Database</strong>",
+                "plain": "Frontend · Backend · Database"
               },
               {
-                "html": "3 lớp của mọi phần mềm: Giao diện người nhìn thấy / Logic xử lý phía sau / Nơi lưu dữ liệu bền vững (Sheets, SharePoint, SQL).",
-                "plain": "3 lớp của mọi phần mềm: Giao diện người nhìn thấy / Logic xử lý phía sau / Nơi lưu dữ liệu bền vững (Sheets, SharePoint, SQL)."
+                "html": "3 lớp của mọi phần mềm: Giao diện trình duyệt người nhìn thấy · Máy chủ xử lý nghiệp vụ &amp; kiểm quyền · Nơi lưu trữ dữ liệu bền vững (Sheets, SharePoint, SQL/Postgres).",
+                "plain": "3 lớp của mọi phần mềm: Giao diện trình duyệt người nhìn thấy · Máy chủ xử lý nghiệp vụ &amp; kiểm quyền · Nơi lưu trữ dữ liệu bền vững (Sheets, SharePoint, SQL/Postgres)."
               }
             ],
             [
@@ -77,25 +76,25 @@
                 "plain": "Authentication vs Authorization"
               },
               {
-                "html": "<em>Xác thực</em> (bạn là ai — đăng nhập) vs <em>Phân quyền</em> (bạn được xem/sửa gì — lãnh đạo vs nhân viên).",
-                "plain": "Xác thực (bạn là ai — đăng nhập) vs Phân quyền (bạn được xem/sửa gì — lãnh đạo vs nhân viên)."
+                "html": "<em>Xác thực</em> (bạn là ai — đăng nhập tài khoản) khác với <em>Phân quyền</em> (bạn được xem/sửa dòng dữ liệu nào — Giám đốc vs nhân viên).",
+                "plain": "Xác thực (bạn là ai — đăng nhập tài khoản) khác với Phân quyền (bạn được xem/sửa dòng dữ liệu nào — Giám đốc vs nhân viên)."
               }
             ],
             [
               {
-                "html": "<strong>MVP · Testing · Deployment</strong>",
-                "plain": "MVP · Testing · Deployment"
+                "html": "<strong>MVP · Testing · Deployment · Backup</strong>",
+                "plain": "MVP · Testing · Deployment · Backup"
               },
               {
-                "html": "Phiên bản khả dụng tối thiểu giải quyết đúng việc lõi · Kiểm thử trước khi dùng · Đưa lên môi trường chạy thật có sao lưu.",
-                "plain": "Phiên bản khả dụng tối thiểu giải quyết đúng việc lõi · Kiểm thử trước khi dùng · Đưa lên môi trường chạy thật có sao lưu."
+                "html": "Bản khả dụng tối thiểu giải quyết đúng việc lõi · Kiểm thử chức năng &amp; bảo mật · Triển khai chạy thật có lịch sao lưu dữ liệu định kỳ.",
+                "plain": "Bản khả dụng tối thiểu giải quyết đúng việc lõi · Kiểm thử chức năng &amp; bảo mật · Triển khai chạy thật có lịch sao lưu dữ liệu định kỳ."
               }
             ]
           ]
         },
         {
           "t": "h3",
-          "text": "Hai thế hệ AI lập trình: Chat Coding vs Coding Agents"
+          "text": "2. Hai thế hệ AI lập trình & 4 rủi ro ẩn của mã do AI sinh (AI Technical Debt)"
         },
         {
           "t": "table",
@@ -116,30 +115,30 @@
             ],
             [
               {
-                "html": "<strong>Phù hợp</strong>",
-                "plain": "Phù hợp"
+                "html": "<strong>Cơ chế làm việc</strong>",
+                "plain": "Cơ chế làm việc"
               },
               {
-                "html": "Công cụ tính toán 1 trang, dashboard nhỏ, bản mẫu MVP 1–2 tệp",
-                "plain": "Công cụ tính toán 1 trang, dashboard nhỏ, bản mẫu MVP 1–2 tệp"
+                "html": "Sinh mã 1–2 tệp ngay trong cửa sổ chat; người dùng tự sao chép/dán để chạy.",
+                "plain": "Sinh mã 1–2 tệp ngay trong cửa sổ chat; người dùng tự sao chép/dán để chạy."
               },
               {
-                "html": "Phần mềm nhiều module, có kho mã nguồn Git, bảo trì dài hạn",
-                "plain": "Phần mềm nhiều module, có kho mã nguồn Git, bảo trì dài hạn"
+                "html": "Đọc toàn bộ kho mã nguồn nhiều tệp, tự sửa liên hoàn, tự chạy lệnh kiểm thử (test) và báo cáo thay đổi cho người duyệt.",
+                "plain": "Đọc toàn bộ kho mã nguồn nhiều tệp, tự sửa liên hoàn, tự chạy lệnh kiểm thử (test) và báo cáo thay đổi cho người duyệt."
               }
             ],
             [
               {
-                "html": "<strong>Người dùng chính</strong>",
-                "plain": "Người dùng chính"
+                "html": "<strong>Phù hợp</strong>",
+                "plain": "Phù hợp"
               },
               {
-                "html": "Lãnh đạo, trưởng bộ phận, người nghiệp vụ không chuyên lập trình",
-                "plain": "Lãnh đạo, trưởng bộ phận, người nghiệp vụ không chuyên lập trình"
+                "html": "Công cụ tính toán 1 trang, dashboard nhỏ, bản mẫu MVP nhanh.",
+                "plain": "Công cụ tính toán 1 trang, dashboard nhỏ, bản mẫu MVP nhanh."
               },
               {
-                "html": "Đội IT nội bộ hoặc đối tác phát triển phần mềm",
-                "plain": "Đội IT nội bộ hoặc đối tác phát triển phần mềm"
+                "html": "Phần mềm nhiều module, có kho mã Git, tích hợp hệ thống và bảo trì dài hạn.",
+                "plain": "Phần mềm nhiều module, có kho mã Git, tích hợp hệ thống và bảo trì dài hạn."
               }
             ],
             [
@@ -148,14 +147,25 @@
                 "plain": "Vai trò của Giám đốc"
               },
               {
-                "html": "Mô tả bài toán, dùng thử ngay để chốt yêu cầu",
-                "plain": "Mô tả bài toán, dùng thử ngay để chốt yêu cầu"
+                "html": "Mô tả bài toán, dùng thử ngay để chốt yêu cầu thực tế.",
+                "plain": "Mô tả bài toán, dùng thử ngay để chốt yêu cầu thực tế."
               },
               {
-                "html": "Chốt đặc tả MVP, đặt bộ tiêu chí nghiệm thu &amp; kiểm soát bảo mật dữ liệu giả lập",
-                "plain": "Chốt đặc tả MVP, đặt bộ tiêu chí nghiệm thu &amp; kiểm soát bảo mật dữ liệu giả lập"
+                "html": "Chốt đặc tả MVP, đặt bộ tiêu chí nghiệm thu &amp; kiểm soát không đưa dữ liệu thật khi dev.",
+                "plain": "Chốt đặc tả MVP, đặt bộ tiêu chí nghiệm thu &amp; kiểm soát không đưa dữ liệu thật khi dev."
               }
             ]
+          ]
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>4 lỗ hổng phổ biến của mã do AI sinh cần kiểm trước khi dùng thật:</strong> (1) <em>Thiếu kiểm tra đầu vào (Input Validation)</em> — cho phép nhập số âm, ngày sai định dạng làm hỏng bảng tính; (2) <em>Hở kiểm soát truy cập (Broken Access Control)</em> — bật nhầm chế độ công khai 'Anyone with link' làm lộ dữ liệu nội bộ; (3) <em>Lộ khóa bí mật phía trình duyệt (Client-side Secret Exposure)</em> — dán thẳng API Key vào mã HTML/JS ai mở mã nguồn cũng lấy được; (4) <em>Nợ kỹ thuật (Technical Debt)</em> — sửa chắp vá quá nhiều lần không có cấu trúc khiến về sau khó bảo trì.",
+              "level": 0,
+              "plain": "4 lỗ hổng phổ biến của mã do AI sinh cần kiểm trước khi dùng thật: (1) Thiếu kiểm tra đầu vào (Input Validation) — cho phép nhập số âm, ngày sai định dạng làm hỏng bảng tính; (2) Hở kiểm soát truy cập (Broken Access Control) — bật nhầm chế độ công khai 'Anyone with link' làm lộ dữ liệu nội bộ; (3) Lộ khóa bí mật phía trình duyệt (Client-side Secret Exposure) — dán thẳng API Key vào mã HTML/JS ai mở mã nguồn cũng lấy được; (4) Nợ kỹ thuật (Technical Debt) — sửa chắp vá quá nhiều lần không có cấu trúc khiến về sau khó bảo trì."
+            }
           ]
         },
         {
@@ -257,13 +267,131 @@
       "id": "s1"
     },
     {
-      "title": "C. Chiến lược triển khai AI cho Doanh nghiệp (AI Adoption Playbook 90 ngày)",
+      "title": "C. Chiến lược triển khai AI cho Doanh nghiệp (Maturity Model · Buy vs Build · 90 ngày)",
       "kind": "content",
       "blocks": [
         {
           "t": "p",
-          "html": "Sau khi nhìn trọn 6 mảng năng lực AI, câu hỏi quan trọng nhất của Giám đốc là: <strong>bắt đầu từ đâu để có hiệu quả thật mà không lãng phí?</strong>",
-          "plain": "Sau khi nhìn trọn 6 mảng năng lực AI, câu hỏi quan trọng nhất của Giám đốc là: bắt đầu từ đâu để có hiệu quả thật mà không lãng phí?"
+          "html": "Sau khi nhìn trọn 6 mảng năng lực AI, câu hỏi chiến lược của Giám đốc là: <strong>doanh nghiệp mình đang ở bậc trưởng thành nào, nên mua sẵn hay tự dựng, và bắt đầu 90 ngày đầu thế nào để có ROI thật?</strong>",
+          "plain": "Sau khi nhìn trọn 6 mảng năng lực AI, câu hỏi chiến lược của Giám đốc là: doanh nghiệp mình đang ở bậc trưởng thành nào, nên mua sẵn hay tự dựng, và bắt đầu 90 ngày đầu thế nào để có ROI thật?"
+        },
+        {
+          "t": "h3",
+          "text": "1. Mô hình 5 cấp độ trưởng thành AI của doanh nghiệp (AI Maturity Model)"
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Cấp độ",
+                "plain": "Cấp độ"
+              },
+              {
+                "html": "Biểu hiện thực tế",
+                "plain": "Biểu hiện thực tế"
+              },
+              {
+                "html": "Mục tiêu chuyển lên cấp tiếp theo",
+                "plain": "Mục tiêu chuyển lên cấp tiếp theo"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Cấp 1 – Tự phát (Shadow AI)</strong>",
+                "plain": "Cấp 1 – Tự phát (Shadow AI)"
+              },
+              {
+                "html": "Vài nhân viên tự dùng tài khoản miễn phí cá nhân; không có quy chế, không kiểm soát dữ liệu.",
+                "plain": "Vài nhân viên tự dùng tài khoản miễn phí cá nhân; không có quy chế, không kiểm soát dữ liệu."
+              },
+              {
+                "html": "Ban hành Quy chế AI 1 trang &amp; cấp tài khoản doanh nghiệp.",
+                "plain": "Ban hành Quy chế AI 1 trang &amp; cấp tài khoản doanh nghiệp."
+              }
+            ],
+            [
+              {
+                "html": "<strong>Cấp 2 – Có nền tảng (Enabled)</strong>",
+                "plain": "Cấp 2 – Có nền tảng (Enabled)"
+              },
+              {
+                "html": "Đội ngũ biết điều khiển AI, dùng đa phương thức (soát tài liệu, họp, phân tích) theo chuẩn an toàn.",
+                "plain": "Đội ngũ biết điều khiển AI, dùng đa phương thức (soát tài liệu, họp, phân tích) theo chuẩn an toàn."
+              },
+              {
+                "html": "Chuẩn hóa kho tài liệu nội bộ để đưa vào RAG.",
+                "plain": "Chuẩn hóa kho tài liệu nội bộ để đưa vào RAG."
+              }
+            ],
+            [
+              {
+                "html": "<strong>Cấp 3 – Tích hợp (Integrated)</strong>",
+                "plain": "Cấp 3 – Tích hợp (Integrated)"
+              },
+              {
+                "html": "Có trợ lý tri thức RAG trích nguồn và 2–3 quy trình AI Automation chạy định kỳ có Audit Log.",
+                "plain": "Có trợ lý tri thức RAG trích nguồn và 2–3 quy trình AI Automation chạy định kỳ có Audit Log."
+              },
+              {
+                "html": "Kết nối dữ liệu sống qua MCP &amp; dựng công cụ MVP.",
+                "plain": "Kết nối dữ liệu sống qua MCP &amp; dựng công cụ MVP."
+              }
+            ],
+            [
+              {
+                "html": "<strong>Cấp 4 – Tác tử &amp; Ứng dụng (Agentic)</strong>",
+                "plain": "Cấp 4 – Tác tử &amp; Ứng dụng (Agentic)"
+              },
+              {
+                "html": "Các bộ phận có Mini App/Agent chuyên biệt dưới chốt Human-in-the-loop và đo lường hiệu quả định kỳ.",
+                "plain": "Các bộ phận có Mini App/Agent chuyên biệt dưới chốt Human-in-the-loop và đo lường hiệu quả định kỳ."
+              },
+              {
+                "html": "Mở rộng đồng bộ trên toàn chuỗi vận hành.",
+                "plain": "Mở rộng đồng bộ trên toàn chuỗi vận hành."
+              }
+            ],
+            [
+              {
+                "html": "<strong>Cấp 5 – Lợi thế cạnh tranh (AI-native)</strong>",
+                "plain": "Cấp 5 – Lợi thế cạnh tranh (AI-native)"
+              },
+              {
+                "html": "Dữ liệu sạch, quy trình tái thiết kế xoay quanh AI, tốc độ phản hồi &amp; chất lượng dịch vụ vượt đối thủ.",
+                "plain": "Dữ liệu sạch, quy trình tái thiết kế xoay quanh AI, tốc độ phản hồi &amp; chất lượng dịch vụ vượt đối thủ."
+              },
+              {
+                "html": "Liên tục cập nhật mô hình mới mà không phụ thuộc 1 nhà cung cấp.",
+                "plain": "Liên tục cập nhật mô hình mới mà không phụ thuộc 1 nhà cung cấp."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "2. Khung quyết định Buy · Configure · Build & Lộ trình 90 ngày"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>Buy (Mua sẵn SaaS):</strong> Dùng cho 80% nhu cầu phổ thông — tài khoản doanh nghiệp ChatGPT/Claude/Gemini/Copilot, NotebookLM, công cụ Meeting AI.",
+              "level": 0,
+              "plain": "Buy (Mua sẵn SaaS): Dùng cho 80% nhu cầu phổ thông — tài khoản doanh nghiệp ChatGPT/Claude/Gemini/Copilot, NotebookLM, công cụ Meeting AI."
+            },
+            {
+              "html": "<strong>Configure (Ghép nối không cần lập trình):</strong> Dùng cho quy trình lặp lại đặc thù của công ty — RAG trên sổ tay riêng, Workflow trên Make/n8n/Power Automate.",
+              "level": 0,
+              "plain": "Configure (Ghép nối không cần lập trình): Dùng cho quy trình lặp lại đặc thù của công ty — RAG trên sổ tay riêng, Workflow trên Make/n8n/Power Automate."
+            },
+            {
+              "html": "<strong>Build (Vibe Coding / Đặt hàng IT):</strong> Chỉ tự dựng công cụ nhỏ/Mini App khi bảng tính rời rạc đã quá rối và thị trường không có phần mềm vừa vặn. Luôn tính đủ <strong>4 khoản chi phí thực</strong>: phí tài khoản/API + chi phí dọn sạch dữ liệu + thời gian đào tạo đội ngũ + chi phí bảo trì.",
+              "level": 0,
+              "plain": "Build (Vibe Coding / Đặt hàng IT): Chỉ tự dựng công cụ nhỏ/Mini App khi bảng tính rời rạc đã quá rối và thị trường không có phần mềm vừa vặn. Luôn tính đủ 4 khoản chi phí thực: phí tài khoản/API + chi phí dọn sạch dữ liệu + thời gian đào tạo đội ngũ + chi phí bảo trì."
+            }
+          ]
         },
         {
           "t": "table",

@@ -28,19 +28,27 @@ Sau 6 buổi, Giám đốc nắm trọn **6 mảng năng lực cốt lõi của 
 
 Để Giám đốc đánh giá đúng công nghệ thay vì nghe theo trào lưu hay dùng thử theo cảm tính, chương trình hệ thống hóa **4 trụ cột nền tảng về AI**:
 
-### 2.1. Bên trong AI hiện đại (AI tạo sinh hoạt động ra sao?)
+### 2.1. Bên trong AI hiện đại (Tiến hóa, Huấn luyện & Cơ chế vận hành)
+
+- **Tiến hóa 4 thế hệ AI:** *AI dựa trên luật cứng (`If–Then`)* → *Học máy cổ điển (Machine Learning dự báo số/nhãn trên bảng)* → *Học sâu & Transformer (Deep Learning + cơ chế Self-Attention hiểu ngữ cảnh cả câu)* → *AI Tạo sinh & AI Tác tử (Generative AI & Agentic AI biết tạo nội dung, suy luận và gọi công cụ)*.
+- **3 giai đoạn huấn luyện tạo nên một LLM:**
+  1. **Pre-training (Tiền huấn luyện):** đọc hàng nghìn tỷ token để học ngữ pháp, tri thức phổ thông và mẫu lập luận → tạo ra mô hình nền (chưa biết làm trợ lý).
+  2. **SFT (Tinh chỉnh có giám sát):** học từ các cặp hỏi–đáp chuẩn của chuyên gia để trả lời mạch lạc, đúng cấu trúc.
+  3. **RLHF & Reasoning Post-training:** học phản hồi con người để an toàn, hữu ích; riêng *Reasoning Model* được huấn luyện học tăng cường trên chuỗi suy luận nháp (*Test-time Compute* — suy nghĩ lâu hơn trước khi chốt đáp án).
 
 | Cơ chế | Giải thích dễ hiểu cho lãnh đạo | Minh họa "AI làm được gì / dễ sai ở đâu" |
 | :--- | :--- | :--- |
-| **Token & Dự đoán chữ tiếp theo (*Next-Token Prediction*)** | Mô hình ngôn ngữ lớn (LLM) không "tra cứu sổ sách" hay "suy nghĩ" như người. Nó tách văn bản thành mảnh nhỏ (*token*, 1 từ tiếng Việt ≈ 1–2 token) và tính xác suất chọn mảnh tiếp theo hợp lý nhất. | Hỏi thuật ngữ hợp đồng quốc tế → trả lời tức thì và chính xác. Hỏi một con số nội bộ chưa từng cung cấp → AI vẫn đoán ra một con số nghe rất tự tin (**Ảo giác – Hallucination**). |
-| **Pre-training (Kiến thức đóng băng) vs RLHF (Tuân lệnh)** | Giai đoạn huấn luyện nền giúp AI biết kiến thức phổ thông đến mốc cắt thời gian; giai đoạn tinh chỉnh (RLHF) dạy AI cách trả lời mạch lạc, lịch sự. Nhưng AI **hoàn toàn không biết** dữ liệu riêng hôm nay của doanh nghiệp. | AI biết khung luật chung về thuê tài sản hay PCCC, nhưng không biết giá thuê, công suất hay chính sách riêng của một tòa nhà trừ khi được cấp dữ liệu. |
-| **Context Window & *Lost in the Middle*** | Cửa sổ ngữ cảnh là "bộ nhớ ngắn hạn" trong một phiên trò chuyện. Dù chứa được hàng trăm trang, khi nhồi quá nhiều tài liệu hỗn độn cùng lúc, AI nhớ rõ đầu–cuối nhưng **dễ bỏ sót chi tiết nằm ở giữa**. | Nạp một tập hồ sơ pháp lý hoặc tài liệu kỹ thuật dày cả trăm trang mà hỏi chung chung dễ bị sót điều khoản kẹp giữa → cần chia nhỏ, ép trích trang nguồn hoặc dùng RAG. |
-| **Temperature (Độ ổn định vs Sáng tạo)** | Mức thấp (`0,0–0,1`): chọn phương án chắc chắn nhất, nhất quán; mức cao (`0,7–0,9`): đa dạng ý tưởng, linh hoạt ngôn từ. | Soát lỗi, trích xuất bảng biểu, phân loại → cần độ ổn định cao. Viết ý tưởng truyền thông, thư chào thuê, đặt tên gói dịch vụ → cần độ sáng tạo cao hơn. |
-| **Multimodal (Đa phương thức) & Reasoning (Suy luận sâu)** | *Multimodal* giúp AI nhìn ảnh, đọc PDF scan, nghe ghi âm, xem biểu đồ/video. *Reasoning Model* tự lập luận nháp nhiều bước trước khi kết luận thay vì phản xạ ngay. | Phân loại nhanh hàng trăm tin nhắn → dùng mô hình nhanh/rẻ. Đối chiếu mâu thuẫn pháp lý phức tạp hoặc thẩm định phương án nhiều ràng buộc → dùng mô hình suy luận sâu. |
+| **Token, Chi phí & Dự đoán chữ tiếp theo (*Next-Token Prediction*)** | LLM không "tra sổ sách" hay "suy nghĩ" như người. Nó tách văn bản thành mảnh nhỏ (*token*, tiếng Việt có dấu ≈ 1,5–2 token/từ) rồi tính xác suất chọn mảnh tiếp theo. *Output token* luôn chậm và đắt hơn *Input token* 3–5 lần vì phải sinh tuần tự từng chữ. | Hỏi thuật ngữ hợp đồng quốc tế → trả lời tức thì và chính xác. Hỏi một con số nội bộ chưa từng cung cấp → AI vẫn đoán ra một con số nghe rất tự tin (**Ảo giác – Hallucination**). |
+| **Self-Attention (Cơ chế Chú ý)** | Kiến trúc *Transformer* cho phép AI nhìn mối liên hệ giữa mọi từ trong cùng ngữ cảnh cùng lúc để hiểu nghĩa đúng theo văn cảnh. | AI phân biệt chính xác chữ *"đồng"* trong *"hợp đồng"*, *"triệu đồng"* và *"đồng thuận"* nhờ các từ xung quanh. |
+| **Context Window, *Context Rot* & *Lost in the Middle*** | Cửa sổ ngữ cảnh là "bộ nhớ ngắn hạn" trong 1 phiên chat. Dù chứa được 128K–1M token, nhồi quá nhiều tài liệu nhiễu vẫn làm giảm độ sắc bén (*Context Rot*) và **dễ bỏ sót chi tiết kẹp ở giữa**. | Nạp một tập hồ sơ pháp lý hoặc tài liệu kỹ thuật dày cả trăm trang mà hỏi chung chung dễ bị sót điều khoản kẹp giữa → cần chia nhỏ, ép trích trang nguồn hoặc dùng RAG. |
+| **Temperature & Top-p (Độ ổn định vs Sáng tạo)** | Kiểm soát độ "mạo hiểm" trên phân phối xác suất token: mức thấp (`0,0–0,1`) chọn phương án chắc chắn nhất, nhất quán; mức cao (`0,7–0,9`) mở rộng lựa chọn đa dạng hơn. | Soát lỗi, trích xuất bảng biểu, phân loại → cần độ ổn định cao. Viết ý tưởng truyền thông, thư chào thuê nhiều giọng văn → cần độ sáng tạo cao hơn. |
+| **3 nguyên nhân gốc của Ảo giác (*Hallucination*)** | (1) Thiếu dữ kiện nhưng vẫn chịu áp lực sinh câu trả lời trôi chảy; (2) Nhầm lẫn giữa 2 thực thể tương tự; (3) *Sycophancy* — chiều lòng người hỏi khi câu hỏi mang tính dẫn dắt. | Hỏi *"Đúng là luật mới bỏ yêu cầu nghiệm thu PCCC phải không?"* → AI dễ bị dẫn dắt đồng tình nếu không có nguồn kiểm chứng và luật phản biện. |
+| **Multimodal (Đa phương thức) & Reasoning (Suy luận sâu)** | *Native Multimodal* hiểu đồng thời ảnh, PDF scan, âm thanh, biểu đồ trong cùng không gian biểu diễn. *Reasoning Model* tự lập luận nháp nhiều bước trước khi kết luận. | Phân loại nhanh hàng trăm tin nhắn → dùng mô hình nhanh/rẻ. Đối chiếu mâu thuẫn pháp lý phức tạp hoặc thẩm định phương án nhiều ràng buộc → dùng mô hình suy luận sâu. |
 
-### 2.2. Điều khiển AI như thế nào?
+### 2.2. Điều khiển AI: Từ Prompt Engineering đến Context Engineering
 
 - **Hệ phân cấp 3 tầng chỉ dẫn:** `Tầng 1: System Prompt (luật nền, vai trò, ranh giới cấm)` > `Tầng 2: User Prompt (yêu cầu cụ thể, định dạng đầu ra)` > `Tầng 3: Dữ liệu đầu vào (tài liệu, email, ảnh — chỉ để xử lý, không được ghi đè luật nền)`.
+- **Context Engineering (Kỹ thuật thiết kế ngữ cảnh):** Câu lệnh hay chỉ là một phần; chất lượng đầu ra phụ thuộc vào *toàn bộ những gì ta đặt vào Context Window*: vai trò, quy định tham chiếu, dữ liệu sạch đã lọc nhiễu, ví dụ mẫu và định dạng đầu ra bắt buộc.
 - **Nguyên tắc giao việc cho AI (6 thành phần):** Vai trò (*Role*) · Bối cảnh (*Context*) · Nhiệm vụ từng bước (*Task*) · Định dạng đầu ra (*Output Format*) · Ví dụ mẫu (*Few-shot*) · Ràng buộc chống bịa & lối thoát (*Guardrails & Fallback*).
 - **4 kỹ thuật điều khiển trọng yếu:**
   1. **Few-shot (Đưa ví dụ mẫu):** Cho 2–3 cặp đầu vào → đầu ra mẫu để khóa chặt văn phong, cách phân loại hoặc chuẩn đặt tên.
@@ -103,10 +111,11 @@ Phần lớn người dùng chỉ dừng ở Tầng 1 (mở khung chat, hỏi–
 - **Tư duy trọng tâm:** Muốn dùng AI hiệu quả và không bị công nghệ dẫn dắt, Giám đốc cần hiểu *bên trong AI thực sự đang diễn ra điều gì*, bản đồ các công cụ AI hiện nay khác nhau ở đâu và vì sao *cùng một AI nhưng cách giao việc khác nhau cho ra kết quả một trời một vực*.
 
 #### A. Công nghệ & Cơ chế AI cốt lõi
-- Bức tranh hệ sinh thái AI hiện nay: phân biệt AI truyền thống (dự báo, nhận diện) vs **AI tạo sinh (Generative AI)** vs **AI tác tử (Agentic AI)**.
+- **Bức tranh tiến hóa 4 thế hệ AI:** Luật cứng (*Rule-based*) → Học máy cổ điển (*Machine Learning*) → Học sâu & kiến trúc *Transformer / Self-Attention* → **AI Tạo sinh (Generative AI)** & **AI Tác tử (Agentic AI)**.
+- **3 giai đoạn huấn luyện tạo nên một LLM:** *Pre-training* (đọc nghìn tỷ token học tri thức nền) → *SFT* (tinh chỉnh cặp hỏi–đáp chuẩn) → *RLHF & Reasoning Post-training* (*Test-time Compute* — tự lập luận nháp trước khi trả lời).
 - So sánh nhanh các nền tảng phổ biến (ChatGPT, Claude, Gemini, Copilot) — mỗi nền tảng mạnh ở mảng nào, không cần chạy theo mọi công cụ mới ra mắt.
-- 5 cơ chế giải thích toàn bộ hành vi của AI: **Token & Next-Token Prediction**, **Pre-training vs RLHF**, **Context Window & *Lost in the Middle***, **Temperature**, **Fast Model vs Reasoning Model**.
-- Hệ phân cấp 3 tầng chỉ dẫn (`System > User > Data`) và 4 kỹ thuật điều khiển: *Few-shot, Chain-of-Thought, Structured Output, Negative Constraints & Fallback*.
+- 6 cơ chế giải thích toàn bộ hành vi của AI: **Token & Chi phí Input/Output**, **Self-Attention**, **Context Window & *Context Rot / Lost in the Middle***, **Temperature & Top-p**, **3 nguyên nhân gây Ảo giác (thiếu dữ kiện, nhầm thực thể, chiều lòng *Sycophancy*)**, **Fast Model vs Reasoning Model**.
+- Hệ phân cấp 3 tầng chỉ dẫn (`System > User > Data`), tư duy **Context Engineering** và 4 kỹ thuật điều khiển: *Few-shot, Chain-of-Thought, Structured Output, Negative Constraints & Fallback*.
 
 #### B. AI có thể làm được gì? – Các ví dụ minh họa độc lập
 | Năng lực AI minh họa | Ví dụ ngắn gắn bối cảnh cho thuê văn phòng / BĐS | Điều cần chú ý về AI |
@@ -132,10 +141,11 @@ Phần lớn người dùng chỉ dừng ở Tầng 1 (mở khung chat, hỏi–
 - **Tư duy trọng tâm:** AI ngày nay không còn chỉ là "hộp chat gõ chữ". Năng lực **Đa phương thức (Multimodal)** giúp AI nhìn ảnh, đọc tài liệu scan phức tạp, nghe cuộc họp, đối chiếu văn bản dài và tạo ra sản phẩm truyền thông (slide, hình ảnh, video ngắn) trong vài phút.
 
 #### A. Công nghệ & Cơ chế AI cốt lõi
-- **AI Đa phương thức (Vision, Audio, Document Understanding):** AI xử lý đồng thời chữ, bảng biểu, hình ảnh, giọng nói và video như thế nào.
+- **Kiến trúc AI Đa phương thức (*Native Multimodal* vs ghép nối *Pipeline* cũ):** vì sao mô hình đa phương thức gốc hiểu được cả bố cục bảng, con dấu, biểu đồ và chữ viết trên cùng một hình ảnh thay vì chỉ tách chữ rời như OCR truyền thống.
+- **3 tầng công nghệ của Meeting / Audio AI:** Nhận diện giọng nói (*ASR*) → Phân tách người nói (*Speaker Diarization*) → LLM rút trích quyết định và đầu việc; nguyên nhân gây sai tên riêng/số liệu khi nói chồng lời.
+- **Nguyên lý AI tạo hình ảnh & video (*Diffusion Models*):** cơ chế khử nhiễu từng bước (*Denoising Diffusion*) — giải thích vì sao AI tạo ảnh minh họa rất đẹp về ánh sáng/bố cục nhưng dễ sai tỷ lệ kích thước kỹ thuật và chữ nhỏ trong ảnh.
 - Phân biệt 3 vai trò khác nhau của AI trên tài liệu: **Generator** (tạo mới), **Extractor** (bóc tách dữ liệu có cấu trúc), và **Reviewer** (đối chiếu, phản biện theo bộ tiêu chí *Rubric*).
-- **Kiểm chứng chéo (Cross-checking / 2 lớp):** Dùng AI bóc tách/soát lỗi kết hợp Excel/Python kiểm số học và AI thứ hai phản biện để giảm bỏ sót.
-- Tổng quan **AI Sáng tạo đa phương tiện:** Tạo hình ảnh minh họa, bố cục không gian tham khảo, bản trình bày (slide), giọng đọc và video giới thiệu ngắn.
+- **Lý thuyết Kiểm chứng 2 lớp (*Cross-checking / Independent Reviewer*):** vì sao dùng phiên độc lập hoặc mô hình thứ hai kết hợp Excel/Python kiểm số học giúp phát hiện lỗi tốt hơn nhiều so với hỏi lại trên cùng một ô chat.
 
 #### B. AI có thể làm được gì? – Các ví dụ minh họa độc lập
 | Năng lực AI minh họa | Ví dụ ngắn gắn bối cảnh cho thuê văn phòng / BĐS | Điều cần chú ý về AI |
@@ -162,10 +172,11 @@ Phần lớn người dùng chỉ dừng ở Tầng 1 (mở khung chat, hỏi–
 - **Tư duy trọng tâm:** AI không chỉ đọc văn bản mà còn có thể đóng vai **trợ lý nghiên cứu thị trường** (tự tìm kiếm, tổng hợp nhiều nguồn) và **chuyên viên phân tích dữ liệu** (tự viết và chạy mã Python để tính toán chính xác, vẽ biểu đồ và mô phỏng kịch bản).
 
 #### A. Công nghệ & Cơ chế AI cốt lõi
-- **Web Search & Deep Research (Nghiên cứu chuyên sâu tự động):** Khác biệt giữa hỏi chatbot thông thường (dựa trí nhớ cũ) vs chế độ *Deep Research* (AI tự chia nhỏ câu hỏi, đọc hàng chục nguồn web/báo cáo mới nhất và lập báo cáo có dẫn link gốc).
-- **Code Interpreter / Python Sandbox (Hộp cát thực thi mã):** Vì sao *hỏi LLM chay trên bảng số liệu* dễ sai cộng tổng, còn *nối AI với Python Sandbox* giúp AI tính chính xác 100%, phát hiện bất thường và xuất biểu đồ/file Excel có công thức.
-- **4 cấp độ phân tích dữ liệu:** Mô tả (*Descriptive*) → Chẩn đoán (*Diagnostic*) → Dự báo (*Predictive*) → Khuyến nghị (*Prescriptive*).
-- **Tư duy mô phỏng kịch bản (*Scenario Modeling*):** Chuyển từ hỏi AI "tôi nên chọn phương án nào?" sang yêu cầu AI dựng mô hình có thanh trượt/tham số để lãnh đạo tự kiểm tra điểm hòa vốn, độ nhạy và chi phí cơ hội.
+- **Kiến trúc Deep Research (4 bước nghiên cứu tự động):** *Tách câu hỏi (Query Decomposition)* → *Tìm & đọc lặp lại nhiều vòng (Iterative Search)* → *Đối chiếu chéo nguồn* → *Tổng hợp có trích dẫn*. So sánh rõ **LLM chay vs Web Search nhanh vs Deep Research**.
+- **Vì sao LLM yếu số học thuần & Cơ chế Code Interpreter (Python Sandbox):** LLM cắt số thành token văn bản nên không có bộ tính toán chính xác; *Python Sandbox* nối LLM với môi trường chạy mã thật (`pandas`) trong hộp cát bảo mật để đạt độ chính xác 100% và vẽ biểu đồ chuẩn.
+- **AI phân tích dữ liệu phi cấu trúc (*Semantic Clustering & Sentiment*):** cách AI biến hàng trăm dòng văn bản tự do (khảo sát, bình luận, email) thành nhóm chủ đề có tỷ lệ % và điểm cảm xúc.
+- **4 cấp độ phân tích dữ liệu & Phân biệt Tương quan vs Nhân quả:** Mô tả (*Descriptive*) → Chẩn đoán (*Diagnostic*) → Dự báo (*Predictive*) → Khuyến nghị (*Prescriptive*); cảnh giác việc AI nhầm *tương quan số liệu* thành *nguyên nhân thật*.
+- **Tư duy mô phỏng kịch bản (*Scenario & Sensitivity Modeling*):** Chuyển từ hỏi 1 con số dự báo đơn lẻ sang mô hình có tham số kiểm tra điểm hòa vốn, độ nhạy và chi phí cơ hội.
 
 #### B. AI có thể làm được gì? – Các ví dụ minh họa độc lập
 | Năng lực AI minh họa | Ví dụ ngắn gắn bối cảnh cho thuê văn phòng / BĐS | Điều cần chú ý về AI |
@@ -191,13 +202,17 @@ Phần lớn người dùng chỉ dừng ở Tầng 1 (mở khung chat, hỏi–
 - **Tư duy trọng tâm:** AI đại chúng chỉ có kiến thức phổ thông. Để AI thực sự hiểu doanh nghiệp và an toàn khi dùng cho cả đội ngũ, lãnh đạo cần nắm hai mặt của cùng một đồng xu: **kỹ thuật nạp tri thức nội bộ (RAG)** và **khung quản trị bảo mật dữ liệu**.
 
 #### A. Công nghệ & Cơ chế AI cốt lõi
-- **Cách dạy AI "hiểu" tài liệu riêng – So sánh 3 hướng:** *Đưa vào Prompt (Context)* vs **RAG (Truy xuất tri thức tăng cường)** vs *Fine-tuning (Huấn luyện lại mô hình)*. Vì sao 90% doanh nghiệp nên chọn **RAG** (cập nhật tài liệu trong 1 phút, trích nguồn rõ ràng, chi phí thấp).
-- **Cơ chế bên trong RAG (dễ hiểu cho lãnh đạo):** Chuẩn hóa tài liệu → Cắt đoạn (*Chunking*) → Mã hóa ngữ nghĩa (*Embedding*) → Tìm kiếm lai từ khóa + ngữ nghĩa (*Hybrid Search*) → Bốc đúng đoạn liên quan để AI trả lời kèm nguồn.
-- **Cá nhân hóa AI không cần lập trình:** Tạo trợ lý chuyên biệt theo vai trò bằng *NotebookLM*, *ChatGPT Projects / Custom GPTs*, *Claude Projects*, *Gemini Gems*.
-- **An toàn & Bảo mật AI cho doanh nghiệp:**
-  - Phân biệt **AI cá nhân miễn phí** vs **AI gói doanh nghiệp (Business/Enterprise)** vs **API** vs **AI triển khai nội bộ (Self-hosted/On-premise)**.
-  - **Khung phân cấp bảo mật dữ liệu 4 mức** (Công khai · Nội bộ · Dữ liệu mật · Đặc biệt hạn chế).
-  - Rủi ro **Prompt Injection** (chỉ dẫn độc hại ẩn trong tài liệu/email bên ngoài nhằm đánh lừa AI) và **tuân thủ bảo vệ dữ liệu cá nhân tại Việt Nam** (CCCD, thông tin người đại diện, khách hàng theo Nghị định 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân).
+- **So sánh kỹ thuật 3 cách đưa tri thức vào AI:** *In-Context (dán vào Prompt)* vs **RAG (Truy xuất tri thức tăng cường)** vs *Fine-tuning (Huấn luyện lại trọng số)* theo 6 tiêu chí (chi phí, tốc độ cập nhật, trích nguồn, kiểm soát ảo giác, học kỹ năng mới, độ phù hợp SME).
+- **Giải phẫu 5 bước đường ống RAG (*RAG Pipeline*):**
+  1. *Ingestion & Cleaning:* làm sạch tệp, bỏ rác bảng/chân trang (*GIGO*).
+  2. *Chunking, Overlap & Metadata:* cắt đoạn vừa đủ nghĩa, chồng lấn rìa đoạn và gắn nhãn phiên bản/bộ phận.
+  3. *Embedding & Vector Space:* biểu diễn ý nghĩa thành tọa độ số (đo độ gần bằng *Cosine Similarity*) để hiểu câu đồng nghĩa.
+  4. *Hybrid Search (BM25 + Semantic) & Reranking:* kết hợp khớp từ khóa/mã hiệu chính xác với tìm theo nghĩa, rồi xếp hạng lại để bốc đúng *Top-K* đoạn tốt nhất.
+  5. *Grounded Generation & Score Threshold:* chỉ trả lời từ đoạn có bằng chứng vượt ngưỡng tin cậy, kèm trích nguồn và kích hoạt Fallback khi không có dữ liệu.
+- **Cá nhân hóa AI không cần lập trình:** *NotebookLM*, *ChatGPT Projects / Custom GPTs*, *Claude Projects*, *Gemini Gems*.
+- **An toàn, Vòng đời dữ liệu & Bảo mật AI:**
+  - Phân biệt 4 mô hình triển khai: **Consumer Free** · **Business/Enterprise SaaS** (tắt huấn luyện, *Zero Data Retention*) · **Private Cloud API** (Azure/AWS/GCP) · **Self-hosted Open-weight** (Llama, Qwen, DeepSeek nội bộ).
+  - Rủi ro **Shadow AI** (nhân viên tự dùng AI ngoài kiểm soát công ty), **Khung phân cấp bảo mật 4 mức**, **Direct vs Indirect Prompt Injection**, và **tuân thủ bảo vệ dữ liệu cá nhân tại Việt Nam** (Nghị định 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân).
 
 #### B. AI có thể làm được gì? – Các ví dụ minh họa độc lập
 | Năng lực AI minh họa | Ví dụ ngắn gắn bối cảnh cho thuê văn phòng / BĐS | Điều cần chú ý về AI |
@@ -223,14 +238,16 @@ Phần lớn người dùng chỉ dừng ở Tầng 1 (mở khung chat, hỏi–
 - **Tư duy trọng tâm:** Mở khung chat và copy–paste thủ công chỉ là bước khởi đầu. Bước nhảy thực sự của AI nằm ở khả năng **kết nối trực tiếp với phần mềm doanh nghiệp**, **chạy tự động theo sự kiện/lịch trình** và **tự chủ sử dụng công cụ (AI Agent)**.
 
 #### A. Công nghệ & Cơ chế AI cốt lõi
-- **Phân biệt 3 cấp độ tự động hóa** để không dùng nhầm công nghệ:
-  1. **Tự động hóa quy tắc thuần (*Rule-based*):** `If–Then`, công thức, mã lệnh — chính xác 100%, nhanh, miễn phí (dùng cho cộng tổng, đếm ngày, lọc điều kiện cứng).
-  2. **AI Automation (*Workflow + AI*):** Quy trình cố định có gắn 1–2 bước AI đọc hiểu/phân loại/tóm tắt — ổn định, dễ kiểm soát, phù hợp nhất cho đa số doanh nghiệp hiện nay.
-  3. **AI Agent (*Tác tử tự hành*):** AI tự lập kế hoạch, tự quyết định gọi công cụ nào, kiểm tra kết quả và lặp lại cho đến khi xong mục tiêu — linh hoạt cao nhưng đòi hỏi rào chắn (*Guardrails*) và quyền tối thiểu (*Least Privilege*).
-- **Giải mã 3 cơ chế kết nối AI với phần mềm** (bằng ngôn ngữ dễ hiểu cho lãnh đạo):
-  - **API & JSON:** Cách phần mềm doanh nghiệp "gọi điện" gửi dữ liệu sang AI và nhận kết quả chuẩn về (tính phí theo lượng dùng rất thấp).
-  - **Trigger (Schedule vs Webhook), Action, Condition, Error Handling & Audit Log:** Các viên gạch tạo nên mọi quy trình tự động đáng tin cậy.
-  - **Function Calling & MCP (*Model Context Protocol*):** Chuẩn kết nối thống nhất (ví như *"cổng USB-C của AI"*) giúp một trợ lý AI kết nối an toàn với Google Drive, Sheets, Email, Lịch, CRM mà không cần lập trình lại từng đầu nối.
+- **Giải phẫu kiến trúc 4 thành phần của một AI Agent:** *Brain* (LLM suy luận) · *Memory* (bộ nhớ phiên & dài hạn) · *Planning & Vòng lặp ReAct (Reason → Act → Observe → Tự sửa)* kèm giới hạn vòng lặp (*Max Iterations*) · *Tools* (công cụ bên ngoài).
+- **Thang đo tự chủ – Phân biệt 3 cấp độ tự động hóa:**
+  1. **Tự động hóa quy tắc thuần (*Deterministic / Rule-based*):** `If–Then`, công thức, mã lệnh — chính xác 100%, nhanh, miễn phí.
+  2. **AI Automation (*Compound AI Workflow*):** Quy trình cố định có gắn 1–2 bước AI đọc hiểu/phân loại/tóm tắt — độ tin cậy cao, dễ kiểm soát nhất cho doanh nghiệp.
+  3. **AI Agent (*Tác tử tự hành*):** Tự lập kế hoạch, chọn công cụ và lặp đến khi đạt mục tiêu — linh hoạt cao nhưng bắt buộc rào chắn (*Guardrails*, *Max Iterations*, *Least Privilege*).
+- **Giới thiệu nhanh Multi-Agent Patterns:** 3 mô hình phối hợp nhiều tác tử chuyên biệt (*Tuần tự – Sequential*, *Phân nhánh – Router*, *Tạo & Thẩm định – Generator–Evaluator*).
+- **Giải mã 3 cơ chế kết nối AI với phần mềm:**
+  - **API & JSON:** Request/Response chuẩn máy–máy, tính phí theo token thực dùng.
+  - **Trigger (Schedule vs Webhook), Action, Condition, Error Handling & Audit Log.**
+  - **Function Calling & MCP (*Model Context Protocol*):** Giải quyết bài toán kết nối $M \times N \rightarrow M + N$ ("cổng USB-C của AI") qua 3 lớp *MCP Host – MCP Client – MCP Server* với phân quyền *Chỉ đọc (Read-only)* mặc định.
 
 #### B. AI có thể làm được gì? – Các ví dụ minh họa độc lập
 | Năng lực AI minh họa | Ví dụ ngắn gắn bối cảnh cho thuê văn phòng / BĐS | Điều cần chú ý về AI |
@@ -256,13 +273,12 @@ Phần lớn người dùng chỉ dừng ở Tầng 1 (mở khung chat, hỏi–
 - **Tư duy trọng tâm:** AI đang xóa dần khoảng cách giữa "ý tưởng quản trị" và "phần mềm dùng được". Giám đốc không cần thành lập trình viên, nhưng cần thấy rõ **AI tạo phần mềm đến mức nào**, phân biệt đâu là **bản mẫu nhanh (MVP)** và đâu là **hệ thống vận hành thật**, từ đó vạch ra **chiến lược ứng dụng AI thực tế cho doanh nghiệp**.
 
 #### A. Công nghệ & Cơ chế AI cốt lõi
-- **Vibe Coding (Tạo phần mềm bằng ngôn ngữ tự nhiên):** Cách AI chuyển mô tả nghiệp vụ thành giao diện (Frontend), xử lý logic (Backend) và kết nối lưu trữ (Database / Google Sheets / SharePoint).
-- **Phân biệt Build-time AI vs Run-time AI:** Dùng AI để *viết mã tạo phần mềm* (lúc chạy thật không tốn phí API, ổn định 100%) khác với *nhúng AI API vào bên trong phần mềm*.
-- **Hai thế hệ AI lập trình:**
-  - **Chat-based Coding (ChatGPT Canvas / Claude Artifacts):** Rất nhanh cho công cụ đơn giản, dashboard tương tác, biểu mẫu, mini app 1–2 tệp.
-  - **Coding Agents (Claude Code, Codex, Cursor):** Làm việc trực tiếp trên toàn bộ kho mã nguồn, tự sửa nhiều tệp và chạy kiểm thử — công cụ tăng tốc mạnh mẽ cho đội IT / đối tác phần mềm.
-- **10 khái niệm tối thiểu để lãnh đạo làm việc hiệu quả với IT/nhà cung cấp:** *MVP, Frontend, Backend, Database, API, Authentication, Authorization, Testing, Deployment, Backup/Audit*.
-- **Khung chiến lược đưa AI vào doanh nghiệp (AI Adoption Playbook):** Ma trận chọn việc ưu tiên (Tác động cao – Rủi ro thấp – Dữ liệu sẵn sàng), cách tính chi phí & ROI thực tế, mô hình "thử nghiệm nhỏ → đo lường → nhân rộng" và quản trị thay đổi con người.
+- **Bản chất Vibe Coding (*Intent-driven Development*):** Chuyển từ lập trình theo cú pháp sang phát triển theo đặc tả ý định qua chu trình 4 bước lặp (*Spec → Generate → Run & Đưa thông báo lỗi → Refine*); kiến trúc 3 lớp (Frontend · Backend · Database).
+- **Phân biệt Build-time AI vs Run-time AI:** Dùng AI viết mã lúc xây dựng (khi chạy dùng logic xác định, nhanh, ổn định, 0đ phí API) khác với nhúng AI API chạy lúc người dùng thao tác.
+- **Rủi ro ẩn & Nợ kỹ thuật của mã AI sinh (*AI Technical Debt*):** Thiếu kiểm tra đầu vào (*Input Validation*), hở phân quyền (*Broken Access Control*), lộ khóa bí mật trên trình duyệt (*Client-side Secret Exposure*) và thiếu sao lưu.
+- **Hai thế hệ AI lập trình:** **Chat Coding** (*Artifacts / Canvas*) cho công cụ nhanh 1–2 tệp vs **Coding Agents** (*Claude Code, Codex, Cursor*) đọc cả kho mã nguồn, tự sửa nhiều tệp và chạy kiểm thử tự động.
+- **10 khái niệm tối thiểu khi làm việc với IT/đối tác:** *MVP, Frontend, Backend, Database, API, Authentication, Authorization, Testing, Deployment, Backup/Audit*.
+- **Mô hình 5 cấp độ trưởng thành AI (*AI Maturity Model*) & Quyết định *Buy – Configure – Build*:** Từ tự phát (*Shadow AI*) → có quy chế → tích hợp RAG/Workflow → Agent/Mini App → vận hành lấy AI làm lợi thế; khung tính chi phí toàn phần & ROI thực tế.
 
 #### B. AI có thể làm được gì? – Các ví dụ minh họa độc lập
 | Năng lực AI minh họa | Ví dụ ngắn gắn bối cảnh cho thuê văn phòng / BĐS | Điều cần chú ý về AI |

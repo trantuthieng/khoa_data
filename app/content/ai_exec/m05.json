@@ -4,13 +4,13 @@
   "short": "AI Agent & Tự động hóa",
   "sections": [
     {
-      "title": "A. Từ Chat thủ công sang AI nối phần mềm: 3 cấp độ & 3 cơ chế kết nối",
+      "title": "A. Lý thuyết AI Agent, Kiến trúc Tự động hóa & Giao thức MCP",
       "kind": "content",
       "blocks": [
         {
           "t": "p",
-          "html": "Nếu mỗi lần cần AI vẫn phải mở trình duyệt rồi copy–paste thủ công, năng suất chỉ mới tăng ở mức cá nhân. Bước nhảy thực sự diễn ra ở <strong>Tầng kết nối 5 &amp; 6</strong>: AI được gắn thẳng vào luồng công việc và công cụ của doanh nghiệp.",
-          "plain": "Nếu mỗi lần cần AI vẫn phải mở trình duyệt rồi copy–paste thủ công, năng suất chỉ mới tăng ở mức cá nhân. Bước nhảy thực sự diễn ra ở Tầng kết nối 5 &amp; 6: AI được gắn thẳng vào luồng công việc và công cụ của doanh nghiệp."
+          "html": "Nếu mỗi lần cần AI vẫn phải mở trình duyệt rồi copy–paste thủ công, năng suất chỉ mới dừng ở cấp cá nhân. Bước nhảy thực sự diễn ra ở <strong>Tầng kết nối 5 &amp; 6</strong>: hiểu rõ kiến trúc của một <strong>AI Agent</strong>, thang đo tự chủ và chuẩn kết nối <strong>MCP</strong> giúp lãnh đạo không bị nhầm lẫn giữa tiếp thị và năng lực thực tế.",
+          "plain": "Nếu mỗi lần cần AI vẫn phải mở trình duyệt rồi copy–paste thủ công, năng suất chỉ mới dừng ở cấp cá nhân. Bước nhảy thực sự diễn ra ở Tầng kết nối 5 &amp; 6: hiểu rõ kiến trúc của một AI Agent, thang đo tự chủ và chuẩn kết nối MCP giúp lãnh đạo không bị nhầm lẫn giữa tiếp thị và năng lực thực tế."
         },
         {
           "t": "activity",
@@ -23,14 +23,80 @@
           ]
         },
         {
+          "t": "h3",
+          "text": "1. Giải phẫu 4 thành phần của một AI Agent & Vòng lặp ReAct"
+        },
+        {
+          "t": "figure",
+          "html": "<svg class=\"dg\" viewBox=\"0 0 720 214\" role=\"img\" aria-label=\"Kiến trúc 4 thành phần của một AI Agent (Brain · Memory · Planning Loop · Tools/MCP)\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-agent-arch-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-agent-arch-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-agent-arch-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-agent-arch-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-agent-arch-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"14\" y=\"16\" width=\"178\" height=\"56\" rx=\"8\" class=\"box\"/><text x=\"103.0\" y=\"40.4\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">1. Bộ nhớ (Memory)</text><text x=\"103.0\" y=\"55.6\" font-size=\"10.0\" text-anchor=\"middle\">Ngữ cảnh phiên + Lịch sử</text><rect x=\"14\" y=\"124\" width=\"178\" height=\"56\" rx=\"8\" class=\"r-bad\"/><text x=\"103.0\" y=\"148.4\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">2. Rào chắn (Guardrails)</text><text x=\"103.0\" y=\"163.6\" font-size=\"10.0\" text-anchor=\"middle\">Max Iterations · Read-only</text><line x1=\"192\" y1=\"44\" x2=\"246\" y2=\"86\" class=\"l-mut\" marker-end=\"url(#ex-agent-arch-mut)\"/><line x1=\"192\" y1=\"152\" x2=\"246\" y2=\"114\" class=\"l-bad\" marker-end=\"url(#ex-agent-arch-bad)\"/><rect x=\"250\" y=\"44\" width=\"212\" height=\"108\" rx=\"8\" class=\"r-brand\"/><text x=\"356.0\" y=\"71.7\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">3. Bộ não &amp; Vòng lặp ReAct</text><text x=\"356.0\" y=\"86.8\" font-size=\"10.0\" text-anchor=\"middle\">Reason (Lập kế hoạch)</text><text x=\"356.0\" y=\"102.0\" font-size=\"10.0\" text-anchor=\"middle\">→ Act (Gọi công cụ)</text><text x=\"356.0\" y=\"117.2\" font-size=\"10.0\" text-anchor=\"middle\">→ Observe (Đọc kết quả)</text><text x=\"356.0\" y=\"132.4\" font-size=\"10.0\" text-anchor=\"middle\">→ Tự sửa đến khi xong</text><line x1=\"462\" y1=\"98\" x2=\"514\" y2=\"98\" class=\"l-brand\" marker-end=\"url(#ex-agent-arch-brand)\"/><text x=\"488.0\" y=\"90.0\" font-size=\"12\" text-anchor=\"middle\" class=\"f-mut\">MCP</text><rect x=\"518\" y=\"22\" width=\"188\" height=\"44\" rx=\"8\" class=\"r-ok\"/><text x=\"612.0\" y=\"40.6\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">4a. Công cụ đọc dữ liệu</text><text x=\"612.0\" y=\"55.1\" font-size=\"9.5\" text-anchor=\"middle\">Sheets · Drive · Database</text><rect x=\"518\" y=\"76\" width=\"188\" height=\"44\" rx=\"8\" class=\"r-acc\"/><text x=\"612.0\" y=\"94.6\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">4b. Công cụ tìm kiếm</text><text x=\"612.0\" y=\"109.1\" font-size=\"9.5\" text-anchor=\"middle\">Web Search · Kho RAG</text><rect x=\"518\" y=\"130\" width=\"188\" height=\"44\" rx=\"8\" class=\"box\"/><text x=\"612.0\" y=\"148.6\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">4c. Hành động ra ngoài</text><text x=\"612.0\" y=\"163.1\" font-size=\"9.5\" text-anchor=\"middle\">Tạo nháp Email (Chờ duyệt)</text><text x=\"360\" y=\"202\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">MCP chuẩn hóa kết nối M + N (như cổng USB-C), nhưng Agent luôn cần giới hạn số vòng lặp và chốt duyệt của con người</text></svg>",
+          "caption": "Kiến trúc 4 thành phần của AI Agent: Bộ nhớ, Rào chắn, Vòng lặp ReAct và Công cụ kết nối qua MCP",
+          "plain": "Kiến trúc 4 thành phần của AI Agent: Bộ nhớ, Rào chắn, Vòng lặp ReAct và Công cụ kết nối qua MCP"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>1. Brain (Bộ não LLM / Reasoning Model):</strong> Đọc mục tiêu, chia bước và quyết định nên gọi công cụ nào tiếp theo.",
+              "level": 0,
+              "plain": "1. Brain (Bộ não LLM / Reasoning Model): Đọc mục tiêu, chia bước và quyết định nên gọi công cụ nào tiếp theo."
+            },
+            {
+              "html": "<strong>2. Memory (Bộ nhớ ngắn hạn &amp; dài hạn):</strong> Nhớ ngữ cảnh trong phiên chạy hiện tại (<em>Short-term</em>) kết hợp kho tri thức/CSDL lưu trạng thái và lịch sử xử lý (<em>Long-term</em>).",
+              "level": 0,
+              "plain": "2. Memory (Bộ nhớ ngắn hạn &amp; dài hạn): Nhớ ngữ cảnh trong phiên chạy hiện tại (Short-term) kết hợp kho tri thức/CSDL lưu trạng thái và lịch sử xử lý (Long-term)."
+            },
+            {
+              "html": "<strong>3. Planning &amp; Vòng lặp ReAct (Reason → Act → Observe):</strong> Khác với chatbot trả lời 1 lượt rồi dừng, Agent chạy vòng lặp: <em>Suy nghĩ (Reason) → Gọi công cụ (Act) → Đọc kết quả trả về (Observe) → Nếu thiếu hoặc lỗi thì tự điều chỉnh và gọi tiếp</em>. Vì vậy bắt buộc đặt giới hạn <strong>Maximum Iterations</strong> (số vòng lặp tối đa) để Agent không bao giờ chạy vòng vô tận gây tốn tiền API.",
+              "level": 0,
+              "plain": "3. Planning &amp; Vòng lặp ReAct (Reason → Act → Observe): Khác với chatbot trả lời 1 lượt rồi dừng, Agent chạy vòng lặp: Suy nghĩ (Reason) → Gọi công cụ (Act) → Đọc kết quả trả về (Observe) → Nếu thiếu hoặc lỗi thì tự điều chỉnh và gọi tiếp. Vì vậy bắt buộc đặt giới hạn Maximum Iterations (số vòng lặp tối đa) để Agent không bao giờ chạy vòng vô tận gây tốn tiền API."
+            },
+            {
+              "html": "<strong>4. Tools (Đôi tay công cụ):</strong> Các hàm/API giúp AI tra cứu web, đọc bảng tính, tạo bản nháp email hoặc chạy mã Python.",
+              "level": 0,
+              "plain": "4. Tools (Đôi tay công cụ): Các hàm/API giúp AI tra cứu web, đọc bảng tính, tạo bản nháp email hoặc chạy mã Python."
+            }
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "2. Thang đo tự chủ (3 cấp độ) & 3 mô hình Multi-Agent"
+        },
+        {
           "t": "figure",
           "html": "<svg class=\"dg\" viewBox=\"0 0 720 188\" role=\"img\" aria-label=\"Phân biệt ba cấp độ tự động hóa khi kết nối AI vào phần mềm\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-auto-3-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-auto-3-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-auto-3-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-auto-3-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-auto-3-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"10\" y=\"10\" width=\"224\" height=\"46\" rx=\"8\" class=\"r-ok\"/><text x=\"122.0\" y=\"29.1\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">1. Quy tắc thuần</text><text x=\"122.0\" y=\"45.6\" font-size=\"11.0\" text-anchor=\"middle\">If–Then / Công thức</text><rect x=\"10\" y=\"64\" width=\"224\" height=\"52\" rx=\"8\" class=\"box\"/><text x=\"122.0\" y=\"86.4\" font-size=\"11.5\" text-anchor=\"middle\">Cộng tổng, đếm ngày,</text><text x=\"122.0\" y=\"101.6\" font-size=\"10.0\" text-anchor=\"middle\">lọc điều kiện cố định</text><rect x=\"10\" y=\"124\" width=\"224\" height=\"50\" rx=\"8\" class=\"box\"/><text x=\"122.0\" y=\"145.4\" font-size=\"11.5\" text-anchor=\"middle\">Chính xác 100%, tức thì</text><text x=\"122.0\" y=\"160.6\" font-size=\"10.0\" text-anchor=\"middle\">Không cần gọi AI</text><rect x=\"248\" y=\"10\" width=\"224\" height=\"46\" rx=\"8\" class=\"r-brand\"/><text x=\"360.0\" y=\"29.1\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">2. AI Automation</text><text x=\"360.0\" y=\"45.6\" font-size=\"11.0\" text-anchor=\"middle\">Workflow cố định + AI</text><rect x=\"248\" y=\"64\" width=\"224\" height=\"52\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"86.4\" font-size=\"11.5\" text-anchor=\"middle\">Nhận file/email → AI đọc</text><text x=\"360.0\" y=\"101.6\" font-size=\"10.0\" text-anchor=\"middle\">&amp; trích xuất → ghi bảng</text><rect x=\"248\" y=\"124\" width=\"224\" height=\"50\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"145.4\" font-size=\"11.5\" text-anchor=\"middle\">Ổn định, có Audit Log</text><text x=\"360.0\" y=\"160.6\" font-size=\"10.0\" text-anchor=\"middle\">Phù hợp đa số doanh nghiệp</text><rect x=\"486\" y=\"10\" width=\"224\" height=\"46\" rx=\"8\" class=\"r-acc\"/><text x=\"598.0\" y=\"29.1\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"600\">3. AI Agent</text><text x=\"598.0\" y=\"45.6\" font-size=\"11.0\" text-anchor=\"middle\">Tự chọn công cụ (MCP)</text><rect x=\"486\" y=\"64\" width=\"224\" height=\"52\" rx=\"8\" class=\"box\"/><text x=\"598.0\" y=\"86.4\" font-size=\"11.5\" text-anchor=\"middle\">Tự lập kế hoạch, tra nhiều</text><text x=\"598.0\" y=\"101.6\" font-size=\"10.0\" text-anchor=\"middle\">nguồn &amp; lặp đến khi xong</text><rect x=\"486\" y=\"124\" width=\"224\" height=\"50\" rx=\"8\" class=\"box\"/><text x=\"598.0\" y=\"145.4\" font-size=\"11.5\" text-anchor=\"middle\">Linh hoạt cao — bắt buộc</text><text x=\"598.0\" y=\"160.6\" font-size=\"10.0\" text-anchor=\"middle\">phân quyền &amp; người duyệt</text></svg>",
           "caption": "Phân biệt 3 cấp độ tự động hóa: chọn đúng công nghệ thay vì lạm dụng AI cho mọi bước",
           "plain": "Phân biệt 3 cấp độ tự động hóa: chọn đúng công nghệ thay vì lạm dụng AI cho mọi bước"
         },
         {
+          "t": "p",
+          "html": "Trong thực tế doanh nghiệp, xu hướng hiệu quả nhất hiện nay không phải 'thả 1 Agent tự do làm tất cả', mà là <strong>Hệ thống AI tổ hợp (Compound AI / Multi-Agent có kiểm soát)</strong> theo 3 mô hình phối hợp phổ biến:",
+          "plain": "Trong thực tế doanh nghiệp, xu hướng hiệu quả nhất hiện nay không phải 'thả 1 Agent tự do làm tất cả', mà là Hệ thống AI tổ hợp (Compound AI / Multi-Agent có kiểm soát) theo 3 mô hình phối hợp phổ biến:"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>Mô hình Tuần tự (Sequential):</strong> Bước 1 bóc tách → Bước 2 công thức kiểm số → Bước 3 AI tóm tắt (dễ kiểm soát nhất).",
+              "level": 0,
+              "plain": "Mô hình Tuần tự (Sequential): Bước 1 bóc tách → Bước 2 công thức kiểm số → Bước 3 AI tóm tắt (dễ kiểm soát nhất)."
+            },
+            {
+              "html": "<strong>Mô hình Phân nhánh (Router):</strong> Một AI nhẹ phân loại ý định đầu vào rồi chuyển đúng nhánh chuyên biệt (Kỹ thuật / Kế toán / Kinh doanh).",
+              "level": 0,
+              "plain": "Mô hình Phân nhánh (Router): Một AI nhẹ phân loại ý định đầu vào rồi chuyển đúng nhánh chuyên biệt (Kỹ thuật / Kế toán / Kinh doanh)."
+            },
+            {
+              "html": "<strong>Mô hình Tạo &amp; Thẩm định (Generator – Evaluator):</strong> Một AI soạn thảo/đề xuất, một AI thứ hai kiểm duyệt theo checklist độc lập; nếu chưa đạt sau 1–2 vòng sửa thì chuyển thẳng cho con người.",
+              "level": 0,
+              "plain": "Mô hình Tạo &amp; Thẩm định (Generator – Evaluator): Một AI soạn thảo/đề xuất, một AI thứ hai kiểm duyệt theo checklist độc lập; nếu chưa đạt sau 1–2 vòng sửa thì chuyển thẳng cho con người."
+            }
+          ]
+        },
+        {
           "t": "h3",
-          "text": "Giải mã 3 cơ chế kết nối cốt lõi (không cần biết lập trình)"
+          "text": "3. Giải mã API, Webhook và Giao thức MCP (M × N → M + N)"
         },
         {
           "t": "table",
@@ -41,8 +107,8 @@
                 "plain": "Cơ chế kết nối"
               },
               {
-                "html": "Giải thích trực quan",
-                "plain": "Giải thích trực quan"
+                "html": "Bản chất kỹ thuật (giải thích dễ hiểu)",
+                "plain": "Bản chất kỹ thuật (giải thích dễ hiểu)"
               },
               {
                 "html": "Minh họa ngắn",
@@ -55,12 +121,12 @@
                 "plain": "1. API &amp; JSON"
               },
               {
-                "html": "Phần mềm công ty gửi yêu cầu dạng gói dữ liệu chuẩn (JSON) kèm thẻ ra vào (<em>API Key</em>) tới AI và nhận đúng bảng/JSON trả về — tính phí theo lượng dùng thực tế rất thấp.",
-                "plain": "Phần mềm công ty gửi yêu cầu dạng gói dữ liệu chuẩn (JSON) kèm thẻ ra vào (API Key) tới AI và nhận đúng bảng/JSON trả về — tính phí theo lượng dùng thực tế rất thấp."
+                "html": "Phần mềm công ty gửi yêu cầu dạng gói dữ liệu chuẩn (JSON) kèm thẻ ra vào (<em>API Key</em>) tới AI và nhận đúng cấu trúc trả về — trả phí theo lượng token thực dùng (rất rẻ so với thuê nhân công nhập liệu).",
+                "plain": "Phần mềm công ty gửi yêu cầu dạng gói dữ liệu chuẩn (JSON) kèm thẻ ra vào (API Key) tới AI và nhận đúng cấu trúc trả về — trả phí theo lượng token thực dùng (rất rẻ so với thuê nhân công nhập liệu)."
               },
               {
-                "html": "Quy trình gửi nội dung email tới AI API → nhận lại JSON 3 trường <code>{nhom, uu_tien, tom_tat}</code> để ghi thẳng vào bảng tính.",
-                "plain": "Quy trình gửi nội dung email tới AI API → nhận lại JSON 3 trường {nhom, uu_tien, tom_tat} để ghi thẳng vào bảng tính."
+                "html": "Quy trình gửi nội dung email tới AI API → nhận lại JSON 3 trường <code>{nhom, uu_tien, tom_tat}</code> ghi thẳng vào bảng tính.",
+                "plain": "Quy trình gửi nội dung email tới AI API → nhận lại JSON 3 trường {nhom, uu_tien, tom_tat} ghi thẳng vào bảng tính."
               }
             ],
             [
@@ -69,8 +135,8 @@
                 "plain": "2. Trigger: Schedule vs Webhook"
               },
               {
-                "html": "<strong>Schedule</strong> là báo thức chạy theo lịch cố định (VD 08:00 mỗi sáng). <strong>Webhook</strong> là chuông báo tức thì vừa có sự kiện (email/form/tệp mới) là chạy ngay trong vài giây.",
-                "plain": "Schedule là báo thức chạy theo lịch cố định (VD 08:00 mỗi sáng). Webhook là chuông báo tức thì vừa có sự kiện (email/form/tệp mới) là chạy ngay trong vài giây."
+                "html": "<strong>Schedule</strong> chạy định kỳ theo lịch cố định (VD 08:00 sáng). <strong>Webhook</strong> hoạt động theo cơ chế đẩy sự kiện tức thì — vừa có email/form/tệp mới là kích hoạt ngay trong vài giây.",
+                "plain": "Schedule chạy định kỳ theo lịch cố định (VD 08:00 sáng). Webhook hoạt động theo cơ chế đẩy sự kiện tức thì — vừa có email/form/tệp mới là kích hoạt ngay trong vài giây."
               },
               {
                 "html": "<em>Schedule:</em> bản tin tổng hợp buổi sáng. <em>Webhook:</em> khách vừa gửi báo sự cố là chuyển kỹ thuật ngay.",
@@ -79,16 +145,16 @@
             ],
             [
               {
-                "html": "<strong>3. Function Calling &amp; MCP</strong>",
-                "plain": "3. Function Calling &amp; MCP"
+                "html": "<strong>3. Function Calling &amp; Giao thức MCP</strong>",
+                "plain": "3. Function Calling &amp; Giao thức MCP"
               },
               {
-                "html": "<strong>Function Calling</strong> giúp AI tự biết lúc nào cần gọi phần mềm ngoài. <strong>MCP (Model Context Protocol)</strong> là chuẩn chung như <em>'cổng USB-C của AI'</em> cắm 1 lần nối được Sheets, Drive, Mail, Lịch dưới quyền <em>Chỉ đọc</em>.",
-                "plain": "Function Calling giúp AI tự biết lúc nào cần gọi phần mềm ngoài. MCP (Model Context Protocol) là chuẩn chung như 'cổng USB-C của AI' cắm 1 lần nối được Sheets, Drive, Mail, Lịch dưới quyền Chỉ đọc."
+                "html": "Trước MCP, muốn nối 5 mô hình AI với 10 phần mềm phải viết <code>5 × 10 = 50</code> đầu nối riêng lẻ. <strong>MCP (Model Context Protocol)</strong> chuẩn hóa thành <code>5 + 10</code> qua 3 lớp (<em>MCP Host · MCP Client · MCP Server</em>) như <em>'cổng USB-C của AI'</em>, kèm phân quyền <em>Chỉ đọc (Read-only)</em> mặc định.",
+                "plain": "Trước MCP, muốn nối 5 mô hình AI với 10 phần mềm phải viết 5 × 10 = 50 đầu nối riêng lẻ. MCP (Model Context Protocol) chuẩn hóa thành 5 + 10 qua 3 lớp (MCP Host · MCP Client · MCP Server) như 'cổng USB-C của AI', kèm phân quyền Chỉ đọc (Read-only) mặc định."
               },
               {
-                "html": "Giám đốc hỏi 1 câu tổng hợp → AI tự đọc song song bảng theo dõi lẫn lịch tuần để trả lời trong vài chục giây.",
-                "plain": "Giám đốc hỏi 1 câu tổng hợp → AI tự đọc song song bảng theo dõi lẫn lịch tuần để trả lời trong vài chục giây."
+                "html": "Giám đốc hỏi 1 câu tổng hợp → AI tự gọi MCP Server đọc song song bảng theo dõi lẫn lịch tuần để trả lời trong vài chục giây.",
+                "plain": "Giám đốc hỏi 1 câu tổng hợp → AI tự gọi MCP Server đọc song song bảng theo dõi lẫn lịch tuần để trả lời trong vài chục giây."
               }
             ]
           ]

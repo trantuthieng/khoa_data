@@ -4,13 +4,13 @@
   "short": "Nghiên cứu & Dữ liệu",
   "sections": [
     {
-      "title": "A. Ba năng lực cốt lõi: Deep Research · Python Sandbox · Scenario Modeling",
+      "title": "A. Lý thuyết Deep Research, Code Execution & Phân tích dữ liệu bằng AI",
       "kind": "content",
       "blocks": [
         {
           "t": "p",
-          "html": "Khi rời khỏi văn bản để bước sang <strong>nghiên cứu và số liệu</strong>, AI tỏa sáng nhất nhờ 3 công nghệ chuyên biệt (Tầng kết nối số 3):",
-          "plain": "Khi rời khỏi văn bản để bước sang nghiên cứu và số liệu, AI tỏa sáng nhất nhờ 3 công nghệ chuyên biệt (Tầng kết nối số 3):"
+          "html": "Khi rời khỏi văn bản để bước sang <strong>nghiên cứu và số liệu</strong>, câu hỏi quan trọng nhất là: <em>vì sao một mô hình ngôn ngữ vốn yếu toán học lại có thể trở thành chuyên viên nghiên cứu và phân tích dữ liệu xuất sắc?</em> Câu trả lời nằm ở <strong>3 kiến trúc mở rộng</strong> (Tầng kết nối số 3):",
+          "plain": "Khi rời khỏi văn bản để bước sang nghiên cứu và số liệu, câu hỏi quan trọng nhất là: vì sao một mô hình ngôn ngữ vốn yếu toán học lại có thể trở thành chuyên viên nghiên cứu và phân tích dữ liệu xuất sắc? Câu trả lời nằm ở 3 kiến trúc mở rộng (Tầng kết nối số 3):"
         },
         {
           "t": "activity",
@@ -29,64 +29,114 @@
           "plain": "Bốn cấp độ phân tích dữ liệu kết hợp Deep Research và Python Sandbox"
         },
         {
+          "t": "h3",
+          "text": "1. Phân biệt LLM chay · Web Search nhanh · Deep Research"
+        },
+        {
           "t": "table",
           "rows": [
             [
               {
-                "html": "Công nghệ AI",
-                "plain": "Công nghệ AI"
+                "html": "Chế độ",
+                "plain": "Chế độ"
               },
               {
-                "html": "Cơ chế hoạt động",
-                "plain": "Cơ chế hoạt động"
+                "html": "Cơ chế bên trong",
+                "plain": "Cơ chế bên trong"
               },
               {
-                "html": "Khác gì so với chat AI thông thường?",
-                "plain": "Khác gì so với chat AI thông thường?"
+                "html": "Thời gian &amp; Độ tin cậy",
+                "plain": "Thời gian &amp; Độ tin cậy"
+              },
+              {
+                "html": "Khi nào nên dùng?",
+                "plain": "Khi nào nên dùng?"
               }
             ],
             [
               {
-                "html": "<strong>1. Deep Research</strong><br><em>(Nghiên cứu đa nguồn tự động)</em>",
-                "plain": "1. Deep Research(Nghiên cứu đa nguồn tự động)"
+                "html": "<strong>LLM chay</strong><br><em>(Không nối mạng)</em>",
+                "plain": "LLM chay(Không nối mạng)"
               },
               {
-                "html": "AI tự tách câu hỏi thành nhiều nhánh, chủ động tìm kiếm, đọc hàng chục trang web/báo cáo mới nhất và tổng hợp thành bài phân tích hoàn chỉnh.",
-                "plain": "AI tự tách câu hỏi thành nhiều nhánh, chủ động tìm kiếm, đọc hàng chục trang web/báo cáo mới nhất và tổng hợp thành bài phân tích hoàn chỉnh."
+                "html": "Chỉ gọi lại kiến thức đóng băng trong tập huấn luyện.",
+                "plain": "Chỉ gọi lại kiến thức đóng băng trong tập huấn luyện."
               },
               {
-                "html": "Không dựa vào trí nhớ cũ bị đóng băng; có danh sách nguồn gốc gắn theo từng nhận định để kiểm tra.",
-                "plain": "Không dựa vào trí nhớ cũ bị đóng băng; có danh sách nguồn gốc gắn theo từng nhận định để kiểm tra."
+                "html": "Tức thì (vài giây) · Không có thông tin sau mốc cắt.",
+                "plain": "Tức thì (vài giây) · Không có thông tin sau mốc cắt."
+              },
+              {
+                "html": "Giải thích khái niệm, khung lý thuyết, xử lý tài liệu bạn tự tải lên.",
+                "plain": "Giải thích khái niệm, khung lý thuyết, xử lý tài liệu bạn tự tải lên."
               }
             ],
             [
               {
-                "html": "<strong>2. Code Interpreter</strong><br><em>(Python Sandbox)</em>",
-                "plain": "2. Code Interpreter(Python Sandbox)"
+                "html": "<strong>Web Search nhanh</strong>",
+                "plain": "Web Search nhanh"
               },
               {
-                "html": "AI tự viết mã Python (pandas/matplotlib) và chạy thật trên file CSV/Excel trong hộp cát bảo mật, rồi đọc kết quả đã tính để nhận định.",
-                "plain": "AI tự viết mã Python (pandas/matplotlib) và chạy thật trên file CSV/Excel trong hộp cát bảo mật, rồi đọc kết quả đã tính để nhận định."
+                "html": "Tìm nhanh 3–5 trang web hàng đầu rồi tóm tắt ngắn.",
+                "plain": "Tìm nhanh 3–5 trang web hàng đầu rồi tóm tắt ngắn."
               },
               {
-                "html": "Khắc phục hoàn toàn điểm yếu cộng nhẩm của LLM: tính đúng từng đồng, phát hiện điểm bất thường và vẽ biểu đồ ngay.",
-                "plain": "Khắc phục hoàn toàn điểm yếu cộng nhẩm của LLM: tính đúng từng đồng, phát hiện điểm bất thường và vẽ biểu đồ ngay."
+                "html": "5–15 giây · Nhanh nhưng dễ bỏ sót báo cáo sâu.",
+                "plain": "5–15 giây · Nhanh nhưng dễ bỏ sót báo cáo sâu."
+              },
+              {
+                "html": "Tra nhanh một quy định, tỷ giá, tin tức sự kiện hôm nay.",
+                "plain": "Tra nhanh một quy định, tỷ giá, tin tức sự kiện hôm nay."
               }
             ],
             [
               {
-                "html": "<strong>3. Scenario Modeling</strong><br><em>(Mô phỏng kịch bản tương tác)</em>",
-                "plain": "3. Scenario Modeling(Mô phỏng kịch bản tương tác)"
+                "html": "<strong>Deep Research</strong><br><em>(Nghiên cứu tác tử)</em>",
+                "plain": "Deep Research(Nghiên cứu tác tử)"
               },
               {
-                "html": "Thay vì trả lời 'nên' hay 'không nên', AI dựng bảng tính có biến số hoặc công cụ thanh trượt tương tác (điểm hòa vốn, độ nhạy, hoàn vốn).",
-                "plain": "Thay vì trả lời 'nên' hay 'không nên', AI dựng bảng tính có biến số hoặc công cụ thanh trượt tương tác (điểm hòa vốn, độ nhạy, hoàn vốn)."
+                "html": "4 bước tự động: <em>Tách câu hỏi (Query Decomposition) → Tìm &amp; đọc lặp nhiều vòng (20–50 nguồn) → Đối chiếu chéo → Viết báo cáo có dẫn link</em>.",
+                "plain": "4 bước tự động: Tách câu hỏi (Query Decomposition) → Tìm &amp; đọc lặp nhiều vòng (20–50 nguồn) → Đối chiếu chéo → Viết báo cáo có dẫn link."
               },
               {
-                "html": "Giúp lãnh đạo tự thay đổi giả định (giá, công suất, chi phí) để thấy ngay tác động định lượng trước khi quyết định.",
-                "plain": "Giúp lãnh đạo tự thay đổi giả định (giá, công suất, chi phí) để thấy ngay tác động định lượng trước khi quyết định."
+                "html": "3–10 phút · Độ sâu cao, có nguồn gốc kiểm chứng từng ý.",
+                "plain": "3–10 phút · Độ sâu cao, có nguồn gốc kiểm chứng từng ý."
+              },
+              {
+                "html": "Khảo sát thị trường, đối thủ, khung pháp lý mới trước quyết định lớn.",
+                "plain": "Khảo sát thị trường, đối thủ, khung pháp lý mới trước quyết định lớn."
               }
             ]
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "2. Vì sao LLM yếu toán học thuần & Cơ chế Python Sandbox (Tool-Augmented Execution)"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>Điểm mù toán học của LLM:</strong> Mô hình ngôn ngữ cắt con số thành các mảnh chữ (VD <code>1.530.000</code> bị tách thành nhiều token rời) và không có bộ xử lý số học (ALU) bên trong. Do đó, cộng 30 dòng số bằng LLM chay thực chất là 'đoán chữ số có xác suất cao nhất' — rất dễ lệch.",
+              "level": 0,
+              "plain": "Điểm mù toán học của LLM: Mô hình ngôn ngữ cắt con số thành các mảnh chữ (VD 1.530.000 bị tách thành nhiều token rời) và không có bộ xử lý số học (ALU) bên trong. Do đó, cộng 30 dòng số bằng LLM chay thực chất là 'đoán chữ số có xác suất cao nhất' — rất dễ lệch."
+            },
+            {
+              "html": "<strong>Cách Python Sandbox (Code Interpreter) giải quyết triệt để:</strong> Hệ thống cấp cho AI một hộp cát chạy mã Python cô lập. AI không tự cộng nhẩm nữa mà <em>viết kịch bản Python (pandas/numpy/matplotlib) → chạy thật trên tệp CSV/Excel → nhận bảng kết quả chính xác 100% và biểu đồ thật → rồi dùng năng lực ngôn ngữ để giải thích ý nghĩa quản trị</em>.",
+              "level": 0,
+              "plain": "Cách Python Sandbox (Code Interpreter) giải quyết triệt để: Hệ thống cấp cho AI một hộp cát chạy mã Python cô lập. AI không tự cộng nhẩm nữa mà viết kịch bản Python (pandas/numpy/matplotlib) → chạy thật trên tệp CSV/Excel → nhận bảng kết quả chính xác 100% và biểu đồ thật → rồi dùng năng lực ngôn ngữ để giải thích ý nghĩa quản trị."
+            },
+            {
+              "html": "<strong>Phân tích dữ liệu phi cấu trúc (Semantic Clustering &amp; Sentiment):</strong> Với khảo sát khách hàng hay email tự do, AI mã hóa từng bình luận thành vector ý nghĩa để tự gom nhóm chủ đề (<em>Topic Modeling</em>), chấm sắc thái cảm xúc (<em>Sentiment Analysis</em>) và ghép với chỉ số định lượng — cầu nối mà bảng tính truyền thống không làm được.",
+              "level": 0,
+              "plain": "Phân tích dữ liệu phi cấu trúc (Semantic Clustering &amp; Sentiment): Với khảo sát khách hàng hay email tự do, AI mã hóa từng bình luận thành vector ý nghĩa để tự gom nhóm chủ đề (Topic Modeling), chấm sắc thái cảm xúc (Sentiment Analysis) và ghép với chỉ số định lượng — cầu nối mà bảng tính truyền thống không làm được."
+            },
+            {
+              "html": "<strong>Bẫy Tương quan vs Nhân quả (Correlation ≠ Causation):</strong> AI rất nhạy trong việc tìm hai chỉ số cùng tăng/giảm, nhưng dễ diễn giải nhầm tương quan thành nguyên nhân (VD thấy tháng 10 doanh thu giảm trùng lúc đổi nhân sự nên kết luận do nhân sự, trong khi thực tế do miễn tiền thuê fit-out). Lãnh đạo luôn yêu cầu AI nêu <em>giả thuyết cần xác minh</em> thay vì kết luận nguyên nhân chắc chắn.",
+              "level": 0,
+              "plain": "Bẫy Tương quan vs Nhân quả (Correlation ≠ Causation): AI rất nhạy trong việc tìm hai chỉ số cùng tăng/giảm, nhưng dễ diễn giải nhầm tương quan thành nguyên nhân (VD thấy tháng 10 doanh thu giảm trùng lúc đổi nhân sự nên kết luận do nhân sự, trong khi thực tế do miễn tiền thuê fit-out). Lãnh đạo luôn yêu cầu AI nêu giả thuyết cần xác minh thay vì kết luận nguyên nhân chắc chắn."
+            }
           ]
         },
         {

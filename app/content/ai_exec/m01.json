@@ -4,74 +4,194 @@
   "short": "Bản chất & Điều khiển AI",
   "sections": [
     {
-      "title": "A. Hệ sinh thái AI & Bên trong AI hoạt động ra sao?",
+      "title": "A. Hệ sinh thái AI & Giải phẫu bên trong AI hoạt động ra sao?",
       "kind": "content",
       "blocks": [
         {
           "t": "p",
-          "html": "Trước khi xem AI làm được gì, Giám đốc cần có bản đồ rõ ràng về <strong>3 thế hệ AI</strong> và <strong>4 nền tảng AI phổ biến</strong> hiện nay để không bị rối giữa hàng trăm tên công cụ mới mỗi tuần:",
-          "plain": "Trước khi xem AI làm được gì, Giám đốc cần có bản đồ rõ ràng về 3 thế hệ AI và 4 nền tảng AI phổ biến hiện nay để không bị rối giữa hàng trăm tên công cụ mới mỗi tuần:"
+          "html": "Để không bị cuốn theo hàng trăm tên công cụ AI mới ra mắt mỗi tháng, Giám đốc cần nắm <strong>bản đồ tiến hóa 4 thế hệ AI</strong> — mọi sản phẩm trên thị trường hôm nay đều nằm trên trục tiến hóa này:",
+          "plain": "Để không bị cuốn theo hàng trăm tên công cụ AI mới ra mắt mỗi tháng, Giám đốc cần nắm bản đồ tiến hóa 4 thế hệ AI — mọi sản phẩm trên thị trường hôm nay đều nằm trên trục tiến hóa này:"
         },
         {
           "t": "table",
           "rows": [
             [
               {
-                "html": "Thế hệ / Nhóm AI",
-                "plain": "Thế hệ / Nhóm AI"
+                "html": "Thế hệ AI",
+                "plain": "Thế hệ AI"
               },
               {
-                "html": "Bản chất",
-                "plain": "Bản chất"
+                "html": "Nguyên lý hoạt động",
+                "plain": "Nguyên lý hoạt động"
               },
               {
-                "html": "Ví dụ dễ thấy",
-                "plain": "Ví dụ dễ thấy"
+                "html": "Làm tốt nhất việc gì?",
+                "plain": "Làm tốt nhất việc gì?"
+              },
+              {
+                "html": "Giới hạn cốt lõi",
+                "plain": "Giới hạn cốt lõi"
               }
             ],
             [
               {
-                "html": "<strong>AI truyền thống</strong> (Predictive / ML)",
-                "plain": "AI truyền thống (Predictive / ML)"
+                "html": "<strong>1. AI Luật cứng</strong><br><em>(Rule-based)</em>",
+                "plain": "1. AI Luật cứng(Rule-based)"
               },
               {
-                "html": "Học từ dữ liệu lịch sử để dự báo một chỉ số hoặc nhận diện một mẫu cố định",
-                "plain": "Học từ dữ liệu lịch sử để dự báo một chỉ số hoặc nhận diện một mẫu cố định"
+                "html": "Con người viết sẵn từng điều kiện <code>If–Then</code> cố định.",
+                "plain": "Con người viết sẵn từng điều kiện If–Then cố định."
               },
               {
-                "html": "Chấm điểm tín dụng, nhận diện biển số xe vào hầm, lọc thư rác",
-                "plain": "Chấm điểm tín dụng, nhận diện biển số xe vào hầm, lọc thư rác"
+                "html": "Tính thuế, đếm ngày quá hạn, kiểm tra công thức chuẩn xác 100%.",
+                "plain": "Tính thuế, đếm ngày quá hạn, kiểm tra công thức chuẩn xác 100%."
+              },
+              {
+                "html": "Cứng nhắc — không hiểu ngôn ngữ tự do hay tình huống ngoài luật.",
+                "plain": "Cứng nhắc — không hiểu ngôn ngữ tự do hay tình huống ngoài luật."
               }
             ],
             [
               {
-                "html": "<strong>AI tạo sinh</strong> (Generative AI – LLM &amp; Multimodal)",
-                "plain": "AI tạo sinh (Generative AI – LLM &amp; Multimodal)"
+                "html": "<strong>2. Học máy cổ điển</strong><br><em>(Machine Learning)</em>",
+                "plain": "2. Học máy cổ điển(Machine Learning)"
               },
               {
-                "html": "Hiểu ngữ cảnh và <em>tạo ra nội dung mới</em> (chữ, bảng, mã nguồn, ảnh, âm thanh)",
-                "plain": "Hiểu ngữ cảnh và tạo ra nội dung mới (chữ, bảng, mã nguồn, ảnh, âm thanh)"
+                "html": "Học mẫu thống kê từ dữ liệu bảng lịch sử để dự báo 1 con số/nhãn.",
+                "plain": "Học mẫu thống kê từ dữ liệu bảng lịch sử để dự báo 1 con số/nhãn."
               },
               {
-                "html": "ChatGPT, Claude, Gemini, Copilot — đọc hợp đồng, soạn văn bản, viết mã, phân tích dữ liệu",
-                "plain": "ChatGPT, Claude, Gemini, Copilot — đọc hợp đồng, soạn văn bản, viết mã, phân tích dữ liệu"
+                "html": "Chấm điểm tín dụng, dự báo nhu cầu, lọc thư rác, nhận diện biển số xe.",
+                "plain": "Chấm điểm tín dụng, dự báo nhu cầu, lọc thư rác, nhận diện biển số xe."
+              },
+              {
+                "html": "Hẹp theo từng bài toán; không tự hiểu văn bản dài hay đối thoại linh hoạt.",
+                "plain": "Hẹp theo từng bài toán; không tự hiểu văn bản dài hay đối thoại linh hoạt."
               }
             ],
             [
               {
-                "html": "<strong>AI tác tử</strong> (Agentic AI)",
-                "plain": "AI tác tử (Agentic AI)"
+                "html": "<strong>3. AI Tạo sinh</strong><br><em>(Deep Learning · Transformer · LLM)</em>",
+                "plain": "3. AI Tạo sinh(Deep Learning · Transformer · LLM)"
               },
               {
-                "html": "Kết hợp LLM với <em>công cụ bên ngoài</em> để tự lập kế hoạch, tra cứu và thực thi nhiều bước",
-                "plain": "Kết hợp LLM với công cụ bên ngoài để tự lập kế hoạch, tra cứu và thực thi nhiều bước"
+                "html": "Mạng nơ-ron sâu với cơ chế <em>Self-Attention</em> hiểu toàn văn cảnh và tạo nội dung mới (chữ, bảng, mã, ảnh).",
+                "plain": "Mạng nơ-ron sâu với cơ chế Self-Attention hiểu toàn văn cảnh và tạo nội dung mới (chữ, bảng, mã, ảnh)."
               },
               {
-                "html": "AI tự nghiên cứu đa nguồn (Deep Research), Agent nối MCP đọc Sheets/Drive, Coding Agent",
-                "plain": "AI tự nghiên cứu đa nguồn (Deep Research), Agent nối MCP đọc Sheets/Drive, Coding Agent"
+                "html": "Đọc tài liệu, soạn thảo, dịch thuật, bóc tách, phân tích dữ liệu, sinh mã phần mềm.",
+                "plain": "Đọc tài liệu, soạn thảo, dịch thuật, bóc tách, phân tích dữ liệu, sinh mã phần mềm."
+              },
+              {
+                "html": "Kiến thức đóng băng, có thể sinh ảo giác, không tự tác động phần mềm ngoài.",
+                "plain": "Kiến thức đóng băng, có thể sinh ảo giác, không tự tác động phần mềm ngoài."
+              }
+            ],
+            [
+              {
+                "html": "<strong>4. AI Tác tử</strong><br><em>(Agentic AI)</em>",
+                "plain": "4. AI Tác tử(Agentic AI)"
+              },
+              {
+                "html": "Gắn LLM suy luận với bộ nhớ, vòng lặp lập kế hoạch và <em>công cụ bên ngoài</em> (Web, API, MCP).",
+                "plain": "Gắn LLM suy luận với bộ nhớ, vòng lặp lập kế hoạch và công cụ bên ngoài (Web, API, MCP)."
+              },
+              {
+                "html": "Tự nghiên cứu đa nguồn (Deep Research), tra cứu đa phần mềm, lập trình đa tệp.",
+                "plain": "Tự nghiên cứu đa nguồn (Deep Research), tra cứu đa phần mềm, lập trình đa tệp."
+              },
+              {
+                "html": "Cần rào chắn quyền hạn, kiểm soát chi phí vòng lặp và chốt người duyệt.",
+                "plain": "Cần rào chắn quyền hạn, kiểm soát chi phí vòng lặp và chốt người duyệt."
               }
             ]
           ]
+        },
+        {
+          "t": "h3",
+          "text": "1. Ba giai đoạn huấn luyện tạo nên một LLM (và vì sao Reasoning Model thông minh hơn)"
+        },
+        {
+          "t": "p",
+          "html": "Một mô hình như ChatGPT, Claude hay Gemini không được lập trình bằng hàng triệu dòng <code>if-else</code>. Nó đi qua <strong>3 giai đoạn huấn luyện</strong> hoàn toàn khác nhau:",
+          "plain": "Một mô hình như ChatGPT, Claude hay Gemini không được lập trình bằng hàng triệu dòng if-else. Nó đi qua 3 giai đoạn huấn luyện hoàn toàn khác nhau:"
+        },
+        {
+          "t": "figure",
+          "html": "<svg class=\"dg\" viewBox=\"0 0 720 186\" role=\"img\" aria-label=\"Ba giai đoạn huấn luyện tạo nên một mô hình AI tạo sinh (Pre-training → SFT → RLHF &amp; Reasoning)\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-llm-train-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-llm-train-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-llm-train-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-llm-train-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-llm-train-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><polygon points=\"10,16 226,16 242,73.0 226,130 10,130\" class=\"box\"/><text x=\"118.0\" y=\"54.6\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">1. Pre-training</text><text x=\"118.0\" y=\"69.5\" font-size=\"11.5\" text-anchor=\"middle\">Đọc hàng nghìn tỷ</text><text x=\"118.0\" y=\"84.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">token web &amp; sách</text><text x=\"118.0\" y=\"99.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">→ Nắm ngôn ngữ</text><polygon points=\"246,16 462,16 478,73.0 462,130 246,130 262,73.0\" class=\"r-brand\"/><text x=\"362.0\" y=\"54.6\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">2. SFT (Tinh chỉnh)</text><text x=\"362.0\" y=\"69.5\" font-size=\"11.5\" text-anchor=\"middle\">Học cặp hỏi–đáp</text><text x=\"362.0\" y=\"84.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">của chuyên gia</text><text x=\"362.0\" y=\"99.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">→ Biết làm trợ lý</text><polygon points=\"482,16 698,16 714,73.0 698,130 482,130 498,73.0\" class=\"r-ok\"/><text x=\"598.0\" y=\"54.6\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">3. RLHF &amp; Reasoning</text><text x=\"598.0\" y=\"69.5\" font-size=\"11.5\" text-anchor=\"middle\">Học phản hồi người</text><text x=\"598.0\" y=\"84.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">&amp; tự lập luận nháp</text><text x=\"598.0\" y=\"99.5\" font-size=\"10.5\" text-anchor=\"middle\" class=\"f-mut\">→ An toàn, sâu hơn</text><rect x=\"10\" y=\"144\" width=\"700\" height=\"32\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"163.8\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"600\">Kiến thức của 3 giai đoạn trên đóng băng tại mốc huấn luyện — dữ liệu riêng của công ty chỉ đi vào qua Prompt, RAG hoặc Tool</text></svg>",
+          "caption": "Vòng đời 3 giai đoạn tạo nên trí thông minh của một mô hình ngôn ngữ lớn hiện đại",
+          "plain": "Vòng đời 3 giai đoạn tạo nên trí thông minh của một mô hình ngôn ngữ lớn hiện đại"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>Giai đoạn 1 – Pre-training (Tiền huấn luyện):</strong> Mô hình đọc hàng nghìn tỷ mảnh chữ từ sách, báo, mã nguồn, tài liệu khoa học để dự đoán từ tiếp theo. Kết quả là một <em>Base Model</em> biết rất nhiều nhưng chỉ biết viết nối tiếp văn bản chứ chưa biết cách trả lời câu hỏi.",
+              "level": 0,
+              "plain": "Giai đoạn 1 – Pre-training (Tiền huấn luyện): Mô hình đọc hàng nghìn tỷ mảnh chữ từ sách, báo, mã nguồn, tài liệu khoa học để dự đoán từ tiếp theo. Kết quả là một Base Model biết rất nhiều nhưng chỉ biết viết nối tiếp văn bản chứ chưa biết cách trả lời câu hỏi."
+            },
+            {
+              "html": "<strong>Giai đoạn 2 – SFT (Tinh chỉnh có giám sát):</strong> Con người đưa hàng trăm nghìn cặp hỏi–đáp chuẩn mực để dạy mô hình cách tóm tắt, lập bảng, phân tích và tuân theo chỉ dẫn.",
+              "level": 0,
+              "plain": "Giai đoạn 2 – SFT (Tinh chỉnh có giám sát): Con người đưa hàng trăm nghìn cặp hỏi–đáp chuẩn mực để dạy mô hình cách tóm tắt, lập bảng, phân tích và tuân theo chỉ dẫn."
+            },
+            {
+              "html": "<strong>Giai đoạn 3 – RLHF &amp; Reasoning Post-training:</strong> Mô hình học từ phản hồi chấm điểm (đâu là câu trả lời hữu ích, trung thực, an toàn). Đặc biệt ở dòng <strong>Reasoning Model</strong> (o3, Claude Thinking, Gemini Thinking), AI được huấn luyện học tăng cường để <em>tự suy luận nháp nhiều bước trước khi trả lời</em> — gọi là <strong>Test-time Compute</strong> (dùng thêm thời gian suy nghĩ lúc trả lời để giảm mạnh lỗi logic).",
+              "level": 0,
+              "plain": "Giai đoạn 3 – RLHF &amp; Reasoning Post-training: Mô hình học từ phản hồi chấm điểm (đâu là câu trả lời hữu ích, trung thực, an toàn). Đặc biệt ở dòng Reasoning Model (o3, Claude Thinking, Gemini Thinking), AI được huấn luyện học tăng cường để tự suy luận nháp nhiều bước trước khi trả lời — gọi là Test-time Compute (dùng thêm thời gian suy nghĩ lúc trả lời để giảm mạnh lỗi logic)."
+            }
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "2. Sáu cơ chế vận hành giải thích toàn bộ hành vi của AI"
+        },
+        {
+          "t": "figure",
+          "html": "<svg class=\"dg\" viewBox=\"0 0 720 224\" role=\"img\" aria-label=\"Cơ chế hoạt động cốt lõi của AI tạo sinh (LLM)\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-llm-core-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-llm-core-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-llm-core-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-llm-core-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-llm-core-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"10\" y=\"14\" width=\"196\" height=\"62\" rx=\"8\" class=\"box\"/><text x=\"108.0\" y=\"33.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">1. Kiến thức huấn luyện</text><text x=\"108.0\" y=\"49.2\" font-size=\"10.5\" text-anchor=\"middle\">(Pre-training)</text><text x=\"108.0\" y=\"65.0\" font-size=\"10.5\" text-anchor=\"middle\">Đóng băng đến mốc cắt</text><rect x=\"10\" y=\"96\" width=\"196\" height=\"68\" rx=\"8\" class=\"r-brand\"/><text x=\"108.0\" y=\"118.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">2. Cửa sổ ngữ cảnh</text><text x=\"108.0\" y=\"134.2\" font-size=\"10.5\" text-anchor=\"middle\">(Context Window)</text><text x=\"108.0\" y=\"150.0\" font-size=\"10.5\" text-anchor=\"middle\">Tài liệu + Câu lệnh hiện tại</text><line x1=\"206\" y1=\"45\" x2=\"260\" y2=\"82\" class=\"l-mut\" marker-end=\"url(#ex-llm-core-mut)\"/><line x1=\"206\" y1=\"130\" x2=\"260\" y2=\"102\" class=\"l-brand\" marker-end=\"url(#ex-llm-core-brand)\"/><rect x=\"264\" y=\"48\" width=\"198\" height=\"92\" rx=\"8\" class=\"r-acc\"/><text x=\"363.0\" y=\"74.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">3. Bộ dự đoán Token</text><text x=\"363.0\" y=\"90.3\" font-size=\"10.5\" text-anchor=\"middle\">Tính xác suất mảnh chữ tiếp</text><text x=\"363.0\" y=\"106.1\" font-size=\"10.5\" text-anchor=\"middle\">Temperature 0,1 = ổn định</text><text x=\"363.0\" y=\"122.0\" font-size=\"10.5\" text-anchor=\"middle\">Temperature 0,8 = sáng tạo</text><line x1=\"462\" y1=\"94\" x2=\"514\" y2=\"94\" class=\"l-brand\" marker-end=\"url(#ex-llm-core-brand)\"/><text x=\"488.0\" y=\"86.0\" font-size=\"12\" text-anchor=\"middle\" class=\"f-mut\">Từng token</text><rect x=\"518\" y=\"36\" width=\"192\" height=\"52\" rx=\"8\" class=\"r-ok\"/><text x=\"614.0\" y=\"58.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Có đủ ngữ cảnh</text><text x=\"614.0\" y=\"74.1\" font-size=\"10.5\" text-anchor=\"middle\">Trả lời sát &amp; có nguồn</text><rect x=\"518\" y=\"104\" width=\"192\" height=\"52\" rx=\"8\" class=\"r-bad\"/><text x=\"614.0\" y=\"126.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Thiếu ngữ cảnh riêng</text><text x=\"614.0\" y=\"142.1\" font-size=\"10.5\" text-anchor=\"middle\">Dễ đoán bừa (Ảo giác)</text><rect x=\"10\" y=\"180\" width=\"700\" height=\"32\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"200.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Hiệu ứng 'Lost in the Middle': nhồi hồ sơ dài cả trăm trang vào 1 ô chat, AI dễ sót chi tiết nằm ở giữa</text></svg>",
+          "caption": "Cơ chế vận hành cốt lõi: Pre-training + Context Window + Temperature → Dự đoán từng token",
+          "plain": "Cơ chế vận hành cốt lõi: Pre-training + Context Window + Temperature → Dự đoán từng token"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>1. Tokenization &amp; Cấu trúc chi phí Input vs Output:</strong> AI không đọc từng từ nguyên vẹn mà cắt thành mảnh <em>token</em>. Tiếng Anh trung bình ~0,75 từ/token, nhưng tiếng Việt có dấu thường tốn ~1,5–2 token/từ (1 trang A4 tiếng Việt ≈ 700–1.000 token). Đáng chú ý: <em>Output token</em> (phần AI viết ra) thường chậm hơn và đắt gấp 3–5 lần <em>Input token</em> (phần bạn gửi vào) vì AI phải tính toán tuần tự từng token một.",
+              "level": 0,
+              "plain": "1. Tokenization &amp; Cấu trúc chi phí Input vs Output: AI không đọc từng từ nguyên vẹn mà cắt thành mảnh token. Tiếng Anh trung bình ~0,75 từ/token, nhưng tiếng Việt có dấu thường tốn ~1,5–2 token/từ (1 trang A4 tiếng Việt ≈ 700–1.000 token). Đáng chú ý: Output token (phần AI viết ra) thường chậm hơn và đắt gấp 3–5 lần Input token (phần bạn gửi vào) vì AI phải tính toán tuần tự từng token một."
+            },
+            {
+              "html": "<strong>2. Cơ chế Self-Attention (Chú ý toàn văn cảnh):</strong> Nhờ kiến trúc <em>Transformer</em>, AI tính trọng số liên hệ giữa mọi từ trong đoạn cùng lúc — giúp hiểu rõ ẩn ý, ngữ khí và phân biệt từ đa nghĩa (VD <em>'đồng'</em> trong <em>'hợp đồng'</em> vs <em>'triệu đồng'</em>).",
+              "level": 0,
+              "plain": "2. Cơ chế Self-Attention (Chú ý toàn văn cảnh): Nhờ kiến trúc Transformer, AI tính trọng số liên hệ giữa mọi từ trong đoạn cùng lúc — giúp hiểu rõ ẩn ý, ngữ khí và phân biệt từ đa nghĩa (VD 'đồng' trong 'hợp đồng' vs 'triệu đồng')."
+            },
+            {
+              "html": "<strong>3. Context Window, <em>Context Rot</em> &amp; <em>Lost in the Middle</em>:</strong> Dù cửa sổ ngữ cảnh ngày nay lên tới 128K–1 triệu token, chất lượng suy luận vẫn suy giảm dần khi nhồi quá nhiều thông tin nhiễu (<em>Context Rot</em>) và dễ sót chi tiết kẹp ở phần giữa văn bản dài. Hết phiên trò chuyện, bộ nhớ này xóa sạch trừ khi có cơ chế nhớ riêng.",
+              "level": 0,
+              "plain": "3. Context Window, Context Rot &amp; Lost in the Middle: Dù cửa sổ ngữ cảnh ngày nay lên tới 128K–1 triệu token, chất lượng suy luận vẫn suy giảm dần khi nhồi quá nhiều thông tin nhiễu (Context Rot) và dễ sót chi tiết kẹp ở phần giữa văn bản dài. Hết phiên trò chuyện, bộ nhớ này xóa sạch trừ khi có cơ chế nhớ riêng."
+            },
+            {
+              "html": "<strong>4. Temperature &amp; Top-p (Kiểm soát độ ngẫu nhiên):</strong> Tại mỗi bước, AI gán xác suất cho hàng chục nghìn token ứng viên. <em>Temperature thấp</em> (<code>0,0–0,1</code>) luôn chọn ứng viên xác suất cao nhất → kết quả lặp lại ổn định (chuẩn cho bóc tách, phân loại, soát lỗi). <em>Temperature cao</em> (<code>0,7–0,9</code>) mở rộng xác suất cho các từ ít phổ biến hơn → văn phong linh hoạt, giàu ý tưởng hơn.",
+              "level": 0,
+              "plain": "4. Temperature &amp; Top-p (Kiểm soát độ ngẫu nhiên): Tại mỗi bước, AI gán xác suất cho hàng chục nghìn token ứng viên. Temperature thấp (0,0–0,1) luôn chọn ứng viên xác suất cao nhất → kết quả lặp lại ổn định (chuẩn cho bóc tách, phân loại, soát lỗi). Temperature cao (0,7–0,9) mở rộng xác suất cho các từ ít phổ biến hơn → văn phong linh hoạt, giàu ý tưởng hơn."
+            },
+            {
+              "html": "<strong>5. Ba nguyên nhân gốc của Ảo giác (Hallucination):</strong> (a) <em>Thiếu dữ kiện</em> nhưng mô hình được huấn luyện luôn phải trả lời trôi chảy thay vì nói không biết; (b) <em>Nhầm lẫn thực thể</em> (trộn thông tin giữa hai văn bản/sự kiện na ná nhau); (c) <em>Sycophancy (Hiệu ứng chiều lòng)</em> — nếu người hỏi đặt câu hỏi dẫn dắt sai, AI có xu hướng hùa theo để làm vừa lòng người dùng!",
+              "level": 0,
+              "plain": "5. Ba nguyên nhân gốc của Ảo giác (Hallucination): (a) Thiếu dữ kiện nhưng mô hình được huấn luyện luôn phải trả lời trôi chảy thay vì nói không biết; (b) Nhầm lẫn thực thể (trộn thông tin giữa hai văn bản/sự kiện na ná nhau); (c) Sycophancy (Hiệu ứng chiều lòng) — nếu người hỏi đặt câu hỏi dẫn dắt sai, AI có xu hướng hùa theo để làm vừa lòng người dùng!"
+            },
+            {
+              "html": "<strong>6. Fast Model vs Reasoning Model:</strong> Mô hình nhanh tối ưu tốc độ và chi phí cho tác vụ hàng loạt, rõ ràng (phân loại, dịch, trích xuất); mô hình suy luận sâu tối ưu cho bài toán nhiều điều kiện ràng buộc, đối chiếu mâu thuẫn và ra quyết định phức tạp.",
+              "level": 0,
+              "plain": "6. Fast Model vs Reasoning Model: Mô hình nhanh tối ưu tốc độ và chi phí cho tác vụ hàng loạt, rõ ràng (phân loại, dịch, trích xuất); mô hình suy luận sâu tối ưu cho bài toán nhiều điều kiện ràng buộc, đối chiếu mâu thuẫn và ra quyết định phức tạp."
+            }
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "3. So sánh nhanh 4 hệ sinh thái AI phổ biến hiện nay"
         },
         {
           "t": "table",
@@ -146,43 +266,6 @@
                 "plain": "Tối ưu nếu doanh nghiệp chuẩn hóa hạ tầng Microsoft 365"
               }
             ]
-          ]
-        },
-        {
-          "t": "figure",
-          "html": "<svg class=\"dg\" viewBox=\"0 0 720 224\" role=\"img\" aria-label=\"Cơ chế hoạt động cốt lõi của AI tạo sinh (LLM)\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-llm-core-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-llm-core-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-llm-core-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-llm-core-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-llm-core-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"10\" y=\"14\" width=\"196\" height=\"62\" rx=\"8\" class=\"box\"/><text x=\"108.0\" y=\"33.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">1. Kiến thức huấn luyện</text><text x=\"108.0\" y=\"49.2\" font-size=\"10.5\" text-anchor=\"middle\">(Pre-training)</text><text x=\"108.0\" y=\"65.0\" font-size=\"10.5\" text-anchor=\"middle\">Đóng băng đến mốc cắt</text><rect x=\"10\" y=\"96\" width=\"196\" height=\"68\" rx=\"8\" class=\"r-brand\"/><text x=\"108.0\" y=\"118.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">2. Cửa sổ ngữ cảnh</text><text x=\"108.0\" y=\"134.2\" font-size=\"10.5\" text-anchor=\"middle\">(Context Window)</text><text x=\"108.0\" y=\"150.0\" font-size=\"10.5\" text-anchor=\"middle\">Tài liệu + Câu lệnh hiện tại</text><line x1=\"206\" y1=\"45\" x2=\"260\" y2=\"82\" class=\"l-mut\" marker-end=\"url(#ex-llm-core-mut)\"/><line x1=\"206\" y1=\"130\" x2=\"260\" y2=\"102\" class=\"l-brand\" marker-end=\"url(#ex-llm-core-brand)\"/><rect x=\"264\" y=\"48\" width=\"198\" height=\"92\" rx=\"8\" class=\"r-acc\"/><text x=\"363.0\" y=\"74.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">3. Bộ dự đoán Token</text><text x=\"363.0\" y=\"90.3\" font-size=\"10.5\" text-anchor=\"middle\">Tính xác suất mảnh chữ tiếp</text><text x=\"363.0\" y=\"106.1\" font-size=\"10.5\" text-anchor=\"middle\">Temperature 0,1 = ổn định</text><text x=\"363.0\" y=\"122.0\" font-size=\"10.5\" text-anchor=\"middle\">Temperature 0,8 = sáng tạo</text><line x1=\"462\" y1=\"94\" x2=\"514\" y2=\"94\" class=\"l-brand\" marker-end=\"url(#ex-llm-core-brand)\"/><text x=\"488.0\" y=\"86.0\" font-size=\"12\" text-anchor=\"middle\" class=\"f-mut\">Từng token</text><rect x=\"518\" y=\"36\" width=\"192\" height=\"52\" rx=\"8\" class=\"r-ok\"/><text x=\"614.0\" y=\"58.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Có đủ ngữ cảnh</text><text x=\"614.0\" y=\"74.1\" font-size=\"10.5\" text-anchor=\"middle\">Trả lời sát &amp; có nguồn</text><rect x=\"518\" y=\"104\" width=\"192\" height=\"52\" rx=\"8\" class=\"r-bad\"/><text x=\"614.0\" y=\"126.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">Thiếu ngữ cảnh riêng</text><text x=\"614.0\" y=\"142.1\" font-size=\"10.5\" text-anchor=\"middle\">Dễ đoán bừa (Ảo giác)</text><rect x=\"10\" y=\"180\" width=\"700\" height=\"32\" rx=\"8\" class=\"box\"/><text x=\"360.0\" y=\"200.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Hiệu ứng 'Lost in the Middle': nhồi hồ sơ dài cả trăm trang vào 1 ô chat, AI dễ sót chi tiết nằm ở giữa</text></svg>",
-          "caption": "5 cơ chế cốt lõi bên trong AI tạo sinh: Token, Pre-training, Context Window, Temperature và Multimodal/Reasoning",
-          "plain": "5 cơ chế cốt lõi bên trong AI tạo sinh: Token, Pre-training, Context Window, Temperature và Multimodal/Reasoning"
-        },
-        {
-          "t": "list",
-          "ordered": false,
-          "items": [
-            {
-              "html": "<strong>1. Token &amp; Dự đoán chữ tiếp theo:</strong> AI không có 'bộ tính toán chính xác' như Excel mà ghép từng mảnh chữ theo xác suất — đó là lý do nó viết rất hay nhưng dễ cộng sai hoặc bịa số khi thiếu dữ kiện.",
-              "level": 0,
-              "plain": "1. Token &amp; Dự đoán chữ tiếp theo: AI không có 'bộ tính toán chính xác' như Excel mà ghép từng mảnh chữ theo xác suất — đó là lý do nó viết rất hay nhưng dễ cộng sai hoặc bịa số khi thiếu dữ kiện."
-            },
-            {
-              "html": "<strong>2. Pre-training vs RLHF:</strong> Kiến thức nền bị đóng băng tại mốc huấn luyện; AI mù hoàn toàn trước dữ liệu riêng của công ty bạn nếu chưa được cung cấp.",
-              "level": 0,
-              "plain": "2. Pre-training vs RLHF: Kiến thức nền bị đóng băng tại mốc huấn luyện; AI mù hoàn toàn trước dữ liệu riêng của công ty bạn nếu chưa được cung cấp."
-            },
-            {
-              "html": "<strong>3. Context Window &amp; <em>Lost in the Middle</em>:</strong> Bộ nhớ ngắn hạn của mỗi phiên chat; hết phiên là quên, và nếu nhồi quá dài sẽ dễ bỏ sót phần giữa.",
-              "level": 0,
-              "plain": "3. Context Window &amp; Lost in the Middle: Bộ nhớ ngắn hạn của mỗi phiên chat; hết phiên là quên, và nếu nhồi quá dài sẽ dễ bỏ sót phần giữa."
-            },
-            {
-              "html": "<strong>4. Temperature:</strong> Mức thấp (<code>0,0–0,1</code>) để ổn định, bám sát dữ liệu; mức cao (<code>0,7–0,9</code>) để sáng tạo, đa dạng phương án.",
-              "level": 0,
-              "plain": "4. Temperature: Mức thấp (0,0–0,1) để ổn định, bám sát dữ liệu; mức cao (0,7–0,9) để sáng tạo, đa dạng phương án."
-            },
-            {
-              "html": "<strong>5. Fast Model vs Reasoning Model:</strong> Mô hình nhanh để phân loại, xử lý hàng loạt; mô hình suy luận sâu để giải bài toán nhiều ràng buộc và kiểm tra mâu thuẫn.",
-              "level": 0,
-              "plain": "5. Fast Model vs Reasoning Model: Mô hình nhanh để phân loại, xử lý hàng loạt; mô hình suy luận sâu để giải bài toán nhiều ràng buộc và kiểm tra mâu thuẫn."
-            }
           ]
         },
         {
@@ -401,13 +484,13 @@
       "id": "s0"
     },
     {
-      "title": "B. Cách điều khiển AI (Hệ phân cấp 3 tầng & 4 kỹ thuật cốt lõi)",
+      "title": "B. Cách điều khiển AI: Từ Prompt Engineering đến Context Engineering",
       "kind": "content",
       "blocks": [
         {
           "t": "p",
-          "html": "Nhiều lãnh đạo thử AI một lần rồi thấy kết quả chung chung không phải vì AI kém, mà vì đang hỏi AI như gõ từ khóa lên Google. AI tạo sinh hoạt động hiệu quả nhất khi được <strong>giao việc rõ ràng</strong> theo hệ phân cấp và 4 kỹ thuật điều khiển:",
-          "plain": "Nhiều lãnh đạo thử AI một lần rồi thấy kết quả chung chung không phải vì AI kém, mà vì đang hỏi AI như gõ từ khóa lên Google. AI tạo sinh hoạt động hiệu quả nhất khi được giao việc rõ ràng theo hệ phân cấp và 4 kỹ thuật điều khiển:"
+          "html": "Nhiều lãnh đạo thử AI một lần rồi thấy kết quả chung chung không phải vì AI kém, mà vì đang hỏi AI như gõ từ khóa tìm kiếm. Trong kỷ nguyên AI mới, kỹ năng cốt lõi đã nâng từ viết câu lệnh đơn lẻ (<em>Prompt Engineering</em>) lên <strong>Thiết kế ngữ cảnh (Context Engineering)</strong> — tức là quyết định chính xác <em>những thông tin, luật nền, ví dụ mẫu và giới hạn nào</em> được đặt vào cửa sổ ngữ cảnh của AI.",
+          "plain": "Nhiều lãnh đạo thử AI một lần rồi thấy kết quả chung chung không phải vì AI kém, mà vì đang hỏi AI như gõ từ khóa tìm kiếm. Trong kỷ nguyên AI mới, kỹ năng cốt lõi đã nâng từ viết câu lệnh đơn lẻ (Prompt Engineering) lên Thiết kế ngữ cảnh (Context Engineering) — tức là quyết định chính xác những thông tin, luật nền, ví dụ mẫu và giới hạn nào được đặt vào cửa sổ ngữ cảnh của AI."
         },
         {
           "t": "figure",
@@ -424,8 +507,8 @@
                 "plain": "Kỹ thuật điều khiển"
               },
               {
-                "html": "Cách hoạt động",
-                "plain": "Cách hoạt động"
+                "html": "Bản chất cơ chế bên trong",
+                "plain": "Bản chất cơ chế bên trong"
               },
               {
                 "html": "Ví dụ ngắn AI làm được gì",
@@ -438,8 +521,8 @@
                 "plain": "1. Few-shot (Cho ví dụ mẫu)"
               },
               {
-                "html": "Đưa 2–3 cặp đầu vào → đầu ra mẫu thay vì mô tả dài dòng.",
-                "plain": "Đưa 2–3 cặp đầu vào → đầu ra mẫu thay vì mô tả dài dòng."
+                "html": "Đưa 2–3 cặp đầu vào → đầu ra mẫu giúp dịch chuyển tức thì phân phối xác suất token về đúng mẫu bạn muốn (<em>In-context Learning</em>).",
+                "plain": "Đưa 2–3 cặp đầu vào → đầu ra mẫu giúp dịch chuyển tức thì phân phối xác suất token về đúng mẫu bạn muốn (In-context Learning)."
               },
               {
                 "html": "Cho 3 mẫu phân loại tin nhắn (Kỹ thuật / Kế toán / Kinh doanh) → AI gắn nhãn hàng loạt tin nhắn mới đúng chuẩn.",
@@ -452,8 +535,8 @@
                 "plain": "2. Chain-of-Thought (Suy luận từng bước)"
               },
               {
-                "html": "Yêu cầu AI tách bước trung gian trước khi kết luận.",
-                "plain": "Yêu cầu AI tách bước trung gian trước khi kết luận."
+                "html": "Buộc AI sinh ra các bước trung gian trên ngữ cảnh trước khi kết luận — vì mỗi bước trung gian vừa viết ra lại trở thành dữ kiện hỗ trợ cho bước kế tiếp.",
+                "plain": "Buộc AI sinh ra các bước trung gian trên ngữ cảnh trước khi kết luận — vì mỗi bước trung gian vừa viết ra lại trở thành dữ kiện hỗ trợ cho bước kế tiếp."
               },
               {
                 "html": "Yêu cầu liệt kê điều kiện → kiểm từng ràng buộc → rồi mới đánh giá phương án thương lượng gia hạn.",
@@ -466,8 +549,8 @@
                 "plain": "3. Structured Output (Định dạng cố định)"
               },
               {
-                "html": "Ép đầu ra là bảng đúng tên cột hoặc JSON.",
-                "plain": "Ép đầu ra là bảng đúng tên cột hoặc JSON."
+                "html": "Ép không gian sinh token chỉ đi theo lược đồ bảng hoặc JSON hợp lệ để nối trực tiếp sang phần mềm khác.",
+                "plain": "Ép không gian sinh token chỉ đi theo lược đồ bảng hoặc JSON hợp lệ để nối trực tiếp sang phần mềm khác."
               },
               {
                 "html": "Xuất bảng 5 cột cố định hoặc JSON để đổ thẳng vào Excel hay phần mềm quản trị.",
@@ -480,8 +563,8 @@
                 "plain": "4. Negative Constraints &amp; Fallback"
               },
               {
-                "html": "Nêu rõ điều cấm và câu trả lời bắt buộc khi thiếu dữ liệu.",
-                "plain": "Nêu rõ điều cấm và câu trả lời bắt buộc khi thiếu dữ liệu."
+                "html": "Gỡ bỏ áp lực 'phải đoán cho đủ' của RLHF bằng cách cấp một lối thoát hợp lệ khi thiếu dữ kiện.",
+                "plain": "Gỡ bỏ áp lực 'phải đoán cho đủ' của RLHF bằng cách cấp một lối thoát hợp lệ khi thiếu dữ kiện."
               },
               {
                 "html": "<em>'Không suy diễn thông tin không có trong tài liệu; nếu thiếu ghi Chưa đủ căn cứ.'</em>",
@@ -489,6 +572,12 @@
               }
             ]
           ]
+        },
+        {
+          "t": "p",
+          "html": "<strong>Mẹo chống hiệu ứng chiều lòng (Sycophancy):</strong> Khi muốn AI phản biện phương án kinh doanh, đừng hỏi <em>'Phương án này có tốt không?'</em>; hãy hỏi trung lập hoặc giao vai phản biện: <em>'Hãy đóng vai người phản biện chỉ ra 3 điểm yếu lớn nhất và giả định rủi ro nhất của phương án này.'</em>",
+          "plain": "Mẹo chống hiệu ứng chiều lòng (Sycophancy): Khi muốn AI phản biện phương án kinh doanh, đừng hỏi 'Phương án này có tốt không?'; hãy hỏi trung lập hoặc giao vai phản biện: 'Hãy đóng vai người phản biện chỉ ra 3 điểm yếu lớn nhất và giả định rủi ro nhất của phương án này.'",
+          "callout": "apply"
         },
         {
           "t": "h3",
@@ -519,9 +608,9 @@
               "ordered": true,
               "items": [
                 {
-                  "html": "Vì LLM học theo mẫu cực mạnh: 3 ví dụ mẫu đồng thời minh họa luôn định dạng, độ dài, cách gọi tên và giọng văn mà không gây hiểu nhầm.",
+                  "html": "Vì LLM học theo mẫu cực mạnh (In-context Learning): 3 ví dụ mẫu đồng thời minh họa luôn định dạng, độ dài, cách gọi tên và giọng văn mà không gây hiểu nhầm.",
                   "level": 0,
-                  "plain": "Vì LLM học theo mẫu cực mạnh: 3 ví dụ mẫu đồng thời minh họa luôn định dạng, độ dài, cách gọi tên và giọng văn mà không gây hiểu nhầm."
+                  "plain": "Vì LLM học theo mẫu cực mạnh (In-context Learning): 3 ví dụ mẫu đồng thời minh họa luôn định dạng, độ dài, cách gọi tên và giọng văn mà không gây hiểu nhầm."
                 },
                 {
                   "html": "System Prompt là luật nền bất biến của tổ chức; dữ liệu đầu vào (file, email bên ngoài) chỉ là nguyên liệu để xử lý, tuyệt đối không được thay đổi luật nền.",

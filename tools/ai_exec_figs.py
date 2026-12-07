@@ -179,3 +179,32 @@ def fig_kien_truc_webapp():
     f.box(508, 122, 198, 48, ["AI API (Run-time tùy chọn)", "Chỉ gọi khi cần tóm tắt/đọc"], "r-acc", 11.5, dash=True)
     f.text(360, 194, "Vibe Coding giúp biến mô tả bằng lời thành bản mẫu chạy thử trong vài giờ — luôn kiểm thử phân quyền trước khi dùng thật", "f-mut", 10.8)
     return f
+
+
+def fig_vong_doi_llm():
+    """Buổi 1: Ba giai đoạn huấn luyện tạo nên một mô hình AI tạo sinh hiện đại."""
+    f = Fig("ex-llm-train", 720, 186, "Ba giai đoạn huấn luyện tạo nên một mô hình AI tạo sinh (Pre-training → SFT → RLHF & Reasoning)")
+    chevrons(f, [
+        (["1. Pre-training", "Đọc hàng nghìn tỷ", "token web & sách", "→ Nắm ngôn ngữ"], "box"),
+        (["2. SFT (Tinh chỉnh)", "Học cặp hỏi–đáp", "của chuyên gia", "→ Biết làm trợ lý"], "r-brand"),
+        (["3. RLHF & Reasoning", "Học phản hồi người", "& tự lập luận nháp", "→ An toàn, sâu hơn"], "r-ok"),
+    ], 10, 16, 232, 114, 236, tip=16, size=11.5)
+    f.box(10, 144, 700, 32, ["Kiến thức của 3 giai đoạn trên đóng băng tại mốc huấn luyện — dữ liệu riêng của công ty chỉ đi vào qua Prompt, RAG hoặc Tool"], "box", 11, bold=True)
+    return f
+
+
+def fig_kien_truc_agent():
+    """Buổi 5: Kiến trúc 4 thành phần của AI Agent và vòng lặp ReAct kết nối MCP."""
+    f = Fig("ex-agent-arch", 720, 214, "Kiến trúc 4 thành phần của một AI Agent (Brain · Memory · Planning Loop · Tools/MCP)")
+    f.box(14, 16, 178, 56, ["1. Bộ nhớ (Memory)", "Ngữ cảnh phiên + Lịch sử"], "box", 11.5)
+    f.box(14, 124, 178, 56, ["2. Rào chắn (Guardrails)", "Max Iterations · Read-only"], "r-bad", 11.5)
+    f.arrow(192, 44, 246, 86, "mut")
+    f.arrow(192, 152, 246, 114, "bad")
+    f.box(250, 44, 212, 108, ["3. Bộ não & Vòng lặp ReAct", "Reason (Lập kế hoạch)", "→ Act (Gọi công cụ)", "→ Observe (Đọc kết quả)", "→ Tự sửa đến khi xong"], "r-brand", 11.5)
+    f.arrow(462, 98, 514, 98, "brand", "MCP")
+    f.box(518, 22, 188, 44, ["4a. Công cụ đọc dữ liệu", "Sheets · Drive · Database"], "r-ok", 11)
+    f.box(518, 76, 188, 44, ["4b. Công cụ tìm kiếm", "Web Search · Kho RAG"], "r-acc", 11)
+    f.box(518, 130, 188, 44, ["4c. Hành động ra ngoài", "Tạo nháp Email (Chờ duyệt)"], "box", 11)
+    f.text(360, 202, "MCP chuẩn hóa kết nối M + N (như cổng USB-C), nhưng Agent luôn cần giới hạn số vòng lặp và chốt duyệt của con người", "f-mut", 11)
+    return f
+

@@ -4,13 +4,13 @@
   "short": "Đa phương thức & Sáng tạo",
   "sections": [
     {
-      "title": "A. Công nghệ AI Đa phương thức & 3 vai trò xử lý",
+      "title": "A. Lý thuyết AI Đa phương thức (Multimodal), Audio AI & Mô hình Tạo ảnh",
       "kind": "content",
       "blocks": [
         {
           "t": "p",
-          "html": "Một trong những bước tiến lớn nhất của AI hiện đại là <strong>Đa phương thức (Multimodal)</strong>: mô hình không chỉ hiểu chữ gõ tay mà còn <strong>nhìn được hình ảnh, đọc được tài liệu scan, nghe được âm thanh cuộc họp và tạo ra hình ảnh/slide/video minh họa</strong>.",
-          "plain": "Một trong những bước tiến lớn nhất của AI hiện đại là Đa phương thức (Multimodal): mô hình không chỉ hiểu chữ gõ tay mà còn nhìn được hình ảnh, đọc được tài liệu scan, nghe được âm thanh cuộc họp và tạo ra hình ảnh/slide/video minh họa."
+          "html": "Một trong những bước tiến lớn nhất của AI hiện đại là <strong>Đa phương thức (Multimodal)</strong>: mô hình không chỉ hiểu chữ gõ tay mà còn <strong>nhìn được hình ảnh, đọc được tài liệu scan, nghe được âm thanh cuộc họp và tạo ra hình ảnh/slide/video minh họa</strong>. Hiểu cơ chế bên trong từng nhánh giúp lãnh đạo biết chính xác vì sao AI làm tốt và khi nào nó dễ sai:",
+          "plain": "Một trong những bước tiến lớn nhất của AI hiện đại là Đa phương thức (Multimodal): mô hình không chỉ hiểu chữ gõ tay mà còn nhìn được hình ảnh, đọc được tài liệu scan, nghe được âm thanh cuộc họp và tạo ra hình ảnh/slide/video minh họa. Hiểu cơ chế bên trong từng nhánh giúp lãnh đạo biết chính xác vì sao AI làm tốt và khi nào nó dễ sai:"
         },
         {
           "t": "activity",
@@ -27,6 +27,86 @@
           "html": "<svg class=\"dg\" viewBox=\"0 0 720 214\" role=\"img\" aria-label=\"AI Đa phương thức: tiếp nhận nhiều định dạng đầu vào và thực hiện ba nhóm vai trò\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ex-multimodal-mut\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-mut\"/></marker><marker id=\"ex-multimodal-brand\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-brand\"/></marker><marker id=\"ex-multimodal-ok\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-ok\"/></marker><marker id=\"ex-multimodal-bad\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-bad\"/></marker><marker id=\"ex-multimodal-acc\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0L10,5L0,10z\" class=\"m-acc\"/></marker></defs><rect x=\"10\" y=\"12\" width=\"186\" height=\"36\" rx=\"8\" class=\"box\"/><text x=\"103.0\" y=\"34.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Ảnh chụp &amp; PDF scan</text><rect x=\"10\" y=\"56\" width=\"186\" height=\"36\" rx=\"8\" class=\"box\"/><text x=\"103.0\" y=\"78.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Hợp đồng, báo giá dài</text><rect x=\"10\" y=\"100\" width=\"186\" height=\"36\" rx=\"8\" class=\"box\"/><text x=\"103.0\" y=\"122.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Ghi âm cuộc họp (Audio)</text><rect x=\"10\" y=\"144\" width=\"186\" height=\"36\" rx=\"8\" class=\"box\"/><text x=\"103.0\" y=\"166.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">Ý tưởng hình ảnh / Slide</text><line x1=\"196\" y1=\"30\" x2=\"250\" y2=\"96\" class=\"l-brand\" marker-end=\"url(#ex-multimodal-brand)\"/><line x1=\"196\" y1=\"74\" x2=\"250\" y2=\"96\" class=\"l-brand\" marker-end=\"url(#ex-multimodal-brand)\"/><line x1=\"196\" y1=\"118\" x2=\"250\" y2=\"96\" class=\"l-brand\" marker-end=\"url(#ex-multimodal-brand)\"/><line x1=\"196\" y1=\"162\" x2=\"250\" y2=\"96\" class=\"l-brand\" marker-end=\"url(#ex-multimodal-brand)\"/><rect x=\"254\" y=\"48\" width=\"170\" height=\"96\" rx=\"8\" class=\"r-brand\"/><text x=\"339.0\" y=\"76.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"600\">AI Đa phương thức</text><text x=\"339.0\" y=\"92.3\" font-size=\"10.5\" text-anchor=\"middle\">(Multimodal Model)</text><text x=\"339.0\" y=\"108.1\" font-size=\"10.5\" text-anchor=\"middle\">Hiểu đồng thời chữ,</text><text x=\"339.0\" y=\"124.0\" font-size=\"10.5\" text-anchor=\"middle\">ảnh, bảng &amp; âm thanh</text><line x1=\"424\" y1=\"72\" x2=\"478\" y2=\"38\" class=\"l-ok\" marker-end=\"url(#ex-multimodal-ok)\"/><line x1=\"424\" y1=\"96\" x2=\"478\" y2=\"96\" class=\"l-brand\" marker-end=\"url(#ex-multimodal-brand)\"/><line x1=\"424\" y1=\"120\" x2=\"478\" y2=\"154\" class=\"l-acc\" marker-end=\"url(#ex-multimodal-acc)\"/><rect x=\"482\" y=\"14\" width=\"228\" height=\"48\" rx=\"8\" class=\"r-ok\"/><text x=\"596.0\" y=\"34.4\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">1. Extractor (Bóc tách)</text><text x=\"596.0\" y=\"49.6\" font-size=\"10.0\" text-anchor=\"middle\">Chuyển sang bảng / JSON chuẩn</text><rect x=\"482\" y=\"72\" width=\"228\" height=\"48\" rx=\"8\" class=\"r-brand\"/><text x=\"596.0\" y=\"92.4\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">2. Reviewer (Đối chiếu)</text><text x=\"596.0\" y=\"107.6\" font-size=\"10.0\" text-anchor=\"middle\">Soi khác biệt, rủi ro theo Rubric</text><rect x=\"482\" y=\"130\" width=\"228\" height=\"48\" rx=\"8\" class=\"r-acc\"/><text x=\"596.0\" y=\"150.4\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"600\">3. Generator (Sáng tạo)</text><text x=\"596.0\" y=\"165.6\" font-size=\"10.0\" text-anchor=\"middle\">Soạn văn bản, slide, ảnh minh họa</text><text x=\"360\" y=\"202\" font-size=\"11\" text-anchor=\"middle\" class=\"f-mut\">Nguyên tắc tách vai: AI đọc hiểu &amp; chuẩn hóa — Excel/Python kiểm số học — Con người đối chiếu gốc</text></svg>",
           "caption": "AI Đa phương thức: một mô hình hiểu nhiều định dạng đầu vào và đảm nhiệm 3 vai trò khác nhau",
           "plain": "AI Đa phương thức: một mô hình hiểu nhiều định dạng đầu vào và đảm nhiệm 3 vai trò khác nhau"
+        },
+        {
+          "t": "h3",
+          "text": "1. Native Multimodal vs Cách ghép OCR truyền thống"
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              {
+                "html": "Kiến trúc",
+                "plain": "Kiến trúc"
+              },
+              {
+                "html": "Cách vận hành bên trong",
+                "plain": "Cách vận hành bên trong"
+              },
+              {
+                "html": "Điểm khác biệt rõ nhất",
+                "plain": "Điểm khác biệt rõ nhất"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Pipeline cũ (OCR rời → LLM)</strong>",
+                "plain": "Pipeline cũ (OCR rời → LLM)"
+              },
+              {
+                "html": "Phần mềm OCR tách riêng chữ trên ảnh thành văn bản phẳng rồi mới đẩy sang AI đọc.",
+                "plain": "Phần mềm OCR tách riêng chữ trên ảnh thành văn bản phẳng rồi mới đẩy sang AI đọc."
+              },
+              {
+                "html": "Mất sạch bố cục bảng, dòng kẻ, chữ gạch ngang, con dấu, biểu đồ và vị trí ghi chú chân trang.",
+                "plain": "Mất sạch bố cục bảng, dòng kẻ, chữ gạch ngang, con dấu, biểu đồ và vị trí ghi chú chân trang."
+              }
+            ],
+            [
+              {
+                "html": "<strong>Native Multimodal (Đa phương thức gốc)</strong>",
+                "plain": "Native Multimodal (Đa phương thức gốc)"
+              },
+              {
+                "html": "Bộ mã hóa thị giác (<em>Vision Encoder</em>) đưa trực tiếp các mảnh ảnh và văn bản vào <strong>cùng một không gian ngữ nghĩa</strong>.",
+                "plain": "Bộ mã hóa thị giác (Vision Encoder) đưa trực tiếp các mảnh ảnh và văn bản vào cùng một không gian ngữ nghĩa."
+              },
+              {
+                "html": "AI vừa đọc chữ vừa 'nhìn' cấu trúc bảng, nhận biết ô gộp, biểu đồ tăng/giảm, ảnh hiện trường bị hư hỏng và liên kết chúng với nhau.",
+                "plain": "AI vừa đọc chữ vừa 'nhìn' cấu trúc bảng, nhận biết ô gộp, biểu đồ tăng/giảm, ảnh hiện trường bị hư hỏng và liên kết chúng với nhau."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "2. Ba tầng công nghệ của Audio / Meeting AI & Nguyên lý Diffusion của AI Tạo ảnh"
+        },
+        {
+          "t": "list",
+          "ordered": false,
+          "items": [
+            {
+              "html": "<strong>Audio / Meeting AI (3 tầng xử lý):</strong> (1) <em>ASR (Speech-to-Text)</em> chuyển sóng âm thành chữ → (2) <em>Speaker Diarization</em> phân tách giọng từng người nói (ai nói câu nào) → (3) <em>LLM Extraction</em> rút trích quyết định, đầu việc và hạn chót. Đó là lý do khi phòng họp ồn, nhiều người nói chồng lời hoặc dùng từ viết tắt nội bộ, lỗi thường rơi vào <strong>tên riêng, người phụ trách và con số</strong>.",
+              "level": 0,
+              "plain": "Audio / Meeting AI (3 tầng xử lý): (1) ASR (Speech-to-Text) chuyển sóng âm thành chữ → (2) Speaker Diarization phân tách giọng từng người nói (ai nói câu nào) → (3) LLM Extraction rút trích quyết định, đầu việc và hạn chót. Đó là lý do khi phòng họp ồn, nhiều người nói chồng lời hoặc dùng từ viết tắt nội bộ, lỗi thường rơi vào tên riêng, người phụ trách và con số."
+            },
+            {
+              "html": "<strong>AI Tạo hình ảnh &amp; Video (Denoising Diffusion Models):</strong> Khác với LLM đoán từng từ, mô hình tạo ảnh học cách <em>khử nhiễu từng bước</em> — bắt đầu từ một màn nhiễu hạt ngẫu nhiên rồi 'điêu khắc' dần qua hàng chục bước cho đến khi hiện ra bức ảnh khớp mô tả chữ. Nhờ vậy AI rất mạnh về ánh sáng, phối cảnh, phong cách nội thất, nhưng <strong>không tính toán hình học kỹ thuật</strong> nên dễ lệch tỷ lệ kích thước phòng, sai số lượng cửa/cột hoặc méo chữ tiếng Việt nhỏ trong ảnh.",
+              "level": 0,
+              "plain": "AI Tạo hình ảnh &amp; Video (Denoising Diffusion Models): Khác với LLM đoán từng từ, mô hình tạo ảnh học cách khử nhiễu từng bước — bắt đầu từ một màn nhiễu hạt ngẫu nhiên rồi 'điêu khắc' dần qua hàng chục bước cho đến khi hiện ra bức ảnh khớp mô tả chữ. Nhờ vậy AI rất mạnh về ánh sáng, phối cảnh, phong cách nội thất, nhưng không tính toán hình học kỹ thuật nên dễ lệch tỷ lệ kích thước phòng, sai số lượng cửa/cột hoặc méo chữ tiếng Việt nhỏ trong ảnh."
+            },
+            {
+              "html": "<strong>Lý thuyết Kiểm chứng 2 lớp (Independent Reviewer Pattern):</strong> Nếu hỏi lại <em>'Bạn chắc chưa?'</em> trong cùng một ô chat, AI dễ bị thiên kiến neo vào câu trả lời cũ (<em>Anchoring Bias</em>). Ngược lại, đưa kết quả sang một <strong>phiên mới độc lập</strong> (hoặc mô hình thứ hai) kèm tài liệu gốc và bảng tính kiểm số học giúp phát hiện lỗi bỏ sót cao hơn rõ rệt.",
+              "level": 0,
+              "plain": "Lý thuyết Kiểm chứng 2 lớp (Independent Reviewer Pattern): Nếu hỏi lại 'Bạn chắc chưa?' trong cùng một ô chat, AI dễ bị thiên kiến neo vào câu trả lời cũ (Anchoring Bias). Ngược lại, đưa kết quả sang một phiên mới độc lập (hoặc mô hình thứ hai) kèm tài liệu gốc và bảng tính kiểm số học giúp phát hiện lỗi bỏ sót cao hơn rõ rệt."
+            }
+          ]
+        },
+        {
+          "t": "h3",
+          "text": "3. Phân biệt 3 vai trò của AI trên tài liệu"
         },
         {
           "t": "table",

@@ -128,8 +128,9 @@ class AiExecCourse(unittest.TestCase):
         for legacy in ('An Phát Office', 'Minh Quân', 'Hưng Thịnh', 'C-501', 'AP-CS-2026-01'):
             self.assertNotIn(legacy, raw, legacy)
 
-        # Đảm bảo 6 mảng năng lực AI cốt lõi đều có mặt
-        for pillar in ('Multimodal', 'Deep Research', 'Python Sandbox', 'RAG', 'MCP', 'Vibe Coding', 'Claude Code'):
+        # Đảm bảo 6 mảng năng lực AI & các trụ cột lý thuyết AI chuyên sâu đều có mặt
+        for pillar in ('Multimodal', 'Deep Research', 'Python Sandbox', 'RAG', 'MCP', 'Vibe Coding', 'Claude Code',
+                       'Self-Attention', 'Test-time Compute', 'Sycophancy', 'Diffusion', 'Hybrid Search', 'Shadow AI', 'ReAct', 'AI Maturity Model'):
             self.assertIn(pillar, raw, pillar)
 
         # Kiểm tra 4 chế độ ExecLab widget mới được gắn đủ trong giáo trình và execlab.js được nạp trên cả 2 trang
